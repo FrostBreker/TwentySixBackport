@@ -1,0 +1,24 @@
+package fr.frostbreker.twentysix.tinytakeover.client;
+
+import fr.frostbreker.twentysix.tinytakeover.client.baby.BabyModels;
+import fr.frostbreker.twentysix.tinytakeover.init.TTRegistries;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.client.event.RegisterParticleProvidersEvent;
+
+/**
+ * Client side of Tiny Takeover: particles and baby models (04).
+ */
+public final class TinyTakeoverClient {
+    private TinyTakeoverClient() {
+    }
+
+    public static void init(IEventBus modEventBus) {
+        modEventBus.addListener(TinyTakeoverClient::onRegisterParticles);
+        BabyModels.init(modEventBus);
+    }
+
+    private static void onRegisterParticles(RegisterParticleProvidersEvent event) {
+        event.registerSpriteSet(TTRegistries.PAUSE_MOB_GROWTH.get(), MobGrowthParticle.PauseProvider::new);
+        event.registerSpriteSet(TTRegistries.RESET_MOB_GROWTH.get(), MobGrowthParticle.ResetProvider::new);
+    }
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "twentysix:poplar_log",
+    "twentysix:poplar_wood",
+    "twentysix:stripped_poplar_log",
+    "twentysix:stripped_poplar_wood"
+  ]
+}

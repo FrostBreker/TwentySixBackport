@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:gold_nugget"
+    },
+    "I": {
+      "item": "minecraft:dandelion"
+    }
+  },
+  "pattern": [
+    "###",
+    "#I#",
+    "###"
+  ],
+  "result": {
+    "id": "twentysix:golden_dandelion"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:tiny_takeover_golden_dandelion"
+    }
+  ]
+}

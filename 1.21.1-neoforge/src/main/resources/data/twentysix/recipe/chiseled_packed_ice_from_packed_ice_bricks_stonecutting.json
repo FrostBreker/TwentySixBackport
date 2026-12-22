@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "twentysix:packed_ice_bricks"
+  },
+  "result": {
+    "id": "twentysix:chiseled_packed_ice",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:deep_freeze"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "values": {
+    "twentysix:white_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:orange_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:magenta_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:light_blue_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:yellow_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:lime_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:pink_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:gray_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:light_gray_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:cyan_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:purple_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:blue_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:brown_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:green_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:red_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:black_wool_stairs": {
+      "burn_time": 100
+    },
+    "twentysix:white_wool_slab": {
+      "burn_time": 50
+    },
+    "twentysix:orange_wool_slab": {
+      "burn_time": 50
+    },
+    "twentysix:magenta_wool_slab": {
+      "burn_time": 50
+    },
+    "twentysix:light_blue_wool_slab": {
+      "burn_time": 50
+    },
+    "twentysix:yellow_wool_slab": {
+      "burn_time": 50
+    },
+    "twentysix:lime_wool_slab": {
+      "burn_time": 50
+    },
+    "twentysix:pink_wool_slab": {
+      "burn_time": 50
+    },
+    "twentysix:gray_wool_slab": {
+      "burn_time": 50
+    },
+    "twentysix:light_gray_wool_slab": {
+      "burn_time": 50
+    },
+    "twentysix:cyan_wool_slab": {
+      "burn_time": 50
+    },
+    "twentysix:purple_wool_slab": {
+      "burn_time": 50
+    },
+    "twentysix:blue_wool_slab": {
+      "burn_time": 50
+    },
+    "twentysix:brown_wool_slab": {
+      "burn_time": 50
+    },
+    "twentysix:green_wool_slab": {
+      "burn_time": 50
+    },
+    "twentysix:red_wool_slab": {
+      "burn_time": 50
+    },
+    "twentysix:black_wool_slab": {
+      "burn_time": 50
+    }
+  }
+}

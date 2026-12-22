@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "minecraft:calcite"
+    }
+  },
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "result": {
+    "id": "twentysix:calcite_pillar",
+    "count": 2
+  },
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:deep_freeze"
+    }
+  ]
+}

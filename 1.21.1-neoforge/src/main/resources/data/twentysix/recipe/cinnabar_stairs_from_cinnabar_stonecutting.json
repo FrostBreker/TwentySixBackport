@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "twentysix:cinnabar"
+  },
+  "result": {
+    "id": "twentysix:cinnabar_stairs",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:chaos_cubed"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "values": {
+    "twentysix:poplar_log": {
+      "stripped_block": "twentysix:stripped_poplar_log"
+    },
+    "twentysix:poplar_wood": {
+      "stripped_block": "twentysix:stripped_poplar_wood"
+    }
+  }
+}

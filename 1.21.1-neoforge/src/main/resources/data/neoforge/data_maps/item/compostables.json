@@ -1,0 +1,25 @@
+{
+  "values": {
+    "twentysix:poplar_sapling": {
+      "chance": 0.3
+    },
+    "twentysix:red_shrub": {
+      "chance": 0.3
+    },
+    "twentysix:red_poplar_leaves": {
+      "chance": 0.3
+    },
+    "twentysix:orange_poplar_leaves": {
+      "chance": 0.3
+    },
+    "twentysix:yellow_poplar_leaves": {
+      "chance": 0.3
+    },
+    "twentysix:shelf_mushroom": {
+      "chance": 0.65
+    },
+    "twentysix:straw_bed": {
+      "chance": 0.85
+    }
+  }
+}

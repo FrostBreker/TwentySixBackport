@@ -1,0 +1,2834 @@
+{
+  "block.blue_ice.break": {
+    "sounds": [
+      "twentysix:block/blue_ice/break1",
+      "twentysix:block/blue_ice/break2",
+      "twentysix:block/blue_ice/break3",
+      "twentysix:block/blue_ice/break4",
+      "twentysix:block/blue_ice/break5",
+      "twentysix:block/blue_ice/break6"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.blue_ice.fall": {
+    "sounds": [
+      "twentysix:block/blue_ice/hit1",
+      "twentysix:block/blue_ice/hit2",
+      "twentysix:block/blue_ice/hit3",
+      "twentysix:block/blue_ice/hit4",
+      "twentysix:block/blue_ice/hit5"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.blue_ice.hit": {
+    "sounds": [
+      "twentysix:block/blue_ice/hit1",
+      "twentysix:block/blue_ice/hit2",
+      "twentysix:block/blue_ice/hit3",
+      "twentysix:block/blue_ice/hit4",
+      "twentysix:block/blue_ice/hit5"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.blue_ice.place": {
+    "sounds": [
+      "twentysix:block/blue_ice/place1",
+      "twentysix:block/blue_ice/place2",
+      "twentysix:block/blue_ice/place3",
+      "twentysix:block/blue_ice/place4",
+      "twentysix:block/blue_ice/place5",
+      "twentysix:block/blue_ice/place6"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.blue_ice.step": {
+    "sounds": [
+      "twentysix:block/blue_ice/step1",
+      "twentysix:block/blue_ice/step2",
+      "twentysix:block/blue_ice/step3",
+      "twentysix:block/blue_ice/step4",
+      "twentysix:block/blue_ice/step5",
+      "twentysix:block/blue_ice/step6"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.brittle_ice.break": {
+    "sounds": [
+      "twentysix:block/brittle_ice/break1",
+      "twentysix:block/brittle_ice/break2",
+      "twentysix:block/brittle_ice/break3",
+      "twentysix:block/brittle_ice/break4",
+      "twentysix:block/brittle_ice/break5",
+      "twentysix:block/brittle_ice/break6"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.brittle_ice.crack": {
+    "sounds": [
+      "twentysix:block/brittle_ice/crack1",
+      "twentysix:block/brittle_ice/crack2",
+      "twentysix:block/brittle_ice/crack3",
+      "twentysix:block/brittle_ice/crack4",
+      "twentysix:block/brittle_ice/crack5"
+    ],
+    "subtitle": "subtitles.block.brittle_ice.crack"
+  },
+  "block.brittle_ice.fall": {
+    "sounds": [
+      "twentysix:block/brittle_ice/break1",
+      "twentysix:block/brittle_ice/break2",
+      "twentysix:block/brittle_ice/break3",
+      "twentysix:block/brittle_ice/break4",
+      "twentysix:block/brittle_ice/break5",
+      "twentysix:block/brittle_ice/break6"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.brittle_ice.hit": {
+    "sounds": [
+      "twentysix:block/brittle_ice/hit1",
+      "twentysix:block/brittle_ice/hit2",
+      "twentysix:block/brittle_ice/hit3",
+      "twentysix:block/brittle_ice/hit4",
+      "twentysix:block/brittle_ice/hit5",
+      "twentysix:block/brittle_ice/hit6"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.brittle_ice.place": {
+    "sounds": [
+      "twentysix:block/brittle_ice/place1",
+      "twentysix:block/brittle_ice/place2",
+      "twentysix:block/brittle_ice/place3",
+      "twentysix:block/brittle_ice/place4",
+      "twentysix:block/brittle_ice/place5",
+      "twentysix:block/brittle_ice/place6"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.brittle_ice.step": {
+    "sounds": [
+      "twentysix:block/brittle_ice/step1",
+      "twentysix:block/brittle_ice/step2",
+      "twentysix:block/brittle_ice/step3",
+      "twentysix:block/brittle_ice/step4",
+      "twentysix:block/brittle_ice/step5",
+      "twentysix:block/brittle_ice/step6"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.chiseled_soulshale.break": {
+    "sounds": [
+      "minecraft:dig/stone1",
+      "minecraft:dig/stone2",
+      "minecraft:dig/stone3",
+      "minecraft:dig/stone4",
+      "minecraft:dig/stone1"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.chiseled_soulshale.fall": {
+    "sounds": [
+      "minecraft:step/stone1",
+      "minecraft:step/stone2",
+      "minecraft:step/stone3",
+      "minecraft:step/stone4",
+      "minecraft:step/stone5"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.chiseled_soulshale.hit": {
+    "sounds": [
+      "minecraft:step/stone1",
+      "minecraft:step/stone2",
+      "minecraft:step/stone3",
+      "minecraft:step/stone4",
+      "minecraft:step/stone5"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.chiseled_soulshale.place": {
+    "sounds": [
+      "minecraft:dig/stone1",
+      "minecraft:dig/stone2",
+      "minecraft:dig/stone3",
+      "minecraft:dig/stone4",
+      "minecraft:dig/stone1"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.chiseled_soulshale.step": {
+    "sounds": [
+      "minecraft:step/stone1",
+      "minecraft:step/stone2",
+      "minecraft:step/stone3",
+      "minecraft:step/stone4",
+      "minecraft:step/stone5"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.cinnabar.break": {
+    "sounds": [
+      "twentysix:block/cinnabar/break1",
+      "twentysix:block/cinnabar/break2",
+      "twentysix:block/cinnabar/break3",
+      "twentysix:block/cinnabar/break4",
+      "twentysix:block/cinnabar/break5",
+      "twentysix:block/cinnabar/break6",
+      "twentysix:block/cinnabar/break7"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.cinnabar.fall": {
+    "sounds": [
+      "twentysix:block/cinnabar/hit1",
+      "twentysix:block/cinnabar/hit2",
+      "twentysix:block/cinnabar/hit3",
+      "twentysix:block/cinnabar/hit4",
+      "twentysix:block/cinnabar/hit5",
+      "twentysix:block/cinnabar/hit6",
+      "twentysix:block/cinnabar/hit7"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.cinnabar.hit": {
+    "sounds": [
+      "twentysix:block/cinnabar/hit1",
+      "twentysix:block/cinnabar/hit2",
+      "twentysix:block/cinnabar/hit3",
+      "twentysix:block/cinnabar/hit4",
+      "twentysix:block/cinnabar/hit5",
+      "twentysix:block/cinnabar/hit6",
+      "twentysix:block/cinnabar/hit7"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.cinnabar.place": {
+    "sounds": [
+      "twentysix:block/cinnabar/place1",
+      "twentysix:block/cinnabar/place2",
+      "twentysix:block/cinnabar/place3",
+      "twentysix:block/cinnabar/place4",
+      "twentysix:block/cinnabar/place5",
+      "twentysix:block/cinnabar/place6",
+      "twentysix:block/cinnabar/place7"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.cinnabar.step": {
+    "sounds": [
+      "twentysix:block/cinnabar/step1",
+      "twentysix:block/cinnabar/step2",
+      "twentysix:block/cinnabar/step3",
+      "twentysix:block/cinnabar/step4",
+      "twentysix:block/cinnabar/step5",
+      "twentysix:block/cinnabar/step6",
+      "twentysix:block/cinnabar/step7"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.frosted_ice.break": {
+    "sounds": [
+      "twentysix:block/frosted_ice/break1",
+      "twentysix:block/frosted_ice/break2",
+      "twentysix:block/frosted_ice/break3",
+      "twentysix:block/frosted_ice/break4",
+      "twentysix:block/frosted_ice/break5",
+      "twentysix:block/frosted_ice/break6"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.frosted_ice.fall": {
+    "sounds": [
+      "twentysix:block/frosted_ice/hit1",
+      "twentysix:block/frosted_ice/hit2",
+      "twentysix:block/frosted_ice/hit3",
+      "twentysix:block/frosted_ice/hit4",
+      "twentysix:block/frosted_ice/hit5",
+      "twentysix:block/frosted_ice/hit6"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.frosted_ice.hit": {
+    "sounds": [
+      "twentysix:block/frosted_ice/hit1",
+      "twentysix:block/frosted_ice/hit2",
+      "twentysix:block/frosted_ice/hit3",
+      "twentysix:block/frosted_ice/hit4",
+      "twentysix:block/frosted_ice/hit5",
+      "twentysix:block/frosted_ice/hit6"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.frosted_ice.place": {
+    "sounds": [
+      "twentysix:block/frosted_ice/place1",
+      "twentysix:block/frosted_ice/place2",
+      "twentysix:block/frosted_ice/place3",
+      "twentysix:block/frosted_ice/place4",
+      "twentysix:block/frosted_ice/place5",
+      "twentysix:block/frosted_ice/place6"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.frosted_ice.step": {
+    "sounds": [
+      "twentysix:block/frosted_ice/step1",
+      "twentysix:block/frosted_ice/step2",
+      "twentysix:block/frosted_ice/step3",
+      "twentysix:block/frosted_ice/step4",
+      "twentysix:block/frosted_ice/step5",
+      "twentysix:block/frosted_ice/step6"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.ice.ambient": {
+    "sounds": [
+      {
+        "name": "twentysix:block/ice/ambient1",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient2",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient3",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient4",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient5",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient6",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient7",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient8",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient9",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient10",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient11",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient12",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient13",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient14",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient15",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/ice/ambient16",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient17",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient18",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient19",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient20",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient21",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient22",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice/ambient23",
+        "volume": 4.0
+      }
+    ],
+    "subtitle": "subtitles.block.ice.ambient"
+  },
+  "block.ice.break": {
+    "sounds": [
+      "twentysix:block/ice/break1",
+      "twentysix:block/ice/break2",
+      "twentysix:block/ice/break3",
+      "twentysix:block/ice/break4",
+      "twentysix:block/ice/break5",
+      "twentysix:block/ice/break6"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.ice.fall": {
+    "sounds": [
+      "twentysix:block/ice/hit1",
+      "twentysix:block/ice/hit2",
+      "twentysix:block/ice/hit3",
+      "twentysix:block/ice/hit4",
+      "twentysix:block/ice/hit5"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.ice.hit": {
+    "sounds": [
+      "twentysix:block/ice/hit1",
+      "twentysix:block/ice/hit2",
+      "twentysix:block/ice/hit3",
+      "twentysix:block/ice/hit4",
+      "twentysix:block/ice/hit5"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.ice.place": {
+    "sounds": [
+      "twentysix:block/ice/place1",
+      "twentysix:block/ice/place2",
+      "twentysix:block/ice/place3",
+      "twentysix:block/ice/place4",
+      "twentysix:block/ice/place5",
+      "twentysix:block/ice/place6"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.ice.step": {
+    "sounds": [
+      "twentysix:block/ice/step1",
+      "twentysix:block/ice/step2",
+      "twentysix:block/ice/step3",
+      "twentysix:block/ice/step4",
+      "twentysix:block/ice/step5",
+      "twentysix:block/ice/step6"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.ice_crystal.ambient": {
+    "sounds": [
+      {
+        "name": "twentysix:block/ice_crystal/ambient1",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient2",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient3",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient4",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient5",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient6",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient7",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient8",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient9",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient10",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient11",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient12",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient13",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient14",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient15",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient16",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient17",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient18",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient19",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient20",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient21",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient22",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient23",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient24",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient25",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient26",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient27",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/ice_crystal/ambient28",
+        "volume": 4.0,
+        "weight": 2
+      }
+    ],
+    "subtitle": "subtitles.block.ice_crystal.ambient"
+  },
+  "block.ice_crystal.break": {
+    "sounds": [
+      "twentysix:block/ice_crystal/break1",
+      "twentysix:block/ice_crystal/break2",
+      "twentysix:block/ice_crystal/break3",
+      "twentysix:block/ice_crystal/break4",
+      "twentysix:block/ice_crystal/break5"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.ice_crystal.fall": {
+    "sounds": [
+      "twentysix:block/ice_crystal/hit1",
+      "twentysix:block/ice_crystal/hit2",
+      "twentysix:block/ice_crystal/hit3",
+      "twentysix:block/ice_crystal/hit4",
+      "twentysix:block/ice_crystal/hit5"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.ice_crystal.hit": {
+    "sounds": [
+      "twentysix:block/ice_crystal/hit1",
+      "twentysix:block/ice_crystal/hit2",
+      "twentysix:block/ice_crystal/hit3",
+      "twentysix:block/ice_crystal/hit4",
+      "twentysix:block/ice_crystal/hit5"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.ice_crystal.place": {
+    "sounds": [
+      "twentysix:block/ice_crystal/place1",
+      "twentysix:block/ice_crystal/place2",
+      "twentysix:block/ice_crystal/place3",
+      "twentysix:block/ice_crystal/place4",
+      "twentysix:block/ice_crystal/place5"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.ice_crystal.step": {
+    "sounds": [
+      "twentysix:block/ice_crystal/step1",
+      "twentysix:block/ice_crystal/step2",
+      "twentysix:block/ice_crystal/step3",
+      "twentysix:block/ice_crystal/step4",
+      "twentysix:block/ice_crystal/step5"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.icicle.break": {
+    "sounds": [
+      "twentysix:block/icicle/break1",
+      "twentysix:block/icicle/break2",
+      "twentysix:block/icicle/break3",
+      "twentysix:block/icicle/break4",
+      "twentysix:block/icicle/break5",
+      "twentysix:block/icicle/break6"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.icicle.fall": {
+    "sounds": [
+      "twentysix:block/icicle/hit1",
+      "twentysix:block/icicle/hit2",
+      "twentysix:block/icicle/hit3",
+      "twentysix:block/icicle/hit4",
+      "twentysix:block/icicle/hit5"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.icicle.hit": {
+    "sounds": [
+      "twentysix:block/icicle/hit1",
+      "twentysix:block/icicle/hit2",
+      "twentysix:block/icicle/hit3",
+      "twentysix:block/icicle/hit4",
+      "twentysix:block/icicle/hit5"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.icicle.land": {
+    "sounds": [
+      "twentysix:block/icicle/land1",
+      "twentysix:block/icicle/land2",
+      "twentysix:block/icicle/land3",
+      "twentysix:block/icicle/land4",
+      "twentysix:block/icicle/land5",
+      "twentysix:block/icicle/land6"
+    ],
+    "subtitle": "subtitles.block.icicle.land"
+  },
+  "block.icicle.place": {
+    "sounds": [
+      "twentysix:block/icicle/place1",
+      "twentysix:block/icicle/place2",
+      "twentysix:block/icicle/place3",
+      "twentysix:block/icicle/place4",
+      "twentysix:block/icicle/place5",
+      "twentysix:block/icicle/place6"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.icicle.step": {
+    "sounds": [
+      "twentysix:block/icicle/step1",
+      "twentysix:block/icicle/step2",
+      "twentysix:block/icicle/step3",
+      "twentysix:block/icicle/step4",
+      "twentysix:block/icicle/step5",
+      "twentysix:block/icicle/step6"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.note_block.trumpet": {
+    "sounds": [
+      "twentysix:note/trumpet"
+    ],
+    "subtitle": "subtitles.block.note_block.note"
+  },
+  "block.note_block.trumpet_exposed": {
+    "sounds": [
+      "twentysix:note/trumpet_exposed"
+    ],
+    "subtitle": "subtitles.block.note_block.note"
+  },
+  "block.note_block.trumpet_oxidized": {
+    "sounds": [
+      "twentysix:note/trumpet_oxidized"
+    ],
+    "subtitle": "subtitles.block.note_block.note"
+  },
+  "block.note_block.trumpet_weathered": {
+    "sounds": [
+      "twentysix:note/trumpet_weathered"
+    ],
+    "subtitle": "subtitles.block.note_block.note"
+  },
+  "block.packed_ice.break": {
+    "sounds": [
+      "twentysix:block/packed_ice/break1",
+      "twentysix:block/packed_ice/break2",
+      "twentysix:block/packed_ice/break3",
+      "twentysix:block/packed_ice/break4",
+      "twentysix:block/packed_ice/break5",
+      "twentysix:block/packed_ice/break6"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.packed_ice.fall": {
+    "sounds": [
+      "twentysix:block/packed_ice/hit1",
+      "twentysix:block/packed_ice/hit2",
+      "twentysix:block/packed_ice/hit3",
+      "twentysix:block/packed_ice/hit4",
+      "twentysix:block/packed_ice/hit5",
+      "twentysix:block/packed_ice/hit6"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.packed_ice.hit": {
+    "sounds": [
+      "twentysix:block/packed_ice/hit1",
+      "twentysix:block/packed_ice/hit2",
+      "twentysix:block/packed_ice/hit3",
+      "twentysix:block/packed_ice/hit4",
+      "twentysix:block/packed_ice/hit5",
+      "twentysix:block/packed_ice/hit6"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.packed_ice.place": {
+    "sounds": [
+      "twentysix:block/packed_ice/place1",
+      "twentysix:block/packed_ice/place2",
+      "twentysix:block/packed_ice/place3",
+      "twentysix:block/packed_ice/place4",
+      "twentysix:block/packed_ice/place5",
+      "twentysix:block/packed_ice/place6"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.packed_ice.step": {
+    "sounds": [
+      "twentysix:block/packed_ice/step1",
+      "twentysix:block/packed_ice/step2",
+      "twentysix:block/packed_ice/step3",
+      "twentysix:block/packed_ice/step4",
+      "twentysix:block/packed_ice/step5",
+      "twentysix:block/packed_ice/step6"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.poplar_leaves.ambient": {
+    "sounds": [
+      {
+        "name": "twentysix:block/poplar_leaves/ambient1",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient2",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient3",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient4",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient5",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient6",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient7",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient8",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient9",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient10",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient11",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient12",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient13",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient14",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient15",
+        "volume": 4.0,
+        "weight": 4
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient16",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient17",
+        "volume": 4.0,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient18",
+        "volume": 4.0,
+        "weight": 4
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient19",
+        "volume": 4.0,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient20",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient21",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient22",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient23",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/ambient24",
+        "volume": 4.0
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/wind1",
+        "volume": 2.0
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/wind2",
+        "volume": 2.0
+      },
+      {
+        "name": "twentysix:block/poplar_leaves/wind3",
+        "volume": 2.0
+      }
+    ],
+    "subtitle": "subtitles.block.poplar_leaves.ambient"
+  },
+  "block.poplar_leaves.break": {
+    "sounds": [
+      "twentysix:block/leaf_litter/break1",
+      "twentysix:block/leaf_litter/break2",
+      "twentysix:block/leaf_litter/break3",
+      "twentysix:block/leaf_litter/break4",
+      "twentysix:block/leaf_litter/break5"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.poplar_leaves.fall": {
+    "sounds": [
+      "twentysix:block/leaf_litter/step1",
+      "twentysix:block/leaf_litter/step2",
+      "twentysix:block/leaf_litter/step3",
+      "twentysix:block/leaf_litter/step4",
+      "twentysix:block/leaf_litter/step5",
+      "twentysix:block/leaf_litter/step6"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.poplar_leaves.hit": {
+    "sounds": [
+      "twentysix:block/leaf_litter/step1",
+      "twentysix:block/leaf_litter/step2",
+      "twentysix:block/leaf_litter/step3",
+      "twentysix:block/leaf_litter/step4",
+      "twentysix:block/leaf_litter/step5",
+      "twentysix:block/leaf_litter/step6"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.poplar_leaves.place": {
+    "sounds": [
+      "twentysix:block/leaf_litter/place1",
+      "twentysix:block/leaf_litter/place2",
+      "twentysix:block/leaf_litter/place3",
+      "twentysix:block/leaf_litter/place4",
+      "twentysix:block/leaf_litter/place5"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.poplar_leaves.step": {
+    "sounds": [
+      "twentysix:block/leaf_litter/step1",
+      "twentysix:block/leaf_litter/step2",
+      "twentysix:block/leaf_litter/step3",
+      "twentysix:block/leaf_litter/step4",
+      "twentysix:block/leaf_litter/step5",
+      "twentysix:block/leaf_litter/step6"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.potent_sulfur.break": {
+    "sounds": [
+      "twentysix:block/potent_sulfur/break1",
+      "twentysix:block/potent_sulfur/break2",
+      "twentysix:block/potent_sulfur/break3",
+      "twentysix:block/potent_sulfur/break4",
+      "twentysix:block/potent_sulfur/break5",
+      "twentysix:block/potent_sulfur/break6",
+      "twentysix:block/potent_sulfur/break7"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.potent_sulfur.fall": {
+    "sounds": [
+      "twentysix:block/potent_sulfur/hit1",
+      "twentysix:block/potent_sulfur/hit2",
+      "twentysix:block/potent_sulfur/hit3",
+      "twentysix:block/potent_sulfur/hit4",
+      "twentysix:block/potent_sulfur/hit5",
+      "twentysix:block/potent_sulfur/hit6",
+      "twentysix:block/potent_sulfur/hit7"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.potent_sulfur.geyser_continuous_eruption": {
+    "sounds": [
+      "twentysix:block/potent_sulfur/geyser_continuous/eruption1",
+      "twentysix:block/potent_sulfur/geyser_continuous/eruption2",
+      "twentysix:block/potent_sulfur/geyser_continuous/eruption3",
+      "twentysix:block/potent_sulfur/geyser_continuous/eruption4",
+      "twentysix:block/potent_sulfur/geyser_continuous/eruption5",
+      "twentysix:block/potent_sulfur/geyser_continuous/eruption6"
+    ],
+    "subtitle": "subtitles.block.potent_sulfur.geyser_eruption"
+  },
+  "block.potent_sulfur.geyser_continuous_eruption_active": {
+    "sounds": [
+      {
+        "name": "twentysix:block/potent_sulfur/geyser_continuous/eruption_active1",
+        "volume": 2.0
+      },
+      {
+        "name": "twentysix:block/potent_sulfur/geyser_continuous/eruption_active2",
+        "volume": 2.0
+      },
+      {
+        "name": "twentysix:block/potent_sulfur/geyser_continuous/eruption_active3",
+        "volume": 2.0
+      },
+      {
+        "name": "twentysix:block/potent_sulfur/geyser_continuous/eruption_active4",
+        "volume": 2.0
+      },
+      {
+        "name": "twentysix:block/potent_sulfur/geyser_continuous/eruption_active5",
+        "volume": 2.0
+      },
+      {
+        "name": "twentysix:block/potent_sulfur/geyser_continuous/eruption_active6",
+        "volume": 2.0
+      },
+      {
+        "name": "twentysix:block/potent_sulfur/geyser_continuous/eruption_active7",
+        "volume": 2.0
+      }
+    ]
+  },
+  "block.potent_sulfur.geyser_eruption": {
+    "sounds": [
+      "twentysix:block/potent_sulfur/sulfur_spring/eruption1",
+      "twentysix:block/potent_sulfur/sulfur_spring/eruption2",
+      "twentysix:block/potent_sulfur/sulfur_spring/eruption3",
+      "twentysix:block/potent_sulfur/sulfur_spring/eruption4",
+      "twentysix:block/potent_sulfur/sulfur_spring/eruption5",
+      "twentysix:block/potent_sulfur/sulfur_spring/eruption6",
+      "twentysix:block/potent_sulfur/sulfur_spring/eruption7",
+      "twentysix:block/potent_sulfur/sulfur_spring/eruption8"
+    ],
+    "subtitle": "subtitles.block.potent_sulfur.geyser_eruption"
+  },
+  "block.potent_sulfur.geyser_eruption_active": {
+    "sounds": [
+      {
+        "name": "twentysix:block/potent_sulfur/sulfur_spring/eruption_active1",
+        "volume": 2.0
+      },
+      {
+        "name": "twentysix:block/potent_sulfur/sulfur_spring/eruption_active2",
+        "volume": 2.0
+      },
+      {
+        "name": "twentysix:block/potent_sulfur/sulfur_spring/eruption_active3",
+        "volume": 2.0
+      },
+      {
+        "name": "twentysix:block/potent_sulfur/sulfur_spring/eruption_active4",
+        "volume": 2.0
+      },
+      {
+        "name": "twentysix:block/potent_sulfur/sulfur_spring/eruption_active5",
+        "volume": 2.0
+      },
+      {
+        "name": "twentysix:block/potent_sulfur/sulfur_spring/eruption_active6",
+        "volume": 2.0
+      },
+      {
+        "name": "twentysix:block/potent_sulfur/sulfur_spring/eruption_active7",
+        "volume": 2.0
+      },
+      {
+        "name": "twentysix:block/potent_sulfur/sulfur_spring/eruption_active8",
+        "volume": 2.0
+      }
+    ]
+  },
+  "block.potent_sulfur.hit": {
+    "sounds": [
+      "twentysix:block/potent_sulfur/hit1",
+      "twentysix:block/potent_sulfur/hit2",
+      "twentysix:block/potent_sulfur/hit3",
+      "twentysix:block/potent_sulfur/hit4",
+      "twentysix:block/potent_sulfur/hit5",
+      "twentysix:block/potent_sulfur/hit6",
+      "twentysix:block/potent_sulfur/hit7"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.potent_sulfur.noxious_gas": {
+    "sounds": [
+      "twentysix:block/potent_sulfur/noxious_gas/ambient1",
+      "twentysix:block/potent_sulfur/noxious_gas/ambient2",
+      "twentysix:block/potent_sulfur/noxious_gas/ambient3",
+      "twentysix:block/potent_sulfur/noxious_gas/ambient4",
+      "twentysix:block/potent_sulfur/noxious_gas/ambient5",
+      "twentysix:block/potent_sulfur/noxious_gas/ambient6",
+      "twentysix:block/potent_sulfur/noxious_gas/ambient7",
+      "twentysix:block/potent_sulfur/noxious_gas/ambient8",
+      "twentysix:block/potent_sulfur/noxious_gas/ambient9",
+      "twentysix:block/potent_sulfur/noxious_gas/ambient10",
+      "twentysix:block/potent_sulfur/noxious_gas/ambient11",
+      "twentysix:block/potent_sulfur/noxious_gas/ambient12",
+      "twentysix:block/potent_sulfur/noxious_gas/ambient13",
+      "twentysix:block/potent_sulfur/noxious_gas/ambient14"
+    ],
+    "subtitle": "subtitles.block.potent_sulfur.noxious_gas"
+  },
+  "block.potent_sulfur.place": {
+    "sounds": [
+      "twentysix:block/potent_sulfur/place1",
+      "twentysix:block/potent_sulfur/place2",
+      "twentysix:block/potent_sulfur/place3",
+      "twentysix:block/potent_sulfur/place4",
+      "twentysix:block/potent_sulfur/place5",
+      "twentysix:block/potent_sulfur/place6",
+      "twentysix:block/potent_sulfur/place7",
+      "twentysix:block/potent_sulfur/place8"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.potent_sulfur.step": {
+    "sounds": [
+      "twentysix:block/potent_sulfur/step1",
+      "twentysix:block/potent_sulfur/step2",
+      "twentysix:block/potent_sulfur/step3",
+      "twentysix:block/potent_sulfur/step4",
+      "twentysix:block/potent_sulfur/step5",
+      "twentysix:block/potent_sulfur/step6",
+      "twentysix:block/potent_sulfur/step7"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.red_shrub.break": {
+    "sounds": [
+      "twentysix:block/red_shrub/break1",
+      "twentysix:block/red_shrub/break2",
+      "twentysix:block/red_shrub/break3",
+      "twentysix:block/red_shrub/break4"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.red_shrub.place": {
+    "sounds": [
+      "twentysix:block/red_shrub/place1",
+      "twentysix:block/red_shrub/place2",
+      "twentysix:block/red_shrub/place3",
+      "twentysix:block/red_shrub/place4"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.shelf_mushroom.bounce": {
+    "sounds": [
+      "twentysix:block/shelf_mushroom/bounce1",
+      "twentysix:block/shelf_mushroom/bounce2",
+      "twentysix:block/shelf_mushroom/bounce3",
+      "twentysix:block/shelf_mushroom/bounce4",
+      "twentysix:block/shelf_mushroom/bounce5"
+    ],
+    "subtitle": "subtitles.block.shelf_mushroom.bounce"
+  },
+  "block.shelf_mushroom.break": {
+    "sounds": [
+      {
+        "name": "twentysix:block/shelf_mushroom/break1",
+        "pitch": 1.2,
+        "volume": 0.8
+      },
+      {
+        "name": "twentysix:block/shelf_mushroom/break2",
+        "pitch": 1.2,
+        "volume": 0.8
+      },
+      {
+        "name": "twentysix:block/shelf_mushroom/break3",
+        "pitch": 1.2,
+        "volume": 0.8
+      },
+      {
+        "name": "twentysix:block/shelf_mushroom/break4",
+        "pitch": 1.2,
+        "volume": 0.8
+      },
+      {
+        "name": "twentysix:block/shelf_mushroom/break5",
+        "pitch": 1.2,
+        "volume": 0.8
+      },
+      {
+        "name": "twentysix:block/shelf_mushroom/break6",
+        "pitch": 1.2,
+        "volume": 0.8
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.shelf_mushroom.fall": {
+    "sounds": [
+      "twentysix:block/shelf_mushroom/bounce1",
+      "twentysix:block/shelf_mushroom/bounce2",
+      "twentysix:block/shelf_mushroom/bounce3",
+      "twentysix:block/shelf_mushroom/bounce4",
+      "twentysix:block/shelf_mushroom/bounce5"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.shelf_mushroom.place": {
+    "sounds": [
+      {
+        "name": "twentysix:block/shelf_mushroom/place1",
+        "pitch": 1.2,
+        "volume": 0.8
+      },
+      {
+        "name": "twentysix:block/shelf_mushroom/place2",
+        "pitch": 1.2,
+        "volume": 0.8
+      },
+      {
+        "name": "twentysix:block/shelf_mushroom/place3",
+        "pitch": 1.2,
+        "volume": 0.8
+      },
+      {
+        "name": "twentysix:block/shelf_mushroom/place4",
+        "pitch": 1.2,
+        "volume": 0.8
+      },
+      {
+        "name": "twentysix:block/shelf_mushroom/place5",
+        "pitch": 1.2,
+        "volume": 0.8
+      },
+      {
+        "name": "twentysix:block/shelf_mushroom/place6",
+        "pitch": 1.2,
+        "volume": 0.8
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.shelf_mushroom.step": {
+    "sounds": [
+      "twentysix:block/shelf_mushroom/step1",
+      "twentysix:block/shelf_mushroom/step2",
+      "twentysix:block/shelf_mushroom/step3",
+      "twentysix:block/shelf_mushroom/step4",
+      "twentysix:block/shelf_mushroom/step5",
+      "twentysix:block/shelf_mushroom/step6"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.straw_bed.break": {
+    "sounds": [
+      "twentysix:block/straw_bed/break1",
+      "twentysix:block/straw_bed/break2",
+      "twentysix:block/straw_bed/break3",
+      "twentysix:block/straw_bed/break4"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.straw_bed.break_leave": {
+    "sounds": [
+      "twentysix:block/straw_bed/break_leave"
+    ],
+    "subtitle": "subtitles.block.straw_bed.break_leave"
+  },
+  "block.straw_bed.fall": {
+    "sounds": [
+      "twentysix:block/straw_bed/hit1",
+      "twentysix:block/straw_bed/hit2",
+      "twentysix:block/straw_bed/hit3",
+      "twentysix:block/straw_bed/hit4",
+      "twentysix:block/straw_bed/hit5",
+      "twentysix:block/straw_bed/hit6"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.straw_bed.hit": {
+    "sounds": [
+      "twentysix:block/straw_bed/hit1",
+      "twentysix:block/straw_bed/hit2",
+      "twentysix:block/straw_bed/hit3",
+      "twentysix:block/straw_bed/hit4",
+      "twentysix:block/straw_bed/hit5",
+      "twentysix:block/straw_bed/hit6"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.straw_bed.place": {
+    "sounds": [
+      "twentysix:block/straw_bed/place1",
+      "twentysix:block/straw_bed/place2",
+      "twentysix:block/straw_bed/place3",
+      "twentysix:block/straw_bed/place4"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.straw_bed.step": {
+    "sounds": [
+      "twentysix:block/straw_bed/step1",
+      "twentysix:block/straw_bed/step2",
+      "twentysix:block/straw_bed/step3",
+      "twentysix:block/straw_bed/step4",
+      "twentysix:block/straw_bed/step5",
+      "twentysix:block/straw_bed/step6"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.sulfur.break": {
+    "sounds": [
+      "twentysix:block/sulfur/break1",
+      "twentysix:block/sulfur/break2",
+      "twentysix:block/sulfur/break3",
+      "twentysix:block/sulfur/break4",
+      "twentysix:block/sulfur/break5",
+      "twentysix:block/sulfur/break6",
+      "twentysix:block/sulfur/break7"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.sulfur.fall": {
+    "sounds": [
+      "twentysix:block/sulfur/hit1",
+      "twentysix:block/sulfur/hit2",
+      "twentysix:block/sulfur/hit3",
+      "twentysix:block/sulfur/hit4",
+      "twentysix:block/sulfur/hit5",
+      "twentysix:block/sulfur/hit6",
+      "twentysix:block/sulfur/hit7"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.sulfur.hit": {
+    "sounds": [
+      "twentysix:block/sulfur/hit1",
+      "twentysix:block/sulfur/hit2",
+      "twentysix:block/sulfur/hit3",
+      "twentysix:block/sulfur/hit4",
+      "twentysix:block/sulfur/hit5",
+      "twentysix:block/sulfur/hit6",
+      "twentysix:block/sulfur/hit7"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.sulfur.place": {
+    "sounds": [
+      "twentysix:block/sulfur/place1",
+      "twentysix:block/sulfur/place2",
+      "twentysix:block/sulfur/place3",
+      "twentysix:block/sulfur/place4",
+      "twentysix:block/sulfur/place5",
+      "twentysix:block/sulfur/place6",
+      "twentysix:block/sulfur/place7",
+      "twentysix:block/sulfur/place8"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.sulfur.step": {
+    "sounds": [
+      "twentysix:block/sulfur/step1",
+      "twentysix:block/sulfur/step2",
+      "twentysix:block/sulfur/step3",
+      "twentysix:block/sulfur/step4",
+      "twentysix:block/sulfur/step5",
+      "twentysix:block/sulfur/step6",
+      "twentysix:block/sulfur/step7"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.sulfur_spike.break": {
+    "sounds": [
+      "twentysix:block/sulfur/break1",
+      "twentysix:block/sulfur/break2",
+      "twentysix:block/sulfur/break3",
+      "twentysix:block/sulfur/break4",
+      "twentysix:block/sulfur/break5",
+      "twentysix:block/sulfur/break6",
+      "twentysix:block/sulfur/break7"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.sulfur_spike.fall": {
+    "sounds": [
+      "twentysix:block/sulfur/hit1",
+      "twentysix:block/sulfur/hit2",
+      "twentysix:block/sulfur/hit3",
+      "twentysix:block/sulfur/hit4",
+      "twentysix:block/sulfur/hit5",
+      "twentysix:block/sulfur/hit6",
+      "twentysix:block/sulfur/hit7"
+    ],
+    "subtitle": "subtitles.block.generic.fall"
+  },
+  "block.sulfur_spike.hit": {
+    "sounds": [
+      "twentysix:block/sulfur/hit1",
+      "twentysix:block/sulfur/hit2",
+      "twentysix:block/sulfur/hit3",
+      "twentysix:block/sulfur/hit4",
+      "twentysix:block/sulfur/hit5",
+      "twentysix:block/sulfur/hit6",
+      "twentysix:block/sulfur/hit7"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.sulfur_spike.land": {
+    "sounds": [
+      "twentysix:block/sulfur_spike/land1",
+      "twentysix:block/sulfur_spike/land2",
+      "twentysix:block/sulfur_spike/land3",
+      "twentysix:block/sulfur_spike/land4",
+      "twentysix:block/sulfur_spike/land5",
+      "twentysix:block/sulfur_spike/land6",
+      "twentysix:block/sulfur_spike/land7"
+    ],
+    "subtitle": "subtitles.block.sulfur_spike.land"
+  },
+  "block.sulfur_spike.place": {
+    "sounds": [
+      "twentysix:block/sulfur/place1",
+      "twentysix:block/sulfur/place2",
+      "twentysix:block/sulfur/place3",
+      "twentysix:block/sulfur/place4",
+      "twentysix:block/sulfur/place5",
+      "twentysix:block/sulfur/place6",
+      "twentysix:block/sulfur/place7",
+      "twentysix:block/sulfur/place8"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.sulfur_spike.step": {
+    "sounds": [
+      "twentysix:block/sulfur/step1",
+      "twentysix:block/sulfur/step2",
+      "twentysix:block/sulfur/step3",
+      "twentysix:block/sulfur/step4",
+      "twentysix:block/sulfur/step5",
+      "twentysix:block/sulfur/step6",
+      "twentysix:block/sulfur/step7"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.baby_cat.ambient": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/cat/baby_cat/ambient1",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/cat/baby_cat/ambient2",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/cat/baby_cat/ambient3",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/cat/baby_cat/ambient4",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/cat/baby_cat/ambient5",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/cat/baby_cat/ambient6",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/cat/baby_cat/ambient7",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_cat.ambient"
+  },
+  "entity.baby_cat.beg_for_food": {
+    "sounds": [
+      {
+        "name": "twentysix:entity.baby_cat.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_cat.beg_for_food"
+  },
+  "entity.baby_cat.death": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/cat/baby_cat/death",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_cat.death"
+  },
+  "entity.baby_cat.eat": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/cat/eat1",
+        "pitch": 2.0
+      },
+      {
+        "name": "twentysix:mob/cat/eat2",
+        "pitch": 2.0
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_cat.eat"
+  },
+  "entity.baby_cat.hiss": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/cat/hiss1",
+        "pitch": 2.0
+      },
+      {
+        "name": "twentysix:mob/cat/hiss2",
+        "pitch": 2.0
+      },
+      {
+        "name": "twentysix:mob/cat/hiss3",
+        "pitch": 2.0
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_cat.hiss"
+  },
+  "entity.baby_cat.hurt": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/cat/baby_cat/hurt1",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/cat/baby_cat/hurt2",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/cat/baby_cat/hurt3",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_cat.hurt"
+  },
+  "entity.baby_cat.purr": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.cat.purr",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_cat.purr"
+  },
+  "entity.baby_cat.purreow": {
+    "sounds": [
+      {
+        "name": "twentysix:entity.baby_cat.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_cat.ambient"
+  },
+  "entity.baby_cat.stray_ambient": {
+    "sounds": [
+      {
+        "name": "twentysix:entity.baby_cat.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_cat.ambient"
+  },
+  "entity.baby_chicken.ambient": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/chicken/baby_chicken/ambient1",
+        "pitch": 0.75,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:mob/chicken/baby_chicken/ambient2",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_chicken.ambient"
+  },
+  "entity.baby_chicken.death": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/chicken/baby_chicken/death",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_chicken.death"
+  },
+  "entity.baby_chicken.hurt": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/chicken/baby_chicken/hurt1",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/chicken/baby_chicken/hurt2",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/chicken/baby_chicken/hurt3",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/chicken/baby_chicken/hurt4",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_chicken.hurt"
+  },
+  "entity.baby_chicken.step": {
+    "sounds": [
+      "twentysix:mob/chicken/baby_chicken/step"
+    ]
+  },
+  "entity.baby_horse.ambient": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/horse/baby_horse/ambient1",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/ambient2",
+        "pitch": 0.75,
+        "weight": 2
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/ambient3",
+        "pitch": 0.75,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/ambient4",
+        "pitch": 0.75,
+        "weight": 3
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/ambient5",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/ambient6",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/ambient7",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/ambient8",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_horse.ambient"
+  },
+  "entity.baby_horse.angry": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/horse/baby_horse/angry",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_horse.angry"
+  },
+  "entity.baby_horse.breathe": {
+    "sounds": [
+      "twentysix:mob/horse/baby_horse/ambient3"
+    ],
+    "subtitle": "subtitles.entity.baby_horse.breathe"
+  },
+  "entity.baby_horse.death": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/horse/baby_horse/death",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_horse.death"
+  },
+  "entity.baby_horse.eat": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/horse/baby_horse/eat1",
+        "pitch": 1.25
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/eat2",
+        "pitch": 1.25
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/eat3",
+        "pitch": 1.25
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/eat4",
+        "pitch": 1.25
+      },
+      "twentysix:mob/horse/baby_horse/eat5"
+    ],
+    "subtitle": "subtitles.entity.baby_horse.eat"
+  },
+  "entity.baby_horse.hurt": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/horse/baby_horse/hurt1",
+        "pitch": 0.5
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/hurt2",
+        "pitch": 0.5
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/hurt3",
+        "pitch": 0.5
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_horse.hurt"
+  },
+  "entity.baby_horse.land": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/horse/baby_horse/land",
+        "pitch": 0.75,
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.entity.generic.big_fall"
+  },
+  "entity.baby_horse.step": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/horse/baby_horse/step1",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/step2",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/step3",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/step4",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/step5",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/horse/baby_horse/step6",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.baby_pig.ambient": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/pig/baby_pig/ambient1",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/pig/baby_pig/ambient2",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/pig/baby_pig/ambient3",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/pig/baby_pig/ambient4",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/pig/baby_pig/ambient5",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/pig/baby_pig/ambient6",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_pig.ambient"
+  },
+  "entity.baby_pig.death": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/pig/baby_pig/death",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_pig.death"
+  },
+  "entity.baby_pig.eat": {
+    "sounds": [
+      "twentysix:mob/pig/baby_pig/eat1",
+      "twentysix:mob/pig/baby_pig/eat2"
+    ],
+    "subtitle": "subtitles.entity.baby_pig.eat"
+  },
+  "entity.baby_pig.hurt": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/pig/baby_pig/hit1",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/pig/baby_pig/hit2",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/pig/baby_pig/hit3",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_pig.hurt"
+  },
+  "entity.baby_pig.step": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/pig/baby_pig/step1",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/pig/baby_pig/step2",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/pig/baby_pig/step3",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/pig/baby_pig/step4",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/pig/baby_pig/step5",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.baby_wolf.ambient": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/wolf/baby/ambient1",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/wolf/baby/ambient2",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/wolf/baby/ambient3",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/wolf/baby/ambient4",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/wolf/baby/ambient5",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/wolf/baby/ambient6",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/wolf/baby/ambient7",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/wolf/baby/ambient8",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_wolf.ambient"
+  },
+  "entity.baby_wolf.death": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/wolf/baby/death",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_wolf.death"
+  },
+  "entity.baby_wolf.growl": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/wolf/baby/angry1",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/wolf/baby/angry2",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/wolf/baby/angry3",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/wolf/baby/angry4",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_wolf.growl"
+  },
+  "entity.baby_wolf.hurt": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/wolf/baby/hurt1",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/wolf/baby/hurt2",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/wolf/baby/hurt3",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_wolf.hurt"
+  },
+  "entity.baby_wolf.pant": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/wolf/baby/pant1",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/wolf/baby/pant2",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/wolf/baby/pant3",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_wolf.pant"
+  },
+  "entity.baby_wolf.step": {
+    "sounds": [
+      "twentysix:mob/wolf/baby/step1",
+      "twentysix:mob/wolf/baby/step2",
+      "twentysix:mob/wolf/baby/step3",
+      "twentysix:mob/wolf/baby/step4",
+      "twentysix:mob/wolf/baby/step5"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.baby_wolf.whine": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/wolf/baby/whine1",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/wolf/baby/whine2",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.baby_wolf.whine"
+  },
+  "entity.cat_royal.ambient": {
+    "sounds": [
+      "twentysix:mob/cat/royal/ambient1",
+      "twentysix:mob/cat/royal/ambient2",
+      {
+        "name": "twentysix:mob/cat/royal/ambient3",
+        "weight": 3
+      },
+      "twentysix:mob/cat/royal/ambient4",
+      "twentysix:mob/cat/royal/ambient5",
+      {
+        "name": "twentysix:mob/cat/royal/ambient6",
+        "weight": 3
+      }
+    ],
+    "subtitle": "subtitles.entity.cat.ambient"
+  },
+  "entity.cat_royal.beg_for_food": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.cat.beg_for_food",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.entity.cat.beg_for_food"
+  },
+  "entity.cat_royal.death": {
+    "sounds": [
+      "twentysix:mob/cat/royal/death"
+    ],
+    "subtitle": "subtitles.entity.cat.death"
+  },
+  "entity.cat_royal.eat": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.cat.eat",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.entity.cat.eat"
+  },
+  "entity.cat_royal.hiss": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.cat.hiss",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.entity.cat.hiss"
+  },
+  "entity.cat_royal.hurt": {
+    "sounds": [
+      "twentysix:mob/cat/royal/hurt1",
+      "twentysix:mob/cat/royal/hurt2",
+      "twentysix:mob/cat/royal/hurt3"
+    ],
+    "subtitle": "subtitles.entity.cat.hurt"
+  },
+  "entity.cat_royal.purr": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.cat.purr",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.entity.cat.purr"
+  },
+  "entity.cat_royal.purreow": {
+    "sounds": [
+      "twentysix:mob/cat/royal/ambient1",
+      "twentysix:mob/cat/royal/ambient4",
+      "twentysix:mob/cat/royal/ambient5"
+    ],
+    "subtitle": "subtitles.entity.cat.ambient"
+  },
+  "entity.cat_royal.stray_ambient": {
+    "sounds": [
+      "twentysix:mob/cat/royal/ambient1",
+      "twentysix:mob/cat/royal/ambient2",
+      "twentysix:mob/cat/royal/ambient3",
+      "twentysix:mob/cat/royal/ambient4",
+      "twentysix:mob/cat/royal/ambient5",
+      "twentysix:mob/cat/royal/ambient6"
+    ],
+    "subtitle": "subtitles.entity.cat.ambient"
+  },
+  "entity.chicken_picky.ambient": {
+    "sounds": [
+      "twentysix:mob/chicken/picky/ambient1",
+      "twentysix:mob/chicken/picky/ambient2",
+      "twentysix:mob/chicken/picky/ambient3",
+      "twentysix:mob/chicken/picky/ambient4",
+      "twentysix:mob/chicken/picky/ambient5",
+      "twentysix:mob/chicken/picky/ambient6",
+      "twentysix:mob/chicken/picky/ambient7",
+      "twentysix:mob/chicken/picky/ambient8"
+    ],
+    "subtitle": "subtitles.entity.chicken.ambient"
+  },
+  "entity.chicken_picky.death": {
+    "sounds": [
+      "twentysix:mob/chicken/picky/death"
+    ],
+    "subtitle": "subtitles.entity.chicken.death"
+  },
+  "entity.chicken_picky.hurt": {
+    "sounds": [
+      "twentysix:mob/chicken/picky/hurt1",
+      "twentysix:mob/chicken/picky/hurt2",
+      "twentysix:mob/chicken/picky/hurt3"
+    ],
+    "subtitle": "subtitles.entity.chicken.hurt"
+  },
+  "entity.chicken_picky.step": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.chicken.step",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.cow_moody.ambient": {
+    "sounds": [
+      "twentysix:mob/cow/moody/ambient1",
+      "twentysix:mob/cow/moody/ambient2",
+      {
+        "name": "twentysix:mob/cow/moody/ambient3",
+        "weight": 3
+      },
+      "twentysix:mob/cow/moody/ambient4",
+      {
+        "name": "twentysix:mob/cow/moody/ambient5",
+        "weight": 3
+      },
+      {
+        "name": "twentysix:mob/cow/moody/ambient6",
+        "weight": 2
+      },
+      "twentysix:mob/cow/moody/ambient7",
+      "twentysix:mob/cow/moody/ambient8",
+      {
+        "name": "twentysix:mob/cow/moody/ambient9",
+        "weight": 3
+      }
+    ],
+    "subtitle": "subtitles.entity.cow.ambient"
+  },
+  "entity.cow_moody.death": {
+    "sounds": [
+      "twentysix:mob/cow/moody/death1",
+      "twentysix:mob/cow/moody/death2"
+    ],
+    "subtitle": "subtitles.entity.cow.death"
+  },
+  "entity.cow_moody.hurt": {
+    "sounds": [
+      "twentysix:mob/cow/moody/hit1",
+      "twentysix:mob/cow/moody/hit2",
+      "twentysix:mob/cow/moody/hit3",
+      "twentysix:mob/cow/moody/hit4"
+    ],
+    "subtitle": "subtitles.entity.cow.hurt"
+  },
+  "entity.cow_moody.step": {
+    "sounds": [
+      "twentysix:mob/cow/step1",
+      "twentysix:mob/cow/step2",
+      "twentysix:mob/cow/step3",
+      "twentysix:mob/cow/step4"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.cushion.break": {
+    "sounds": [
+      "twentysix:entity/cushion/break1",
+      "twentysix:entity/cushion/break2",
+      "twentysix:entity/cushion/break3"
+    ],
+    "subtitle": "subtitles.entity.cushion.break"
+  },
+  "entity.cushion.get_up": {
+    "sounds": [
+      "twentysix:entity/cushion/get_up1",
+      "twentysix:entity/cushion/get_up2",
+      "twentysix:entity/cushion/get_up3"
+    ],
+    "subtitle": "subtitles.entity.cushion.get_up"
+  },
+  "entity.cushion.place": {
+    "sounds": [
+      "twentysix:entity/cushion/place1",
+      "twentysix:entity/cushion/place2",
+      "twentysix:entity/cushion/place3",
+      "twentysix:entity/cushion/place4",
+      "twentysix:entity/cushion/place5",
+      "twentysix:entity/cushion/place6"
+    ],
+    "subtitle": "subtitles.entity.cushion.place"
+  },
+  "entity.cushion.sit": {
+    "sounds": [
+      "twentysix:entity/cushion/sit1",
+      "twentysix:entity/cushion/sit2",
+      "twentysix:entity/cushion/sit3"
+    ],
+    "subtitle": "subtitles.entity.cushion.sit"
+  },
+  "entity.drowned.converted_to_zombie": {
+    "sounds": [
+      "minecraft:mob/drowned/convert2",
+      "minecraft:mob/drowned/convert3"
+    ],
+    "subtitle": "subtitles.entity.drowned.converted_to_zombie"
+  },
+  "entity.frostbite.ambient": {
+    "sounds": [
+      "twentysix:mob/frostbite/ambient1",
+      "twentysix:mob/frostbite/ambient2",
+      "twentysix:mob/frostbite/ambient3",
+      "twentysix:mob/frostbite/ambient4"
+    ],
+    "subtitle": "subtitles.entity.frostbite.ambient"
+  },
+  "entity.frostbite.converted_to_zombie": {
+    "sounds": [
+      "twentysix:mob/frostbite/convert1",
+      "twentysix:mob/frostbite/convert2"
+    ],
+    "subtitle": "subtitles.entity.frostbite.converted_to_zombie"
+  },
+  "entity.frostbite.death": {
+    "sounds": [
+      "twentysix:mob/frostbite/death"
+    ],
+    "subtitle": "subtitles.entity.frostbite.death"
+  },
+  "entity.frostbite.hurt": {
+    "sounds": [
+      "twentysix:mob/frostbite/hurt1",
+      "twentysix:mob/frostbite/hurt2",
+      "twentysix:mob/frostbite/hurt3",
+      "twentysix:mob/frostbite/hurt4"
+    ],
+    "subtitle": "subtitles.entity.frostbite.hurt"
+  },
+  "entity.frostbite.step": {
+    "sounds": [
+      "twentysix:mob/frostbite/step1",
+      "twentysix:mob/frostbite/step2",
+      "twentysix:mob/frostbite/step3",
+      "twentysix:mob/frostbite/step4",
+      "twentysix:mob/frostbite/step5"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.frostbite.throw": {
+    "sounds": [
+      "minecraft:random/bow"
+    ],
+    "subtitle": "subtitles.entity.frostbite.throw"
+  },
+  "entity.ice_ball.break": {
+    "sounds": [
+      {
+        "name": "twentysix:entity/ice_ball/hit1",
+        "pitch": 2.0
+      },
+      {
+        "name": "twentysix:entity/ice_ball/hit2",
+        "pitch": 2.0
+      },
+      {
+        "name": "twentysix:entity/ice_ball/hit3",
+        "pitch": 2.0
+      },
+      {
+        "name": "twentysix:entity/ice_ball/hit4",
+        "pitch": 2.0
+      }
+    ],
+    "subtitle": "subtitles.entity.ice_ball.break"
+  },
+  "entity.ice_ball.throw": {
+    "sounds": [
+      "twentysix:entity/ice_ball/bow"
+    ],
+    "subtitle": "subtitles.entity.ice_ball.throw"
+  },
+  "entity.parrot.imitate.frostbite": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/frostbite/ambient1",
+        "pitch": 1.8,
+        "volume": 0.7
+      },
+      {
+        "name": "twentysix:mob/frostbite/ambient2",
+        "pitch": 1.8,
+        "volume": 0.7
+      },
+      {
+        "name": "twentysix:mob/frostbite/ambient3",
+        "pitch": 1.8,
+        "volume": 0.7
+      },
+      {
+        "name": "twentysix:mob/frostbite/ambient4",
+        "pitch": 1.8,
+        "volume": 0.7
+      }
+    ],
+    "subtitle": "subtitles.entity.parrot.imitate.frostbite"
+  },
+  "entity.pig.eat": {
+    "sounds": [
+      "twentysix:mob/pig/eat1",
+      "twentysix:mob/pig/eat2"
+    ],
+    "subtitle": "subtitles.entity.pig.eat"
+  },
+  "entity.pig_big.ambient": {
+    "sounds": [
+      "twentysix:mob/pig/big/ambient1",
+      "twentysix:mob/pig/big/ambient2",
+      "twentysix:mob/pig/big/ambient3",
+      "twentysix:mob/pig/big/ambient4",
+      "twentysix:mob/pig/big/ambient5",
+      "twentysix:mob/pig/big/ambient6",
+      {
+        "name": "twentysix:mob/pig/big/ambient7",
+        "weight": 2
+      },
+      {
+        "name": "twentysix:mob/pig/big/ambient8",
+        "weight": 2
+      },
+      "twentysix:mob/pig/big/ambient9"
+    ],
+    "subtitle": "subtitles.entity.pig.ambient"
+  },
+  "entity.pig_big.death": {
+    "sounds": [
+      "twentysix:mob/pig/big/death"
+    ],
+    "subtitle": "subtitles.entity.pig.death"
+  },
+  "entity.pig_big.eat": {
+    "sounds": [
+      "twentysix:mob/pig/big/eat1",
+      "twentysix:mob/pig/big/eat2"
+    ],
+    "subtitle": "subtitles.entity.pig.eat"
+  },
+  "entity.pig_big.hurt": {
+    "sounds": [
+      "twentysix:mob/pig/big/hit1",
+      "twentysix:mob/pig/big/hit2",
+      "twentysix:mob/pig/big/hit3"
+    ],
+    "subtitle": "subtitles.entity.pig.hurt"
+  },
+  "entity.pig_mini.ambient": {
+    "sounds": [
+      "twentysix:mob/pig/mini/ambient1",
+      "twentysix:mob/pig/mini/ambient2",
+      "twentysix:mob/pig/mini/ambient3",
+      "twentysix:mob/pig/mini/ambient4",
+      "twentysix:mob/pig/mini/ambient5",
+      "twentysix:mob/pig/mini/ambient6"
+    ],
+    "subtitle": "subtitles.entity.pig.ambient"
+  },
+  "entity.pig_mini.death": {
+    "sounds": [
+      "twentysix:mob/pig/mini/death"
+    ],
+    "subtitle": "subtitles.entity.pig.death"
+  },
+  "entity.pig_mini.eat": {
+    "sounds": [
+      "twentysix:mob/pig/mini/eat1",
+      "twentysix:mob/pig/mini/eat2"
+    ],
+    "subtitle": "subtitles.entity.pig.eat"
+  },
+  "entity.pig_mini.hurt": {
+    "sounds": [
+      "twentysix:mob/pig/mini/hurt1",
+      "twentysix:mob/pig/mini/hurt2",
+      "twentysix:mob/pig/mini/hurt3"
+    ],
+    "subtitle": "subtitles.entity.pig.hurt"
+  },
+  "entity.small_sulfur_cube.death": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/death"
+    ],
+    "subtitle": "subtitles.entity.small_sulfur_cube.death"
+  },
+  "entity.small_sulfur_cube.eat": {
+    "sounds": [
+      {
+        "name": "twentysix:mob/sulfur_cube/small_sulfur_cube/eat1",
+        "pitch": 0.75
+      },
+      {
+        "name": "twentysix:mob/sulfur_cube/small_sulfur_cube/eat2",
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.entity.small_sulfur_cube.eat"
+  },
+  "entity.small_sulfur_cube.hurt": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/hit1",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/hit2",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/hit3",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/hit4"
+    ],
+    "subtitle": "subtitles.entity.small_sulfur_cube.hurt"
+  },
+  "entity.small_sulfur_cube.jump": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/jump1",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/jump2",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/jump3",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/jump4",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/jump5",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/jump6",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/jump7",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/jump8",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/jump9",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/jump10",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/jump11"
+    ],
+    "subtitle": "subtitles.entity.small_sulfur_cube.jump"
+  },
+  "entity.small_sulfur_cube.squish": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/squish1",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/squish2",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/squish3",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/squish4",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/squish5",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/squish6",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/squish7",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/squish8",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/squish9",
+      "twentysix:mob/sulfur_cube/small_sulfur_cube/squish10"
+    ]
+  },
+  "entity.sulfur_cube.absorb": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/absorb1",
+      {
+        "name": "twentysix:mob/sulfur_cube/absorb2",
+        "weight": 2
+      }
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.absorb"
+  },
+  "entity.sulfur_cube.bounce": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/bounce1",
+      "twentysix:mob/sulfur_cube/ball/bounce2",
+      "twentysix:mob/sulfur_cube/ball/bounce3",
+      "twentysix:mob/sulfur_cube/ball/bounce4",
+      "twentysix:mob/sulfur_cube/ball/bounce5",
+      "twentysix:mob/sulfur_cube/ball/bounce6",
+      "twentysix:mob/sulfur_cube/ball/bounce7",
+      "twentysix:mob/sulfur_cube/ball/bounce8"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.bounce"
+  },
+  "entity.sulfur_cube.bouncy.hit": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/bouncy_hit1",
+      "twentysix:mob/sulfur_cube/ball/bouncy_hit2",
+      "twentysix:mob/sulfur_cube/ball/bouncy_hit3",
+      "twentysix:mob/sulfur_cube/ball/bouncy_hit4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.hit"
+  },
+  "entity.sulfur_cube.bouncy.push": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/bouncy_push1",
+      "twentysix:mob/sulfur_cube/ball/bouncy_push2",
+      "twentysix:mob/sulfur_cube/ball/bouncy_push3",
+      "twentysix:mob/sulfur_cube/ball/bouncy_push4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.push"
+  },
+  "entity.sulfur_cube.death": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/death"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.death"
+  },
+  "entity.sulfur_cube.eject": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/eject1",
+      "twentysix:mob/sulfur_cube/eject2"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.eject"
+  },
+  "entity.sulfur_cube.explosive.hit": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/explosive_hit1",
+      "twentysix:mob/sulfur_cube/ball/explosive_hit2",
+      "twentysix:mob/sulfur_cube/ball/explosive_hit3",
+      "twentysix:mob/sulfur_cube/ball/explosive_hit4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.hit"
+  },
+  "entity.sulfur_cube.explosive.push": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/explosive_push1",
+      "twentysix:mob/sulfur_cube/ball/explosive_push2",
+      "twentysix:mob/sulfur_cube/ball/explosive_push3",
+      "twentysix:mob/sulfur_cube/ball/explosive_push4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.push"
+  },
+  "entity.sulfur_cube.fast_flat.hit": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/fastflat_hit1",
+      "twentysix:mob/sulfur_cube/ball/fastflat_hit2",
+      "twentysix:mob/sulfur_cube/ball/fastflat_hit3",
+      "twentysix:mob/sulfur_cube/ball/fastflat_hit4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.hit"
+  },
+  "entity.sulfur_cube.fast_flat.push": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/fastflat_push1",
+      "twentysix:mob/sulfur_cube/ball/fastflat_push2",
+      "twentysix:mob/sulfur_cube/ball/fastflat_push3",
+      "twentysix:mob/sulfur_cube/ball/fastflat_push4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.push"
+  },
+  "entity.sulfur_cube.fast_sliding.hit": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/fastsliding_hit1",
+      "twentysix:mob/sulfur_cube/ball/fastsliding_hit2",
+      "twentysix:mob/sulfur_cube/ball/fastsliding_hit3",
+      "twentysix:mob/sulfur_cube/ball/fastsliding_hit4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.hit"
+  },
+  "entity.sulfur_cube.fast_sliding.push": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/fastsliding_push1",
+      "twentysix:mob/sulfur_cube/ball/fastsliding_push2",
+      "twentysix:mob/sulfur_cube/ball/fastsliding_push3",
+      "twentysix:mob/sulfur_cube/ball/fastsliding_push4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.push"
+  },
+  "entity.sulfur_cube.high_resistance.hit": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/highresistance_hit1",
+      "twentysix:mob/sulfur_cube/ball/highresistance_hit2",
+      "twentysix:mob/sulfur_cube/ball/highresistance_hit3",
+      "twentysix:mob/sulfur_cube/ball/highresistance_hit4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.hit"
+  },
+  "entity.sulfur_cube.high_resistance.push": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/highresistance_push1",
+      "twentysix:mob/sulfur_cube/ball/highresistance_push2",
+      "twentysix:mob/sulfur_cube/ball/highresistance_push3",
+      "twentysix:mob/sulfur_cube/ball/highresistance_push4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.push"
+  },
+  "entity.sulfur_cube.hot.hit": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/hot_hit1",
+      "twentysix:mob/sulfur_cube/ball/hot_hit2",
+      "twentysix:mob/sulfur_cube/ball/hot_hit3",
+      "twentysix:mob/sulfur_cube/ball/hot_hit4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.hit"
+  },
+  "entity.sulfur_cube.hot.push": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/hot_push1",
+      "twentysix:mob/sulfur_cube/ball/hot_push2",
+      "twentysix:mob/sulfur_cube/ball/hot_push3",
+      "twentysix:mob/sulfur_cube/ball/hot_push4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.push"
+  },
+  "entity.sulfur_cube.hurt": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/hit1",
+      "twentysix:mob/sulfur_cube/hit2",
+      "twentysix:mob/sulfur_cube/hit3",
+      "twentysix:mob/sulfur_cube/hit4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.hurt"
+  },
+  "entity.sulfur_cube.jump": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/jump1",
+      "twentysix:mob/sulfur_cube/jump2",
+      "twentysix:mob/sulfur_cube/jump3",
+      "twentysix:mob/sulfur_cube/jump4",
+      "twentysix:mob/sulfur_cube/jump5",
+      "twentysix:mob/sulfur_cube/jump6",
+      "twentysix:mob/sulfur_cube/jump7",
+      "twentysix:mob/sulfur_cube/jump8",
+      "twentysix:mob/sulfur_cube/jump9",
+      "twentysix:mob/sulfur_cube/jump10",
+      "twentysix:mob/sulfur_cube/jump11"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.jump"
+  },
+  "entity.sulfur_cube.light.hit": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/light_hit1",
+      "twentysix:mob/sulfur_cube/ball/light_hit2",
+      "twentysix:mob/sulfur_cube/ball/light_hit3",
+      "twentysix:mob/sulfur_cube/ball/light_hit4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.hit"
+  },
+  "entity.sulfur_cube.light.push": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/light_push1",
+      "twentysix:mob/sulfur_cube/ball/light_push2",
+      "twentysix:mob/sulfur_cube/ball/light_push3",
+      "twentysix:mob/sulfur_cube/ball/light_push4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.push"
+  },
+  "entity.sulfur_cube.regular.hit": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/regular_hit1",
+      "twentysix:mob/sulfur_cube/ball/regular_hit2",
+      "twentysix:mob/sulfur_cube/ball/regular_hit3",
+      "twentysix:mob/sulfur_cube/ball/regular_hit4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.hit"
+  },
+  "entity.sulfur_cube.regular.push": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/regular_push1",
+      "twentysix:mob/sulfur_cube/ball/regular_push2",
+      "twentysix:mob/sulfur_cube/ball/regular_push3",
+      "twentysix:mob/sulfur_cube/ball/regular_push4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.push"
+  },
+  "entity.sulfur_cube.slow_bouncy.hit": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/hot_hit1",
+      "twentysix:mob/sulfur_cube/ball/hot_hit2",
+      "twentysix:mob/sulfur_cube/ball/hot_hit3",
+      "twentysix:mob/sulfur_cube/ball/hot_hit4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.hit"
+  },
+  "entity.sulfur_cube.slow_bouncy.push": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/hot_push1",
+      "twentysix:mob/sulfur_cube/ball/hot_push2",
+      "twentysix:mob/sulfur_cube/ball/hot_push3",
+      "twentysix:mob/sulfur_cube/ball/hot_push4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.push"
+  },
+  "entity.sulfur_cube.slow_flat.hit": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/slowflat_hit1",
+      "twentysix:mob/sulfur_cube/ball/slowflat_hit2",
+      "twentysix:mob/sulfur_cube/ball/slowflat_hit3",
+      "twentysix:mob/sulfur_cube/ball/slowflat_hit4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.hit"
+  },
+  "entity.sulfur_cube.slow_flat.push": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/slowflat_push1",
+      "twentysix:mob/sulfur_cube/ball/slowflat_push2",
+      "twentysix:mob/sulfur_cube/ball/slowflat_push3",
+      "twentysix:mob/sulfur_cube/ball/slowflat_push4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.push"
+  },
+  "entity.sulfur_cube.slow_sliding.hit": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/slowsliding_hit1",
+      "twentysix:mob/sulfur_cube/ball/slowsliding_hit2",
+      "twentysix:mob/sulfur_cube/ball/slowsliding_hit3",
+      "twentysix:mob/sulfur_cube/ball/slowsliding_hit4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.hit"
+  },
+  "entity.sulfur_cube.slow_sliding.push": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/slowsliding_push1",
+      "twentysix:mob/sulfur_cube/ball/slowsliding_push2",
+      "twentysix:mob/sulfur_cube/ball/slowsliding_push3",
+      "twentysix:mob/sulfur_cube/ball/slowsliding_push4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.push"
+  },
+  "entity.sulfur_cube.squish": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/squish1",
+      "twentysix:mob/sulfur_cube/squish2",
+      "twentysix:mob/sulfur_cube/squish3",
+      "twentysix:mob/sulfur_cube/squish4",
+      "twentysix:mob/sulfur_cube/squish5",
+      "twentysix:mob/sulfur_cube/squish6",
+      "twentysix:mob/sulfur_cube/squish7",
+      "twentysix:mob/sulfur_cube/squish8",
+      "twentysix:mob/sulfur_cube/squish9",
+      "twentysix:mob/sulfur_cube/squish10",
+      "twentysix:mob/sulfur_cube/squish11"
+    ]
+  },
+  "entity.sulfur_cube.sticky.hit": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/sticky_hit1",
+      "twentysix:mob/sulfur_cube/ball/sticky_hit2",
+      "twentysix:mob/sulfur_cube/ball/sticky_hit3",
+      "twentysix:mob/sulfur_cube/ball/sticky_hit4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.hit"
+  },
+  "entity.sulfur_cube.sticky.push": {
+    "sounds": [
+      "twentysix:mob/sulfur_cube/ball/sticky_push1",
+      "twentysix:mob/sulfur_cube/ball/sticky_push2",
+      "twentysix:mob/sulfur_cube/ball/sticky_push3",
+      "twentysix:mob/sulfur_cube/ball/sticky_push4"
+    ],
+    "subtitle": "subtitles.entity.sulfur_cube.push"
+  },
+  "entity.zombie.converted_to_frostbite": {
+    "sounds": [
+      "minecraft:mob/drowned/convert1",
+      "minecraft:mob/drowned/convert2"
+    ],
+    "subtitle": "subtitles.entity.zombie.converted_to_frostbite"
+  },
+  "event.mob_effect.freezing": {
+    "sounds": [
+      "twentysix:event/mob_effects/freezing"
+    ],
+    "subtitle": "subtitles.event.mob_effect.freezing"
+  },
+  "item.bucket.empty_sulfur_cube": {
+    "sounds": [
+      "twentysix:item/bucket/emptysulfurcube1",
+      "twentysix:item/bucket/emptysulfurcube2",
+      "twentysix:item/bucket/emptysulfurcube3"
+    ],
+    "subtitle": "subtitles.item.bucket.empty"
+  },
+  "item.bucket.fill_sulfur_cube": {
+    "sounds": [
+      "twentysix:item/bucket/fillsulfurcube1",
+      "twentysix:item/bucket/fillsulfurcube2",
+      "twentysix:item/bucket/fillsulfurcube3"
+    ],
+    "subtitle": "subtitles.item.bucket.fill_sulfur_cube"
+  },
+  "item.golden_dandelion.unuse": {
+    "sounds": [
+      "twentysix:item/golden_dandelion/unuse"
+    ],
+    "subtitle": "subtitles.item.golden_dandelion.unuse"
+  },
+  "item.golden_dandelion.use": {
+    "sounds": [
+      "twentysix:item/golden_dandelion/use"
+    ],
+    "subtitle": "subtitles.item.golden_dandelion.use"
+  },
+  "music.overworld.sulfur_caves": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/an_ordinary_day",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/danny",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/deeper",
+        "stream": true,
+        "volume": 0.4
+      },
+      {
+        "name": "twentysix:music/game/ebb",
+        "stream": true,
+        "volume": 0.4,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/game/eld_unknown",
+        "stream": true,
+        "volume": 0.4
+      },
+      {
+        "name": "minecraft:music/game/endless",
+        "stream": true,
+        "volume": 0.4
+      },
+      {
+        "name": "minecraft:music/game/infinite_amethyst",
+        "stream": true,
+        "volume": 0.4
+      },
+      {
+        "name": "minecraft:music/game/key",
+        "stream": true
+      },
+      {
+        "name": "twentysix:music/game/nightly",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/game/oxygene",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/pokopoko",
+        "stream": true,
+        "volume": 0.8
+      },
+      {
+        "name": "twentysix:music/game/shores",
+        "stream": true,
+        "volume": 0.4,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/game/subwoofer_lullaby",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/wending",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "music_disc.bounce": {
+    "sounds": [
+      {
+        "name": "twentysix:records/bounce",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.flurry": {
+    "sounds": [
+      {
+        "name": "twentysix:records/flurry",
+        "stream": true
+      }
+    ]
+  }
+}

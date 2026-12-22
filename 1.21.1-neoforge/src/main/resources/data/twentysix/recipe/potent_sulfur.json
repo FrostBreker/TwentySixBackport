@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "twentysix:sulfur"
+    },
+    {
+      "item": "twentysix:sulfur"
+    },
+    {
+      "item": "twentysix:sulfur"
+    },
+    {
+      "item": "twentysix:sulfur"
+    },
+    {
+      "item": "twentysix:sulfur"
+    },
+    {
+      "item": "twentysix:sulfur"
+    },
+    {
+      "item": "twentysix:sulfur"
+    },
+    {
+      "item": "twentysix:sulfur"
+    },
+    {
+      "item": "twentysix:sulfur"
+    }
+  ],
+  "result": {
+    "id": "twentysix:potent_sulfur"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:chaos_cubed"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "twentysix:suspicious_stew_extra",
+  "category": "misc",
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound_stews"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "parent": "minecraft:husbandry/root",
+  "criteria": {
+    "give_tnt_directly": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "twentysix:sulfur_cube",
+              "flags": {
+                "is_baby": false
+              }
+            }
+          }
+        ],
+        "item": {
+          "items": "#twentysix:sulfur_cube_archetype/explosive"
+        }
+      }
+    },
+    "pick_up_dropped_tnt": {
+      "trigger": "minecraft:thrown_item_picked_up_by_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "twentysix:sulfur_cube",
+              "flags": {
+                "is_baby": false
+              }
+            }
+          }
+        ],
+        "item": {
+          "items": "#twentysix:sulfur_cube_archetype/explosive"
+        }
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:tnt"
+    },
+    "title": {
+      "translate": "advancements.husbandry.uh_oh.title"
+    },
+    "description": {
+      "translate": "advancements.husbandry.uh_oh.description"
+    }
+  },
+  "requirements": [
+    [
+      "pick_up_dropped_tnt",
+      "give_tnt_directly"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

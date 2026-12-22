@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "minecraft:red_concrete"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "twentysix:red_concrete_slab",
+    "count": 6
+  },
+  "group": "concrete_slab",
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "twentysix:block/polished_cinnabar_slab"
+    },
+    "type=double": {
+      "model": "twentysix:block/polished_cinnabar"
+    },
+    "type=top": {
+      "model": "twentysix:block/polished_cinnabar_slab_top"
+    }
+  }
+}

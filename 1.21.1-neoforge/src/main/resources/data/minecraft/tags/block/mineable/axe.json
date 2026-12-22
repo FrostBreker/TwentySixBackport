@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "#twentysix:poplar_logs",
+    "twentysix:poplar_planks",
+    "twentysix:poplar_stairs",
+    "twentysix:poplar_slab",
+    "twentysix:poplar_fence",
+    "twentysix:poplar_fence_gate",
+    "twentysix:poplar_door",
+    "twentysix:poplar_trapdoor",
+    "twentysix:poplar_pressure_plate",
+    "twentysix:poplar_button",
+    "twentysix:poplar_sign",
+    "twentysix:poplar_wall_sign",
+    "twentysix:poplar_hanging_sign",
+    "twentysix:poplar_wall_hanging_sign",
+    "twentysix:shelf_mushroom"
+  ]
+}

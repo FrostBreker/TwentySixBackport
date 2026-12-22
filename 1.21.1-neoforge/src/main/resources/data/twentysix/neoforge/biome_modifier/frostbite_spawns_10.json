@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:frostbite_spawns"
+    }
+  ],
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "minecraft:jagged_peaks",
+    "minecraft:snowy_plains",
+    "minecraft:snowy_slopes"
+  ],
+  "spawners": {
+    "type": "twentysix:frostbite",
+    "weight": 10,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "twentysix:golden_dandelion"
+    }
+  ],
+  "result": {
+    "id": "minecraft:yellow_dye"
+  },
+  "group": "yellow_dye",
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:tiny_takeover_golden_dandelion"
+    }
+  ]
+}
