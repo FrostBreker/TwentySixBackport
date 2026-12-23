@@ -1,0 +1,7 @@
+{
+  "parent": "twentysix:block/template_icicle",
+  "textures": {
+    "cross": "twentysix:block/icicle_tip_merge"
+  },
+  "render_type": "minecraft:translucent"
+}

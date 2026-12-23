@@ -1,0 +1,44 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "refmap": "twentysix.refmap.json",
+  "package": "fr.frostbreker.twentysix.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "AgeableMobAgeLockMixin",
+    "BaseEntityBlockInvoker",
+    "BedBlockMixin",
+    "BlockBehaviourAccessor",
+    "BlockMixin",
+    "ChestBlockEntityMixin",
+    "EntityPlaySoundMixin",
+    "FrostedIceBlockMixin",
+    "HalfTransparentBlockMixin",
+    "HorseEatSoundMixin",
+    "JukeboxBlockEntityMixin",
+    "JukeboxBlockMixin",
+    "LivingEntityStrawBedMixin",
+    "MeleeAttackGoalAccessor",
+    "MushroomBlockMixin",
+    "NoiseGeneratorSettingsMixin",
+    "OreFeatureMixin",
+    "OverworldBiomeBuilderMixin",
+    "SkeletonAccessor",
+    "SnowLayerBlockMixin",
+    "StriderWarmthMixin",
+    "TadpoleAccessor",
+    "TadpoleAgeLockMixin",
+    "ZombieInvoker"
+  ],
+  "client": [
+    "HumanoidModelBabyMixin",
+    "ItemInHandLayerBabyMixin",
+    "LivingEntityRendererBabyMixin",
+    "LivingEntityRendererInvoker",
+    "RenderLayerBabyMixin",
+    "RenderTypeBabyTextureMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

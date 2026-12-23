@@ -1,0 +1,69 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "twentysix:abandoned_camp_bamboo_jungle",
+      "required": false
+    },
+    {
+      "id": "twentysix:abandoned_camp_birch_forest",
+      "required": false
+    },
+    {
+      "id": "twentysix:abandoned_camp_dappled_forest",
+      "required": false
+    },
+    {
+      "id": "twentysix:abandoned_camp_flower_forest",
+      "required": false
+    },
+    {
+      "id": "twentysix:abandoned_camp_forest",
+      "required": false
+    },
+    {
+      "id": "twentysix:abandoned_camp_meadow",
+      "required": false
+    },
+    {
+      "id": "twentysix:abandoned_camp_old_growth_birch_forest",
+      "required": false
+    },
+    {
+      "id": "twentysix:abandoned_camp_old_growth_pine_taiga",
+      "required": false
+    },
+    {
+      "id": "twentysix:abandoned_camp_old_growth_spruce_taiga",
+      "required": false
+    },
+    {
+      "id": "twentysix:abandoned_camp_savanna",
+      "required": false
+    },
+    {
+      "id": "twentysix:abandoned_camp_snowy_taiga",
+      "required": false
+    },
+    {
+      "id": "twentysix:abandoned_camp_sparse_jungle",
+      "required": false
+    },
+    {
+      "id": "twentysix:abandoned_camp_swamp",
+      "required": false
+    },
+    {
+      "id": "twentysix:abandoned_camp_taiga",
+      "required": false
+    },
+    {
+      "id": "twentysix:abandoned_camp_windswept_forest",
+      "required": false
+    },
+    {
+      "id": "twentysix:abandoned_camp_wooded_badlands",
+      "required": false
+    }
+  ]
+}

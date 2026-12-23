@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "twentysix:calcite_wall",
+    "twentysix:polished_calcite_wall",
+    "twentysix:polished_calcite_brick_wall",
+    "twentysix:packed_ice_brick_wall",
+    "twentysix:snow_brick_wall",
+    "twentysix:sulfur_wall",
+    "twentysix:polished_sulfur_wall",
+    "twentysix:sulfur_brick_wall",
+    "twentysix:cinnabar_wall",
+    "twentysix:polished_cinnabar_wall",
+    "twentysix:cinnabar_brick_wall"
+  ]
+}

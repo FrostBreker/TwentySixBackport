@@ -88,12 +88,14 @@ def tag(kind, data):
         ident = v['id'] if isinstance(v, dict) else v
         if not ident.startswith('#') and not known(kind, ident):
             continue
+        if N < (1, 20) and re.search('twentysix:.*(cherry_grove|hanging_sign)', ident):
+            continue
         if ident.startswith('#c:'):
             v = {'id': '#forge:' + ident[3:], 'required': False}
         elif ident.startswith('#minecraft:'):
             # Vanilla tags may be missing in older versions.
             v = {'id': ident, 'required': False}
-        elif kind not in ('block', 'item') and ident.startswith('minecraft:'):
+        elif kind not in ('block', 'item') and (ident.startswith('minecraft:') or 'abandoned_camp' in ident):
             v = {'id': ident, 'required': False}
         values.append(v)
     return {'replace': bool(data.get('replace')), 'values': values}
@@ -149,6 +151,8 @@ def loot(o):
     if o.get('type') == 'minecraft:item' and not known('item', o.get('name', '')):
         return None
     o = dict(o)
+    if N < (1, 20) and o.get('name') == 'twentysix:poplar_hanging_sign':
+        o['name'] = 'twentysix:poplar_sign'
     if o.get('function') == 'minecraft:enchanted_count_increase':
         o['function'] = 'minecraft:looting_enchant'
         o.pop('enchantment')
@@ -242,14 +246,14 @@ def convert(rel):
     src = os.path.join(SRC, rel)
     target = out_path(rel)
     dst = os.path.join(DST, target)
+    if N < (1, 20) and rel.startswith('data/') and re.search(r'cherry_grove|/trees/cherry|hanging_sign', rel):
+        return None
     if rel.endswith('.nbt'):
         return template(src, dst)
     if not rel.endswith('.json'):
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         return shutil.copyfile(src, dst)
     if '/data_maps/' in rel or '/jukebox_song/' in rel:
-        return None
-    if N < (1, 20) and 'cherry_grove' in rel and '/worldgen/' in rel:
         return None
     data = load(src)
     m = re.match(r'data/\w+/tags/(\w+)/', rel)
@@ -307,6 +311,10 @@ def main():
          {'replace': False, 'values': ['minecraft:air', 'minecraft:cave_air', 'minecraft:void_air']})
     save(os.path.join(DST, 'data/twentysix/tags/worldgen/structure/on_jungle_pyramid_maps.json'),
          {'replace': False, 'values': ['minecraft:jungle_pyramid']})
+    if N < (1, 19, 3):
+        # Particles without sprites need a (empty) description file here.
+        for name in ('noxious_gas_cloud', 'geyser'):
+            save(os.path.join(DST, 'assets/twentysix/particles', name + '.json'), {})
     overlay = os.path.join(HERE, 'overlay', V)
     if os.path.isdir(overlay):
         shutil.copytree(overlay, DST, dirs_exist_ok=True)

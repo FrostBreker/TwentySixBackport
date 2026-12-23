@@ -1,0 +1,23 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "minecraft:deep_frozen_ocean",
+    "minecraft:frozen_ocean",
+    "minecraft:frozen_peaks",
+    "minecraft:frozen_river",
+    "minecraft:jagged_peaks",
+    "minecraft:snowy_slopes"
+  ],
+  "spawners": {
+    "type": "minecraft:stray",
+    "weight": 95,
+    "minCount": 4,
+    "maxCount": 4
+  },
+  "forge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:stray_extra_biomes"
+    }
+  ]
+}
