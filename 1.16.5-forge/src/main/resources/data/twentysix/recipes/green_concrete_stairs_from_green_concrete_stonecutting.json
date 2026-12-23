@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:green_concrete"
+  },
+  "result": "twentysix:green_concrete_stairs",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "count": 1
+}

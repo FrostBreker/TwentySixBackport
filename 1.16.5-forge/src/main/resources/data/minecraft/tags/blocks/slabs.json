@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "twentysix:calcite_slab",
+    "twentysix:polished_calcite_slab",
+    "twentysix:polished_calcite_brick_slab",
+    "twentysix:packed_ice_brick_slab",
+    "twentysix:snow_brick_slab",
+    "twentysix:sulfur_slab",
+    "twentysix:polished_sulfur_slab",
+    "twentysix:sulfur_brick_slab",
+    "twentysix:cinnabar_slab",
+    "twentysix:polished_cinnabar_slab",
+    "twentysix:cinnabar_brick_slab",
+    "#twentysix:wool_slabs",
+    "#twentysix:concrete_slabs"
+  ]
+}

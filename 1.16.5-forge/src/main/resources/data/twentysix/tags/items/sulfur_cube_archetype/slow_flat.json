@@ -1,0 +1,109 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:iron_block",
+      "required": false
+    },
+    {
+      "id": "minecraft:gold_block",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:raw_copper_block",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:raw_gold_block",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:raw_iron_block",
+      "required": false
+    },
+    {
+      "id": "#minecraft:gold_ores",
+      "required": false
+    },
+    {
+      "id": "#minecraft:iron_ores",
+      "required": false
+    },
+    {
+      "id": "#minecraft:copper_ores",
+      "required": false
+    },
+    {
+      "id": "minecraft:netherite_block",
+      "required": false
+    },
+    {
+      "id": "minecraft:ancient_debris",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:copper_block",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:exposed_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:weathered_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:oxidized_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:waxed_copper_block",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:waxed_exposed_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:waxed_weathered_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:waxed_oxidized_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:cut_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:exposed_cut_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:weathered_cut_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:oxidized_cut_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:waxed_cut_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:waxed_exposed_cut_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:waxed_weathered_cut_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:waxed_oxidized_cut_copper",
+      "required": false
+    }
+  ]
+}

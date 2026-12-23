@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "twentysix:polished_calcite_bricks"
+  },
+  "result": "twentysix:polished_calcite_brick_wall",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:deep_freeze"
+    }
+  ],
+  "count": 1
+}

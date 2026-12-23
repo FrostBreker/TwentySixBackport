@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "tag": "twentysix:calcite"
+  },
+  "result": "twentysix:calcite_pillar",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:deep_freeze"
+    }
+  ],
+  "count": 1
+}

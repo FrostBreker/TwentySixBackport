@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "twentysix:block/polished_calcite_brick_slab"
+    },
+    "type=double": {
+      "model": "twentysix:block/polished_calcite_bricks"
+    },
+    "type=top": {
+      "model": "twentysix:block/polished_calcite_brick_slab_top"
+    }
+  }
+}

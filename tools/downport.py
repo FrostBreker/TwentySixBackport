@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generates the resources of an older version from those of the 1.21.1 module.
 
-Usage: downport.py VERSION            (1.20.1, 1.19.2, 1.18.2)
+Usage: downport.py VERSION            (1.20.1, 1.19.2, 1.18.2, 1.16.5)
 
 Reads 1.21.1-neoforge/src/main/resources and rewrites VERSION-forge/src/main/resources/{assets,data}, which are wiped
 first (nothing there is edited by hand: files that only exist for one version live in tools/overlay/VERSION).
@@ -27,7 +27,7 @@ V = sys.argv[1]
 N = tuple(int(x) for x in V.split('.'))
 DST = os.path.join(ROOT, V + '-forge/src/main/resources')
 CACHE = os.path.expanduser('~/.gradle/caches/forge_gradle/minecraft_repo/versions/%s/client-extra.jar' % V)
-DATA_VERSION = {'1.20.1': 3465, '1.19.2': 3120, '1.18.2': 2975}[V]
+DATA_VERSION = {'1.20.1': 3465, '1.19.2': 3120, '1.18.2': 2975, '1.16.5': 2586}[V]
 
 names = set(zipfile.ZipFile(CACHE).namelist())
 BLOCKS = {n.split('/')[-1][:-5] for n in names if n.startswith('assets/minecraft/blockstates/')}
@@ -39,6 +39,20 @@ BLOCK_REPLACE = {'short_grass': 'grass'}
 if N < (1, 20):
     BLOCK_REPLACE.update({'bamboo_fence': 'jungle_fence', 'cherry_fence': 'birch_fence', 'cherry_log': 'birch_log',
                           'cherry_leaves': 'birch_leaves', 'cherry_sapling': 'birch_sapling', 'pink_petals': 'air'})
+CAVES_AND_CLIFFS = set()
+if N < (1, 17):
+    BLOCK_REPLACE.update({'dirt_path': 'grass_path', 'powder_snow': 'snow_block', 'water_cauldron': 'cauldron', 'tuff': 'andesite'})
+    # Blocks of the later versions that the Caves and Cliffs backport has here, always optional.
+    path = os.path.join(ROOT, '../CavesAndCliffsBackport/1.16.5-forge/src/main/resources/assets/cavesandcliffs/blockstates')
+    CAVES_AND_CLIFFS = {f[:-5] for f in os.listdir(path)}
+# Structure of the older explorer maps (one structure, not a tag); the others do not exist yet.
+MAP_STRUCTURES = {'desert_pyramid': 'desert_pyramid', 'jungle_pyramid': 'jungle_pyramid', 'mineshaft': 'mineshaft',
+                  'ocean_ruin_warm': 'ocean_ruin', 'woodland_explorer': 'mansion'}
+OLD_BIOMES = {'old_growth_birch_forest': 'tall_birch_forest', 'old_growth_pine_taiga': 'giant_tree_taiga',
+              'old_growth_spruce_taiga': 'giant_spruce_taiga', 'sparse_jungle': 'jungle_edge', 'windswept_forest': 'wooded_mountains',
+              'wooded_badlands': 'wooded_badlands_plateau'}
+VANILLA_TAGS = os.path.expanduser('~/.gradle/caches/neoformruntime/artifacts/minecraft_1.21.1_server.jar')
+MISSING = {}
 MAP_ICONS = {'target_x', 'target_point', 'mansion', 'monument', 'red_x', 'red_marker', 'blue_marker'}
 WRAPPED = {'uniform', 'clamped', 'clamped_normal', 'biased_to_bottom', 'trapezoid'}
 # Vanilla placed features added after the target version.
@@ -71,6 +85,9 @@ def out_path(rel):
         if rest.startswith(a + '/'):
             rest = b + rest[len(a):]
             break
+    if N < (1, 17):
+        # The game of this version would try to read these files itself: common/gen/GenFeatures does.
+        rest = re.sub(r'^worldgen/(placed_feature|configured_feature)/', r'gen/\1/', rest)
     if N < (1, 19):
         rest = re.sub(r'^(tags/)?worldgen/structure/', r'\1worldgen/configured_structure_feature/', rest)
     return 'data/%s/%s' % (ns, rest)
@@ -90,6 +107,15 @@ def tag(kind, data):
     values = []
     for v in data['values']:
         ident = v['id'] if isinstance(v, dict) else v
+        if N < (1, 17) and ident.startswith('minecraft:') and kind in ('block', 'item') and not known(kind, ident):
+            name = BLOCK_REPLACE.get(ident[10:], ident[10:])
+            if name == 'calcite':
+                values.append('twentysix:calcite')
+            if name in CAVES_AND_CLIFFS:
+                values.append({'id': 'cavesandcliffs:' + name, 'required': False})
+            elif known(kind, 'minecraft:' + name):
+                values.append('minecraft:' + name)
+            continue
         if not ident.startswith('#') and not known(kind, ident):
             continue
         if N < (1, 20) and re.search('twentysix:.*(cherry_grove|hanging_sign)', ident):
@@ -112,8 +138,24 @@ def conditions(data, key):
     return data
 
 
+def calcite_or_none(data):
+    """1.16.5: calcite is a block of the mod, and the deepslate recipes need the Caves and Cliffs backport."""
+    text = json.dumps(data).replace('{"item": "minecraft:calcite"}', '{"tag": "twentysix:calcite"}').replace('minecraft:calcite', 'twentysix:calcite')
+    extra = set()
+    for name in set(re.findall(r'"minecraft:(\w+)"', text)):
+        if name not in ITEMS and name in CAVES_AND_CLIFFS:
+            text = text.replace('"minecraft:%s"' % name, '"cavesandcliffs:%s"' % name)
+            extra.add('cavesandcliffs:' + name)
+    data = json.loads(text)
+    if extra:
+        data['conditions'] = data.get('conditions', []) + [{'type': 'forge:item_exists', 'item': i} for i in sorted(extra)]
+    return data
+
+
 def recipe(data):
     data = conditions(data, 'conditions')
+    if N < (1, 17):
+        data = calcite_or_none(data)
     result = data.get('result')
     if isinstance(result, dict):
         components = result.pop('components', None)
@@ -141,10 +183,21 @@ def item_predicate(p):
             out['items'] = [items]
     elif items:
         out['items'] = items
+    if N < (1, 17) and 'items' in out:
+        if len(out['items']) > 1:
+            raise ValueError(p)
+        out['item'] = out.pop('items')[0]
     ench = p.get('predicates', {}).get('minecraft:enchantments')
     if ench:
         out['enchantments'] = [{'enchantment': e['enchantments'], 'levels': e.get('levels', {'min': 1})} for e in ench]
     return out
+
+
+def map_structure(destination):
+    name = re.sub(r'^\w+:on_|_maps$', '', destination)
+    if name.startswith('abandoned_camp') and 'cherry' not in name:
+        return 'twentysix:abandoned_camp'
+    return MAP_STRUCTURES.get(name)
 
 
 def loot(o):
@@ -155,6 +208,12 @@ def loot(o):
     if o.get('type') == 'minecraft:item' and not known('item', o.get('name', '')):
         return None
     o = dict(o)
+    if N < (1, 17):
+        for f in o.get('functions', []):
+            if f.get('function') == 'minecraft:exploration_map' and map_structure(f['destination']) is None:
+                return None
+        if o.get('function') == 'minecraft:set_potion':
+            return {'function': 'minecraft:set_nbt', 'tag': '{Potion:"%s"}' % o['id']}
     if N < (1, 20) and o.get('name') == 'twentysix:poplar_hanging_sign':
         o['name'] = 'twentysix:poplar_sign'
     if o.get('function') == 'minecraft:enchanted_count_increase':
@@ -164,6 +223,8 @@ def loot(o):
         icon = o['decoration'].split(':')[-1]
         o['decoration'] = icon if icon in MAP_ICONS else 'red_x'
         o['destination'] = o['destination'].replace('minecraft:on_jungle_explorer_maps', 'twentysix:on_jungle_pyramid_maps')
+        if N < (1, 17):
+            o['destination'] = map_structure(o['destination'])
     elif o.get('function') == 'minecraft:set_name':
         o.pop('target', None)
         o['name'] = {**o['name'], 'italic': False}
@@ -176,6 +237,8 @@ def loot(o):
         if biome in UNKNOWN_BIOMES:
             biome = None
             o['predicate'] = {'dimension': 'minecraft:the_end'}
+        if biome and N < (1, 17):
+            biome = 'minecraft:' + OLD_BIOMES.get(biome.split(':')[1], biome.split(':')[1]) if biome.startswith('minecraft:') else biome
         if biome:
             o['predicate'] = {**o['predicate'], 'biome': biome}
         return o
@@ -227,7 +290,7 @@ def template(src, dst):
             name = get(entry, 'Name')[1]
             new = 'minecraft:' + BLOCK_REPLACE.get(name[10:], name[10:]) if name.startswith('minecraft:') else name
             if new.startswith('minecraft:') and new != 'minecraft:air' and new[10:] not in BLOCKS:
-                raise ValueError('%s: %s' % (src, new))
+                MISSING.setdefault(new, src)
             palette[index] = [(k, t, new if k == 'Name' else v) for k, t, v in entry if new != 'minecraft:air' or k == 'Name']
     for block in get(root, 'blocks')[1][1]:
         for i, (k, t, v) in enumerate(block):
@@ -259,6 +322,9 @@ def convert(rel):
     if not rel.endswith('.json'):
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         return shutil.copyfile(src, dst)
+    if N < (1, 17) and (re.search(r'/tags/(worldgen|damage_type)/|/damage_type/|/tags/block/mineable/', rel)
+                        or '/worldgen/' in rel and not re.search(r'/(placed_feature|configured_feature|template_pool)/', rel)):
+        return None
     if '/data_maps/' in rel or '/jukebox_song/' in rel:
         return None
     data = load(src)
@@ -284,6 +350,9 @@ def convert(rel):
         if '/template_pool/' in rel and N < (1, 19, 4):
             data['name'] = 'twentysix:' + rel.split('/template_pool/')[1][:-5]
             data.setdefault('fallback', 'minecraft:empty')
+            if N < (1, 17):
+                text = json.dumps(data).replace('_checked"', '"').replace('minecraft:spruce_on_snow', 'minecraft:spruce_snowy')
+                data = json.loads(text)
         if '/biome/' in rel and N < (1, 19):
             data['category'] = 'underground' if rel.endswith('caves.json') else 'forest'
         if '/worldgen/structure/' in rel and N < (1, 19):
@@ -300,6 +369,11 @@ def convert(rel):
         if door:
             data['parent'] = 'minecraft:block/door_%s%s' % (door[1], '_rh' if (door[2] == 'left') == bool(door[3]) else '')
         data.pop('render_type', None)
+        if N < (1, 17):
+            data = json.loads(json.dumps(data).replace('minecraft:block/calcite', 'twentysix:block/calcite')
+                              .replace('minecraft:block/pointed_dripstone', 'minecraft:block/cross'))
+    if N < (1, 17) and '/blockstates/' in rel:
+        data = json.loads(json.dumps(data).replace('minecraft:block/calcite', 'twentysix:block/calcite'))
     save(dst, data)
     return dst
 
@@ -335,6 +409,78 @@ def render_layers():
     save(os.path.join(DST, 'assets/twentysix/render_layers.json'), out)
 
 
+def vanilla_tag(name, server):
+    path = 'data/minecraft/tags/block/%s.json' % name
+    return json.loads(server.read(path))['values'] if path in server.namelist() else None
+
+
+def gen_tags():
+    """Block tags of the world generation files, resolved to blocks: common/gen/Gen reads them before any datapack."""
+    with zipfile.ZipFile(VANILLA_TAGS) as outer:
+        name = 'META-INF/versions/1.21.1/server-1.21.1.jar'
+        server = zipfile.ZipFile(outer.open(name)) if name in outer.namelist() else zipfile.ZipFile(VANILLA_TAGS)
+
+    def resolve(ident):
+        ns, name = ident.split(':')
+        values = []
+        path = os.path.join(SRC, 'data', ns, 'tags/block', name + '.json')
+        if os.path.exists(path):
+            values += load(path)['values']
+        if ns == 'minecraft':
+            values += vanilla_tag(name, server) or []
+        if not values:
+            raise ValueError('Empty block tag ' + ident)
+        out = []
+        for v in values:
+            v = v['id'] if isinstance(v, dict) else v
+            if v.startswith('#'):
+                out += [] if v.startswith('#c:') else resolve(v[1:])
+                continue
+            if known('block', v):
+                out.append(v)
+            else:
+                short = BLOCK_REPLACE.get(v[10:], v[10:])
+                out += ['minecraft:' + short] if short in BLOCKS else []
+                out += ['twentysix:calcite'] if short == 'calcite' else []
+                out += ['cavesandcliffs:' + short] if short in CAVES_AND_CLIFFS else []
+        return sorted(set(out))
+
+    wanted = {'minecraft:air', 'minecraft:base_stone_overworld'}
+    for path in glob.glob(os.path.join(DST, 'data/twentysix/gen/**/*.json'), recursive=True):
+        text = open(path, encoding='utf-8').read()
+        wanted |= set(re.findall(r'"#([\w:/]+)"', text)) | set(re.findall(r'"tag": *"([\w:/]+)"', text))
+    save(os.path.join(DST, 'data/twentysix/gen_tags.json'),
+         {t: ['minecraft:air', 'minecraft:cave_air', 'minecraft:void_air'] if t == 'minecraft:air' else resolve(t) for t in sorted(wanted)})
+
+
+def calcite():
+    """The plain calcite block, vanilla since 1.17."""
+    ident = 'twentysix:block/calcite'
+    save(os.path.join(DST, 'assets/twentysix/blockstates/calcite.json'), {'variants': {'': {'model': ident}}})
+    save(os.path.join(DST, 'assets/twentysix/models/block/calcite.json'), {'parent': 'minecraft:block/cube_all', 'textures': {'all': ident}})
+    save(os.path.join(DST, 'assets/twentysix/models/item/calcite.json'), {'parent': ident})
+    save(os.path.join(DST, 'data/twentysix/loot_tables/blocks/calcite.json'),
+         {'type': 'minecraft:block', 'pools': [{'rolls': 1, 'entries': [{'type': 'minecraft:item', 'name': 'twentysix:calcite'}],
+                                                'conditions': [{'condition': 'minecraft:survives_explosion'}]}]})
+    save(os.path.join(DST, 'data/twentysix/tags/items/calcite.json'),
+         {'replace': False, 'values': ['twentysix:calcite', {'id': 'cavesandcliffs:calcite', 'required': False}]})
+
+
+def tools():
+    """The tool is a property of the block before 1.17: block -> tool, applied by common/HarvestTools."""
+    out = {'twentysix:calcite': 'pickaxe'}
+    for path in glob.glob(os.path.join(SRC, 'data/minecraft/tags/block/mineable/*.json')):
+        for v in load(path)['values']:
+            v = v['id'] if isinstance(v, dict) else v
+            blocks = [v]
+            if v.startswith('#twentysix:'):
+                blocks = load(os.path.join(SRC, 'data/twentysix/tags/block', v.split(':')[1] + '.json'))['values']
+            for b in blocks:
+                assert b.startswith('twentysix:'), b
+                out[b] = os.path.basename(path)[:-5]
+    save(os.path.join(DST, 'data/twentysix/tools.json'), dict(sorted(out.items())))
+
+
 def main():
     for d in ('assets', 'data'):
         shutil.rmtree(os.path.join(DST, d), ignore_errors=True)
@@ -343,6 +489,8 @@ def main():
             rel = os.path.relpath(os.path.join(folder, name), SRC)
             if rel.startswith(('assets/', 'data/')):
                 convert(rel)
+    if MISSING:
+        raise ValueError('Blocks missing in the templates: %s' % MISSING)
     data_maps()
     discs = {'replace': False, 'values': ['twentysix:music_disc_flurry', 'twentysix:music_disc_bounce']}
     save(os.path.join(DST, 'data/minecraft/tags/items/music_discs.json'), discs)
@@ -350,8 +498,13 @@ def main():
          {'replace': False, 'values': ['minecraft:air', 'minecraft:cave_air', 'minecraft:void_air']})
     if N < (1, 19):
         render_layers()
-    save(os.path.join(DST, out_path('data/twentysix/tags/worldgen/structure/on_jungle_pyramid_maps.json')),
-         {'replace': False, 'values': ['minecraft:jungle_pyramid']})
+    if N < (1, 17):
+        gen_tags()
+        calcite()
+        tools()
+    if N >= (1, 17):
+        save(os.path.join(DST, out_path('data/twentysix/tags/worldgen/structure/on_jungle_pyramid_maps.json')),
+             {'replace': False, 'values': ['minecraft:jungle_pyramid']})
     if N < (1, 19, 3):
         # Particles without sprites need a (empty) description file here.
         for name in ('noxious_gas_cloud', 'geyser'):

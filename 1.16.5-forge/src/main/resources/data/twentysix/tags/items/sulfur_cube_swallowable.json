@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "#twentysix:sulfur_cube_archetype/bouncy",
+    "#twentysix:sulfur_cube_archetype/regular",
+    "#twentysix:sulfur_cube_archetype/slow_flat",
+    "#twentysix:sulfur_cube_archetype/fast_flat",
+    "#twentysix:sulfur_cube_archetype/light",
+    "#twentysix:sulfur_cube_archetype/fast_sliding",
+    "#twentysix:sulfur_cube_archetype/slow_sliding",
+    "#twentysix:sulfur_cube_archetype/sticky",
+    "#twentysix:sulfur_cube_archetype/high_resistance",
+    "#twentysix:sulfur_cube_archetype/explosive",
+    "#twentysix:sulfur_cube_archetype/hot",
+    "#twentysix:sulfur_cube_archetype/slow_bouncy",
+    "#twentysix:sulfur_cube_archetype/cold"
+  ]
+}

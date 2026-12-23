@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "twentysix:icicle",
+    {
+      "id": "cavesandcliffs:pointed_dripstone",
+      "required": false
+    },
+    "twentysix:sulfur_spike"
+  ]
+}

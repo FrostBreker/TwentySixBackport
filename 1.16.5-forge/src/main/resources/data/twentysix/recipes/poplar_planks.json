@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "tag": "twentysix:poplar_logs"
+    }
+  ],
+  "result": {
+    "item": "twentysix:poplar_planks",
+    "count": 4
+  },
+  "group": "planks",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ]
+}

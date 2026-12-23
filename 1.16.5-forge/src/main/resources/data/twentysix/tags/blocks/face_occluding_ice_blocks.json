@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:ice",
+    "twentysix:brittle_ice",
+    "minecraft:frosted_ice"
+  ]
+}

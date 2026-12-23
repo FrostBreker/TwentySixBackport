@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cavesandcliffs:weathered_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:weathered_cut_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:weathered_cut_copper_stairs",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:weathered_cut_copper_slab",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:waxed_weathered_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:waxed_weathered_cut_copper",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:waxed_weathered_cut_copper_stairs",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:waxed_weathered_cut_copper_slab",
+      "required": false
+    }
+  ]
+}

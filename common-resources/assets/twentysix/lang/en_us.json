@@ -281,5 +281,10 @@
   "subtitles.item.golden_dandelion.unuse": "Golden Dandelion starts aging",
   "subtitles.item.golden_dandelion.use": "Golden Dandelion halts aging",
   "item.twentysix.music_disc_flurry.desc": "Hyper Potions - Flurry",
-  "item.twentysix.music_disc_bounce.desc": "fingerspit - Bounce"
+  "item.twentysix.music_disc_bounce.desc": "fingerspit - Bounce",
+  "block.twentysix.calcite": "Calcite",
+  "death.attack.freeze": "%1$s froze to death",
+  "death.attack.freeze.player": "%1$s was frozen to death by %2$s",
+  "death.attack.fallingStalactite": "%1$s was skewered by a falling stalactite",
+  "death.attack.fallingStalactite.player": "%1$s was skewered by a falling stalactite while fighting %2$s"
 }

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "cavesandcliffs:deepslate"
+  },
+  "result": "cavesandcliffs:cobbled_deepslate",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:tiny_takeover_stonecutter"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "cavesandcliffs:cobbled_deepslate"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "cavesandcliffs:deepslate"
+    }
+  ],
+  "count": 1
+}

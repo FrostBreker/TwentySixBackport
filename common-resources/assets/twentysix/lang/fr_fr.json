@@ -281,5 +281,10 @@
   "subtitles.item.golden_dandelion.unuse": "Croissance relancée",
   "subtitles.item.golden_dandelion.use": "Croissance interrompue",
   "item.twentysix.music_disc_flurry.desc": "Hyper Potions - Flurry",
-  "item.twentysix.music_disc_bounce.desc": "fingerspit - Bounce"
+  "item.twentysix.music_disc_bounce.desc": "fingerspit - Bounce",
+  "block.twentysix.calcite": "Calcite",
+  "death.attack.freeze": "%1$s est mort de froid",
+  "death.attack.freeze.player": "%1$s est mort de froid à cause de %2$s",
+  "death.attack.fallingStalactite": "%1$s a été transpercé par la chute d’une stalactite",
+  "death.attack.fallingStalactite.player": "%1$s a été transpercé par la chute d’une stalactite en combattant %2$s"
 }

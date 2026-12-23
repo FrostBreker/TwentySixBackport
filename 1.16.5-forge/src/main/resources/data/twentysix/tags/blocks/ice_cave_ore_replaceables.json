@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "twentysix:calcite",
+    {
+      "id": "cavesandcliffs:calcite",
+      "required": false
+    },
+    "minecraft:packed_ice"
+  ]
+}

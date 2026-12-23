@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "description": "TwentySixBackport resources",
+    "pack_format": ${pack_format}
+  }
+}

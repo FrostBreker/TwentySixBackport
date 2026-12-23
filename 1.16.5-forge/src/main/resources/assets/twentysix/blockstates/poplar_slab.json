@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "twentysix:block/poplar_slab"
+    },
+    "type=double": {
+      "model": "twentysix:block/poplar_planks"
+    },
+    "type=top": {
+      "model": "twentysix:block/poplar_slab_top"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:light_gray_dye"
+    },
+    [
+      {
+        "item": "twentysix:white_cushion"
+      },
+      {
+        "item": "twentysix:orange_cushion"
+      },
+      {
+        "item": "twentysix:magenta_cushion"
+      },
+      {
+        "item": "twentysix:light_blue_cushion"
+      },
+      {
+        "item": "twentysix:yellow_cushion"
+      },
+      {
+        "item": "twentysix:lime_cushion"
+      },
+      {
+        "item": "twentysix:pink_cushion"
+      },
+      {
+        "item": "twentysix:gray_cushion"
+      },
+      {
+        "item": "twentysix:cyan_cushion"
+      },
+      {
+        "item": "twentysix:purple_cushion"
+      },
+      {
+        "item": "twentysix:blue_cushion"
+      },
+      {
+        "item": "twentysix:brown_cushion"
+      },
+      {
+        "item": "twentysix:green_cushion"
+      },
+      {
+        "item": "twentysix:red_cushion"
+      },
+      {
+        "item": "twentysix:black_cushion"
+      }
+    ]
+  ],
+  "result": {
+    "item": "twentysix:light_gray_cushion",
+    "count": 1
+  },
+  "group": "cushion_dye",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ]
+}

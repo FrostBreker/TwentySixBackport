@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "twentysix:calcite",
+    {
+      "id": "cavesandcliffs:calcite",
+      "required": false
+    },
+    "minecraft:stone",
+    {
+      "id": "cavesandcliffs:deepslate",
+      "required": false
+    },
+    "minecraft:packed_ice"
+  ]
+}
