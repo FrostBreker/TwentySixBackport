@@ -1,5 +1,11 @@
 # TwentySix Backport — NeoForge 1.21.1
 
+## 1.3.1
+
+### Corrections
+- La recette des planches de peuplier fonctionne.
+- La couche extérieure du bébé noyé est correctement animée.
+
 ## 1.3.0
 
 ### Ajouts : Tiny Takeover (26.1)

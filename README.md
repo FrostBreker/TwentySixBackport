@@ -10,7 +10,7 @@
 
 | Minecraft | Version | Loader | Java | Dependency |
 | :--- | :--- | :--- | :--- | :--- |
-| **1.21.1** | `1.3.0` | NeoForge 21.1.x | 21 | `FrostBackportLib 1.0.2+` |
+| **1.21.1** | `1.3.1` | NeoForge 21.1.x | 21 | `FrostBackportLib 1.0.2+` |
 | **1.20.1** | `1.3.0` | Forge 47.x | 17 | `FrostBackportLib 1.0.2+` |
 | **1.19.2** | `1.3.0` | Forge 43.x | 17 | `FrostBackportLib 1.0.2+` |
 | **1.18.2** | `1.3.0` | Forge 40.x | 17 | `FrostBackportLib 1.0.2+` |
