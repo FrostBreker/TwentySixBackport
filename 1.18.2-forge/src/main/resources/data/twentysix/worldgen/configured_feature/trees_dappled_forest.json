@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "feature": "twentysix:red_poplar",
+        "chance": 0.295421
+      },
+      {
+        "feature": "twentysix:orange_poplar",
+        "chance": 0.503145
+      },
+      {
+        "feature": "twentysix:yellow_poplar",
+        "chance": 0.379747
+      },
+      {
+        "feature": "minecraft:spruce_checked",
+        "chance": 0.183673
+      }
+    ],
+    "default": "twentysix:fallen_poplar_tree"
+  }
+}

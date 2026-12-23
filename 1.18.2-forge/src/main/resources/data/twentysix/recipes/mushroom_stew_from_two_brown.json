@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "minecraft:mushroom_stew",
+    "count": 1
+  },
+  "group": "mushroom_stew",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound_stews"
+    }
+  ]
+}

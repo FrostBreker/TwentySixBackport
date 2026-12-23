@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top",
+  "textures": {
+    "bottom": "twentysix:block/poplar_door_bottom",
+    "top": "twentysix:block/poplar_door_top"
+  }
+}

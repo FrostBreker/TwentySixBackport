@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "twentysix:block/poplar_log",
+    "side": "twentysix:block/poplar_log"
+  }
+}

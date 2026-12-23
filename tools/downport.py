@@ -44,6 +44,8 @@ WRAPPED = {'uniform', 'clamped', 'clamped_normal', 'biased_to_bottom', 'trapezoi
 # Vanilla placed features added after the target version.
 MISSING_FEATURES = {'minecraft:ore_diamond_medium'}
 UNKNOWN_BIOMES = set() if N >= (1, 20) else {'minecraft:cherry_grove'}
+if N < (1, 19):
+    UNKNOWN_BIOMES |= {'minecraft:mangrove_swamp', 'minecraft:deep_dark'}
 
 
 def load(path):
@@ -69,6 +71,8 @@ def out_path(rel):
         if rest.startswith(a + '/'):
             rest = b + rest[len(a):]
             break
+    if N < (1, 19):
+        rest = re.sub(r'^(tags/)?worldgen/structure/', r'\1worldgen/configured_structure_feature/', rest)
     return 'data/%s/%s' % (ns, rest)
 
 
@@ -250,6 +254,8 @@ def convert(rel):
         return None
     if rel.endswith('.nbt'):
         return template(src, dst)
+    if '/biome_modifier/' in rel and N < (1, 19):
+        return None  # common/worldgen/BiomeSpawns
     if not rel.endswith('.json'):
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         return shutil.copyfile(src, dst)
@@ -278,10 +284,22 @@ def convert(rel):
         if '/template_pool/' in rel and N < (1, 19, 4):
             data['name'] = 'twentysix:' + rel.split('/template_pool/')[1][:-5]
             data.setdefault('fallback', 'minecraft:empty')
+        if '/biome/' in rel and N < (1, 19):
+            data['category'] = 'underground' if rel.endswith('caves.json') else 'forest'
+        if '/worldgen/structure/' in rel and N < (1, 19):
+            # The village feature is the plain jigsaw structure of this version (on the surface, 80 blocks).
+            data = {'type': 'minecraft:village', 'config': {'start_pool': data['start_pool'], 'size': data['size']},
+                    'biomes': data['biomes'], 'adapt_noise': data['terrain_adaptation'] != 'none',
+                    'spawn_overrides': data['spawn_overrides']}
         if '/structure_set/' in rel and N < (1, 20):
             data['structures'] = [s for s in data['structures'] if 'cherry_grove' not in s['structure']]
     elif rel.startswith('assets/') and '/models/' in rel and data.get('parent') == 'minecraft:item/template_music_disc' and N < (1, 20):
         data['parent'] = 'minecraft:item/generated'
+    elif rel.startswith('assets/') and '/models/block/' in rel and N < (1, 19):
+        door = re.fullmatch(r'minecraft:block/door_(top|bottom)_(left|right)(_open)?', data.get('parent', ''))
+        if door:
+            data['parent'] = 'minecraft:block/door_%s%s' % (door[1], '_rh' if (door[2] == 'left') == bool(door[3]) else '')
+        data.pop('render_type', None)
     save(dst, data)
     return dst
 
@@ -294,6 +312,27 @@ def data_maps():
     out['furnace_fuels'] = {k: v['burn_time'] for k, v in load(base + '/item/furnace_fuels.json')['values'].items()}
     out['parrot_imitations'] = {k: v['sound'] for k, v in load(base + '/entity_type/parrot_imitations.json')['values'].items()}
     save(os.path.join(DST, 'data/twentysix/vanilla_maps.json'), out)
+
+
+def render_layers():
+    """Before 1.19 the models cannot name their render layer: block -> layer, read by common/client/RenderLayers."""
+    out = {}
+    models = os.path.join(SRC, 'assets/twentysix/models')
+
+    def layer(model):
+        while model.startswith('twentysix:'):
+            data = load(os.path.join(models, model.split(':')[1] + '.json'))
+            if 'render_type' in data:
+                return data['render_type'].split(':')[-1]
+            model = data.get('parent', '')
+        return None
+
+    for path in sorted(glob.glob(os.path.join(SRC, 'assets/twentysix/blockstates/*.json'))):
+        found = {layer(m) for m in re.findall(r'"model": *"([^"]+)"', open(path, encoding='utf-8').read())} - {None, 'solid'}
+        if found:
+            assert len(found) == 1, path
+            out[os.path.basename(path)[:-5]] = found.pop()
+    save(os.path.join(DST, 'assets/twentysix/render_layers.json'), out)
 
 
 def main():
@@ -309,7 +348,9 @@ def main():
     save(os.path.join(DST, 'data/minecraft/tags/items/music_discs.json'), discs)
     save(os.path.join(DST, 'data/minecraft/tags/blocks/air.json'),
          {'replace': False, 'values': ['minecraft:air', 'minecraft:cave_air', 'minecraft:void_air']})
-    save(os.path.join(DST, 'data/twentysix/tags/worldgen/structure/on_jungle_pyramid_maps.json'),
+    if N < (1, 19):
+        render_layers()
+    save(os.path.join(DST, out_path('data/twentysix/tags/worldgen/structure/on_jungle_pyramid_maps.json')),
          {'replace': False, 'values': ['minecraft:jungle_pyramid']})
     if N < (1, 19, 3):
         # Particles without sprites need a (empty) description file here.

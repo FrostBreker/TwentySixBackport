@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:village",
+  "config": {
+    "start_pool": "twentysix:abandoned_camp/tent/bamboo_jungle",
+    "size": 2
+  },
+  "biomes": "#twentysix:has_structure/abandoned_camp_bamboo_jungle",
+  "adapt_noise": true,
+  "spawn_overrides": {}
+}

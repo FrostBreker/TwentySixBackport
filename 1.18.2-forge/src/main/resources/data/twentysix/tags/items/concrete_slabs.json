@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "twentysix:white_concrete_slab",
+    "twentysix:orange_concrete_slab",
+    "twentysix:magenta_concrete_slab",
+    "twentysix:light_blue_concrete_slab",
+    "twentysix:yellow_concrete_slab",
+    "twentysix:lime_concrete_slab",
+    "twentysix:pink_concrete_slab",
+    "twentysix:gray_concrete_slab",
+    "twentysix:light_gray_concrete_slab",
+    "twentysix:cyan_concrete_slab",
+    "twentysix:purple_concrete_slab",
+    "twentysix:blue_concrete_slab",
+    "twentysix:brown_concrete_slab",
+    "twentysix:green_concrete_slab",
+    "twentysix:red_concrete_slab",
+    "twentysix:black_concrete_slab"
+  ]
+}

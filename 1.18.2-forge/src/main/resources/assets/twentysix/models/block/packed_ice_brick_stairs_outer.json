@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "twentysix:block/packed_ice_bricks",
+    "side": "twentysix:block/packed_ice_bricks",
+    "top": "twentysix:block/packed_ice_bricks"
+  }
+}

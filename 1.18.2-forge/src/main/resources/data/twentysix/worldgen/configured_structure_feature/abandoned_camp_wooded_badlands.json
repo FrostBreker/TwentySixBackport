@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:village",
+  "config": {
+    "start_pool": "twentysix:abandoned_camp/tent/wooded_badlands",
+    "size": 2
+  },
+  "biomes": "#twentysix:has_structure/abandoned_camp_wooded_badlands",
+  "adapt_noise": true,
+  "spawn_overrides": {}
+}

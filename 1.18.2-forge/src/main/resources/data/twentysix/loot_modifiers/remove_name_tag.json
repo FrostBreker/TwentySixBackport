@@ -1,0 +1,21 @@
+{
+  "type": "twentysix:remove_items",
+  "items": [
+    "minecraft:name_tag"
+  ],
+  "conditions": [
+    {
+      "condition": "minecraft:alternative",
+      "terms": [
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "minecraft:chests/woodland_mansion"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "minecraft:chests/ancient_city"
+        }
+      ]
+    }
+  ]
+}

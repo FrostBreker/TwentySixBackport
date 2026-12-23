@@ -143,7 +143,7 @@ public final class BabyModels {
 
     /** True for a baby model baked by this class (an adult model class holding 26.x baby parts). */
     public static boolean isBabyModel(Object model) {
-        return model instanceof EntityModel<?> m && BAKED.containsValue(m);
+        return model instanceof EntityModel<?> m && (m == drownedOuter || BAKED.containsValue(m));
     }
 
     public static java.util.Set<EntityType<?>> types() {

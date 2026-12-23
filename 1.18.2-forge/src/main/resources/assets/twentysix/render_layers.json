@@ -1,0 +1,18 @@
+{
+  "brittle_ice": "translucent",
+  "golden_dandelion": "cutout",
+  "ice_crystal": "translucent",
+  "icicle": "translucent",
+  "orange_poplar_leaves": "cutout_mipped",
+  "poplar_door": "cutout",
+  "poplar_sapling": "cutout",
+  "poplar_trapdoor": "cutout",
+  "potted_golden_dandelion": "cutout",
+  "potted_poplar_sapling": "cutout",
+  "red_poplar_leaves": "cutout_mipped",
+  "red_shrub": "cutout",
+  "shelf_mushroom": "cutout",
+  "straw_bed": "cutout",
+  "sulfur_spike": "cutout",
+  "yellow_poplar_leaves": "cutout_mipped"
+}

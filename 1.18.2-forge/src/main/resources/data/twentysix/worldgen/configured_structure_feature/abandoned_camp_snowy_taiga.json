@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:village",
+  "config": {
+    "start_pool": "twentysix:abandoned_camp/tent/snowy_taiga",
+    "size": 2
+  },
+  "biomes": "#twentysix:has_structure/abandoned_camp_snowy_taiga",
+  "adapt_noise": true,
+  "spawn_overrides": {}
+}

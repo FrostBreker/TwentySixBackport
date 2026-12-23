@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "twentysix:white_cushion",
+    "twentysix:orange_cushion",
+    "twentysix:magenta_cushion",
+    "twentysix:light_blue_cushion",
+    "twentysix:yellow_cushion",
+    "twentysix:lime_cushion",
+    "twentysix:pink_cushion",
+    "twentysix:gray_cushion",
+    "twentysix:light_gray_cushion",
+    "twentysix:cyan_cushion",
+    "twentysix:purple_cushion",
+    "twentysix:blue_cushion",
+    "twentysix:brown_cushion",
+    "twentysix:green_cushion",
+    "twentysix:red_cushion",
+    "twentysix:black_cushion"
+  ]
+}

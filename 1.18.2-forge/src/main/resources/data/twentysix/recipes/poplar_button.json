@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "twentysix:poplar_planks"
+    }
+  ],
+  "result": {
+    "item": "twentysix:poplar_button",
+    "count": 1
+  },
+  "group": "wooden_button",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ]
+}

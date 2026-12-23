@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "twentysix:white_wool_slab",
+    "twentysix:orange_wool_slab",
+    "twentysix:magenta_wool_slab",
+    "twentysix:light_blue_wool_slab",
+    "twentysix:yellow_wool_slab",
+    "twentysix:lime_wool_slab",
+    "twentysix:pink_wool_slab",
+    "twentysix:gray_wool_slab",
+    "twentysix:light_gray_wool_slab",
+    "twentysix:cyan_wool_slab",
+    "twentysix:purple_wool_slab",
+    "twentysix:blue_wool_slab",
+    "twentysix:brown_wool_slab",
+    "twentysix:green_wool_slab",
+    "twentysix:red_wool_slab",
+    "twentysix:black_wool_slab"
+  ]
+}

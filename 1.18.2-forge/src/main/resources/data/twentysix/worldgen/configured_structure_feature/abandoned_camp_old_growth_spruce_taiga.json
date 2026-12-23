@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:village",
+  "config": {
+    "start_pool": "twentysix:abandoned_camp/tent/old_growth_spruce_taiga",
+    "size": 2
+  },
+  "biomes": "#twentysix:has_structure/abandoned_camp_old_growth_spruce_taiga",
+  "adapt_noise": true,
+  "spawn_overrides": {}
+}

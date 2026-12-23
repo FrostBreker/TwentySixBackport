@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "twentysix:calcite_stairs",
+    "twentysix:polished_calcite_stairs",
+    "twentysix:polished_calcite_brick_stairs",
+    "twentysix:packed_ice_brick_stairs",
+    "twentysix:snow_brick_stairs",
+    "twentysix:sulfur_stairs",
+    "twentysix:polished_sulfur_stairs",
+    "twentysix:sulfur_brick_stairs",
+    "twentysix:cinnabar_stairs",
+    "twentysix:polished_cinnabar_stairs",
+    "twentysix:cinnabar_brick_stairs",
+    "#twentysix:wool_stairs",
+    "#twentysix:concrete_stairs"
+  ]
+}
