@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "result": {
+    "item": "twentysix:cyan_concrete_slab",
+    "data": 0,
+    "count": 6
+  },
+  "group": "twentysix:concrete_slab",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:concrete",
+      "data": 9
+    }
+  }
+}

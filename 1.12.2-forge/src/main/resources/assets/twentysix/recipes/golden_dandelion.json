@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:tiny_takeover_golden_dandelion"
+    }
+  ],
+  "result": {
+    "item": "twentysix:golden_dandelion",
+    "data": 0,
+    "count": 1
+  },
+  "pattern": [
+    "###",
+    "#I#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:gold_nugget",
+      "data": 0
+    },
+    "I": {
+      "item": "minecraft:yellow_flower",
+      "data": 0
+    }
+  }
+}

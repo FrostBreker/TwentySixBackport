@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:chaos_cubed"
+    }
+  ],
+  "result": {
+    "item": "twentysix:chiseled_cinnabar",
+    "data": 0,
+    "count": 1
+  },
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "key": {
+    "#": {
+      "item": "twentysix:cinnabar_slab",
+      "data": 0
+    }
+  }
+}

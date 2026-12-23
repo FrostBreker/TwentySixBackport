@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "twentysix:polished_sulfur_slab"
+    },
+    "type=double": {
+      "model": "twentysix:polished_sulfur"
+    },
+    "type=top": {
+      "model": "twentysix:polished_sulfur_slab_top"
+    }
+  }
+}

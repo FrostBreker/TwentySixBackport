@@ -1,0 +1,8 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "bottom": "twentysix:block/cinnabar",
+    "side": "twentysix:block/cinnabar",
+    "top": "twentysix:block/cinnabar"
+  }
+}

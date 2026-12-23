@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "result": {
+    "item": "twentysix:light_blue_concrete_stairs",
+    "data": 0,
+    "count": 4
+  },
+  "group": "twentysix:concrete_stairs",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:concrete",
+      "data": 3
+    }
+  }
+}

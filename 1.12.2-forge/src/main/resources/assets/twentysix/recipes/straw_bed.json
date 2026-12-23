@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "result": {
+    "item": "twentysix:straw_bed",
+    "data": 0,
+    "count": 4
+  },
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:hay_block",
+      "data": 0
+    }
+  }
+}

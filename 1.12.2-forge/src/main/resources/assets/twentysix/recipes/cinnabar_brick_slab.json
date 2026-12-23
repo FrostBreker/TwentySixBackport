@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:chaos_cubed"
+    }
+  ],
+  "result": {
+    "item": "twentysix:cinnabar_brick_slab",
+    "data": 0,
+    "count": 6
+  },
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "twentysix:cinnabar_bricks",
+      "data": 0
+    }
+  }
+}

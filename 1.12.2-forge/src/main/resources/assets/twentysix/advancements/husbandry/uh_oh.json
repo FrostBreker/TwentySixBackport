@@ -1,0 +1,19 @@
+{
+  "parent": "minecraft:husbandry/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:tnt"
+    },
+    "title": {
+      "translate": "advancements.husbandry.uh_oh.title"
+    },
+    "description": {
+      "translate": "advancements.husbandry.uh_oh.description"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

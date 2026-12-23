@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "result": {
+    "item": "twentysix:poplar_fence",
+    "data": 0,
+    "count": 3
+  },
+  "group": "twentysix:wooden_fence",
+  "pattern": [
+    "W#W",
+    "W#W"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:stick",
+      "data": 0
+    },
+    "W": {
+      "item": "twentysix:poplar_planks",
+      "data": 0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "twentysix:snow_brick_slab"
+    },
+    "type=double": {
+      "model": "twentysix:snow_bricks"
+    },
+    "type=top": {
+      "model": "twentysix:snow_brick_slab_top"
+    }
+  }
+}

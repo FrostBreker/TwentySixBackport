@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:chaos_cubed"
+    }
+  ],
+  "result": {
+    "item": "twentysix:polished_sulfur_slab",
+    "data": 0,
+    "count": 6
+  },
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "twentysix:polished_sulfur",
+      "data": 0
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:tiny_takeover_name_tag"
+    }
+  ],
+  "result": {
+    "item": "minecraft:name_tag",
+    "data": 0,
+    "count": 1
+  },
+  "pattern": [
+    " X",
+    "# "
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:paper",
+      "data": 0
+    },
+    "X": {
+      "type": "forge:ore_dict",
+      "ore": "twentysixMetalNugget"
+    }
+  }
+}

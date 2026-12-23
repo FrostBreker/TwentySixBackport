@@ -1,0 +1,8 @@
+{
+  "parent": "twentysix:block/template_icicle_base",
+  "textures": {
+    "cross": "twentysix:block/icicle_base",
+    "side": "twentysix:block/icicle_side",
+    "top": "twentysix:block/icicle_top"
+  }
+}

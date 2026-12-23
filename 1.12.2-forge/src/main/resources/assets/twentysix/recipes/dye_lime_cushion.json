@@ -1,0 +1,83 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "result": {
+    "item": "twentysix:lime_cushion",
+    "data": 0,
+    "count": 1
+  },
+  "group": "twentysix:cushion_dye",
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "dyeLime"
+    },
+    [
+      {
+        "item": "twentysix:white_cushion",
+        "data": 0
+      },
+      {
+        "item": "twentysix:orange_cushion",
+        "data": 0
+      },
+      {
+        "item": "twentysix:magenta_cushion",
+        "data": 0
+      },
+      {
+        "item": "twentysix:light_blue_cushion",
+        "data": 0
+      },
+      {
+        "item": "twentysix:yellow_cushion",
+        "data": 0
+      },
+      {
+        "item": "twentysix:pink_cushion",
+        "data": 0
+      },
+      {
+        "item": "twentysix:gray_cushion",
+        "data": 0
+      },
+      {
+        "item": "twentysix:light_gray_cushion",
+        "data": 0
+      },
+      {
+        "item": "twentysix:cyan_cushion",
+        "data": 0
+      },
+      {
+        "item": "twentysix:purple_cushion",
+        "data": 0
+      },
+      {
+        "item": "twentysix:blue_cushion",
+        "data": 0
+      },
+      {
+        "item": "twentysix:brown_cushion",
+        "data": 0
+      },
+      {
+        "item": "twentysix:green_cushion",
+        "data": 0
+      },
+      {
+        "item": "twentysix:red_cushion",
+        "data": 0
+      },
+      {
+        "item": "twentysix:black_cushion",
+        "data": 0
+      }
+    ]
+  ]
+}

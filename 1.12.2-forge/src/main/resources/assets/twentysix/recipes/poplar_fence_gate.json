@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "result": {
+    "item": "twentysix:poplar_fence_gate",
+    "data": 0,
+    "count": 1
+  },
+  "group": "twentysix:wooden_fence_gate",
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:stick",
+      "data": 0
+    },
+    "W": {
+      "item": "twentysix:poplar_planks",
+      "data": 0
+    }
+  }
+}

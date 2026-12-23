@@ -1,0 +1,8 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "bottom": "twentysix:block/polished_calcite",
+    "side": "twentysix:block/polished_calcite",
+    "top": "twentysix:block/polished_calcite"
+  }
+}

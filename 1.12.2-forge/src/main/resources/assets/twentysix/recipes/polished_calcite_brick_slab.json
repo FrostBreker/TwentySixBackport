@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:deep_freeze"
+    }
+  ],
+  "result": {
+    "item": "twentysix:polished_calcite_brick_slab",
+    "data": 0,
+    "count": 6
+  },
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "twentysix:polished_calcite_bricks",
+      "data": 0
+    }
+  }
+}

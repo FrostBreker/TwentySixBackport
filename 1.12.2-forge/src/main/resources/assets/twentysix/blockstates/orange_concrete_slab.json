@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "twentysix:orange_concrete_slab"
+    },
+    "type=double": {
+      "model": "orange_concrete"
+    },
+    "type=top": {
+      "model": "twentysix:orange_concrete_slab_top"
+    }
+  }
+}

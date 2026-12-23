@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "twentysix:block/calcite_pillar_top",
+    "side": "twentysix:block/calcite_pillar_side"
+  }
+}

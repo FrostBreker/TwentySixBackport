@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:deep_freeze"
+    }
+  ],
+  "result": {
+    "item": "twentysix:calcite_wall",
+    "data": 0,
+    "count": 6
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "type": "forge:ore_dict",
+      "ore": "twentysixCalcite"
+    }
+  }
+}

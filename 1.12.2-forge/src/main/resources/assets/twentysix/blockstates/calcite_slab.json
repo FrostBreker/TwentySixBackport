@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "twentysix:calcite_slab"
+    },
+    "type=double": {
+      "model": "twentysix:calcite"
+    },
+    "type=top": {
+      "model": "twentysix:calcite_slab_top"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/half_slab",
+  "textures": {
+    "bottom": "twentysix:block/calcite",
+    "side": "twentysix:block/calcite",
+    "top": "twentysix:block/calcite"
+  }
+}

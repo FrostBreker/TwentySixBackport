@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "twentysix:cyan_concrete_slab"
+    },
+    "type=double": {
+      "model": "cyan_concrete"
+    },
+    "type=top": {
+      "model": "twentysix:cyan_concrete_slab_top"
+    }
+  }
+}

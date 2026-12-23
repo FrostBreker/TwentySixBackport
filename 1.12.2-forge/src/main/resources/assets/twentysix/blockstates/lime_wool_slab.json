@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "twentysix:lime_wool_slab"
+    },
+    "type=double": {
+      "model": "lime_wool"
+    },
+    "type=top": {
+      "model": "twentysix:lime_wool_slab_top"
+    }
+  }
+}

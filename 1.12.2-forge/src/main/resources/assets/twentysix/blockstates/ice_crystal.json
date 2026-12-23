@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "twentysix:ice_crystal",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "twentysix:ice_crystal",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "twentysix:ice_crystal",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "twentysix:ice_crystal",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "twentysix:ice_crystal"
+    },
+    "facing=west": {
+      "model": "twentysix:ice_crystal",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

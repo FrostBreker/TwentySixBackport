@@ -1,0 +1,6 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "twentysix:block/sulfur_spike_up_middle"
+  }
+}

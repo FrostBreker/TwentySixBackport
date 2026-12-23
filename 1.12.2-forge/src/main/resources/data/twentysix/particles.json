@@ -1,0 +1,82 @@
+{
+  "freezing": [
+    "twentysix:freezing_0",
+    "twentysix:freezing_1",
+    "twentysix:freezing_2",
+    "twentysix:freezing_3",
+    "twentysix:freezing_4",
+    "twentysix:freezing_5"
+  ],
+  "geyser": [],
+  "geyser_base": [
+    "twentysix:geyser_base_01",
+    "twentysix:geyser_base_02",
+    "twentysix:geyser_base_03",
+    "twentysix:geyser_base_04",
+    "twentysix:geyser_base_05",
+    "twentysix:geyser_base_06",
+    "twentysix:geyser_base_07",
+    "twentysix:geyser_base_08"
+  ],
+  "geyser_plume": [
+    "twentysix:geyser_plume_01",
+    "twentysix:geyser_plume_02",
+    "twentysix:geyser_plume_03",
+    "twentysix:geyser_plume_04",
+    "twentysix:geyser_plume_05",
+    "twentysix:geyser_plume_06",
+    "twentysix:geyser_plume_07",
+    "twentysix:geyser_plume_08"
+  ],
+  "geyser_poof": [
+    "twentysix:geyser_poof_01",
+    "twentysix:geyser_poof_02",
+    "twentysix:geyser_poof_03",
+    "twentysix:geyser_poof_04",
+    "twentysix:geyser_poof_05",
+    "twentysix:geyser_poof_06",
+    "twentysix:geyser_poof_07",
+    "twentysix:geyser_poof_08"
+  ],
+  "noxious_gas": [
+    "twentysix:noxious_gas_01",
+    "twentysix:noxious_gas_02",
+    "twentysix:noxious_gas_03",
+    "twentysix:noxious_gas_04",
+    "twentysix:noxious_gas_05",
+    "twentysix:noxious_gas_06",
+    "twentysix:noxious_gas_07",
+    "twentysix:noxious_gas_08"
+  ],
+  "noxious_gas_cloud": [],
+  "orange_poplar_leaves": [
+    "twentysix:orange_poplar_1",
+    "twentysix:orange_poplar_2",
+    "twentysix:orange_poplar_3",
+    "twentysix:orange_poplar_4"
+  ],
+  "pause_mob_growth": [
+    "twentysix:glint"
+  ],
+  "red_poplar_leaves": [
+    "twentysix:red_poplar_1",
+    "twentysix:red_poplar_2",
+    "twentysix:red_poplar_3",
+    "twentysix:red_poplar_4"
+  ],
+  "reset_mob_growth": [
+    "twentysix:glint"
+  ],
+  "sulfur_bubbles": [
+    "twentysix:bubble_white"
+  ],
+  "sulfur_cube_goo": [
+    "twentysix:sulfur_cube_goo"
+  ],
+  "yellow_poplar_leaves": [
+    "twentysix:yellow_poplar_1",
+    "twentysix:yellow_poplar_2",
+    "twentysix:yellow_poplar_3",
+    "twentysix:yellow_poplar_4"
+  ]
+}

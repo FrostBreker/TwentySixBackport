@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "result": {
+    "item": "twentysix:stripped_poplar_wood",
+    "data": 0,
+    "count": 3
+  },
+  "group": "twentysix:bark",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "twentysix:stripped_poplar_log",
+      "data": 0
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "result": {
+    "item": "twentysix:blue_cushion",
+    "data": 0,
+    "count": 1
+  },
+  "group": "twentysix:cushion",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "twentysix:blue_wool_slab",
+      "data": 0
+    }
+  }
+}
