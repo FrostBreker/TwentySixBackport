@@ -24,7 +24,7 @@ import net.minecraftforge.fml.common.event.FMLServerStartingEvent;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
-@Mod(modid = TwentySixMod.MOD_ID, name = "TwentySix Backport", version = "1.3.0-1.12.2", dependencies = "required-after:frostbackport@[1.0.2,)")
+@Mod(modid = TwentySixMod.MOD_ID, name = "TwentySix Backport", version = "1.3.1-1.12.2", dependencies = "required-after:frostbackport@[1.0.2,)")
 public class TwentySixMod {
     public static final String MOD_ID = "twentysix";
     public static final Logger LOGGER = LogManager.getLogger(MOD_ID);

@@ -1,6 +1,6 @@
 # TwentySix Backport — NeoForge 1.21.1
 
-## À venir
+## 1.3.2
 
 ### Corrections
 - Le bibliothécaire de niveau maître ne vend plus d'étiquette : il vend des bougies, comme en 26.1.

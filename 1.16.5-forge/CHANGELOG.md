@@ -1,6 +1,6 @@
 # TwentySix Backport — Forge 1.16.5
 
-## À venir
+## 1.3.1
 
 ### Corrections
 - Un coussin frappé par la foudre laisse son objet au sol au lieu de le perdre.

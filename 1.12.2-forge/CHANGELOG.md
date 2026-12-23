@@ -1,6 +1,6 @@
 # TwentySix Backport — Forge 1.12.2
 
-## À venir
+## 1.3.1
 
 ### Corrections
 - Les œufs d'apparition du Frostbite et du cube de soufre font apparaître leur mob.
