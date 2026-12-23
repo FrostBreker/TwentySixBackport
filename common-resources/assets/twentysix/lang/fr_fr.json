@@ -279,5 +279,7 @@
   "subtitles.event.mob_effect.freezing": "Commence à geler",
   "subtitles.item.bucket.fill_sulfur_cube": "Cube de soufre récupéré",
   "subtitles.item.golden_dandelion.unuse": "Croissance relancée",
-  "subtitles.item.golden_dandelion.use": "Croissance interrompue"
+  "subtitles.item.golden_dandelion.use": "Croissance interrompue",
+  "item.twentysix.music_disc_flurry.desc": "Hyper Potions - Flurry",
+  "item.twentysix.music_disc_bounce.desc": "fingerspit - Bounce"
 }

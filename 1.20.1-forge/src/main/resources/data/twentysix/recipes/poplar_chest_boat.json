@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:chest"
+    },
+    {
+      "item": "twentysix:poplar_boat"
+    }
+  ],
+  "result": {
+    "item": "twentysix:poplar_chest_boat",
+    "count": 1
+  },
+  "group": "chest_boat",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ]
+}

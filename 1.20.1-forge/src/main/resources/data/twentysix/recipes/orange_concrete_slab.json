@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "minecraft:orange_concrete"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "item": "twentysix:orange_concrete_slab",
+    "count": 6
+  },
+  "group": "concrete_slab",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ]
+}

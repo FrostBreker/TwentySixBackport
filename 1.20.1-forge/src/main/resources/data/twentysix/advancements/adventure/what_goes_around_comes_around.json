@@ -1,0 +1,46 @@
+{
+  "parent": "minecraft:adventure/kill_a_mob",
+  "criteria": {
+    "kill_frostbite_with_ice_ball": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "twentysix:frostbite"
+            }
+          }
+        ],
+        "killing_blow": {
+          "direct_entity": {
+            "type": "twentysix:ice_ball"
+          },
+          "tags": [
+            {
+              "id": "minecraft:is_projectile",
+              "expected": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "twentysix:ice_ball"
+    },
+    "title": {
+      "translate": "advancements.adventure.what_goes_around_comes_around.title"
+    },
+    "description": {
+      "translate": "advancements.adventure.what_goes_around_comes_around.description"
+    }
+  },
+  "requirements": [
+    [
+      "kill_frostbite_with_ice_ball"
+    ]
+  ]
+}

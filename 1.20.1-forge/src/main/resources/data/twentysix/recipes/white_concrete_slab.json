@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "minecraft:white_concrete"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "item": "twentysix:white_concrete_slab",
+    "count": 6
+  },
+  "group": "concrete_slab",
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ]
+}

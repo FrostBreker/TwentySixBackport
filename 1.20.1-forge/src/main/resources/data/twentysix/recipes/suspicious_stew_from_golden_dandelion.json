@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "suspicious_stew",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "twentysix:mushrooms"
+    },
+    {
+      "tag": "twentysix:mushrooms"
+    },
+    {
+      "item": "twentysix:golden_dandelion"
+    }
+  ],
+  "result": {
+    "item": "minecraft:suspicious_stew",
+    "count": 1,
+    "nbt": "{Effects:[{EffectId:23,EffectDuration:7,\"forge:effect_id\":\"minecraft:saturation\"}]}"
+  },
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:tiny_takeover_golden_dandelion"
+    }
+  ]
+}

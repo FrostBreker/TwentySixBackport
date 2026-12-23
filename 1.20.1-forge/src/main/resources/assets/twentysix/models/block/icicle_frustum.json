@@ -1,0 +1,7 @@
+{
+  "parent": "twentysix:block/template_icicle",
+  "textures": {
+    "cross": "twentysix:block/icicle_frustum"
+  },
+  "render_type": "minecraft:translucent"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "twentysix:block/polished_sulfur",
+    "side": "twentysix:block/polished_sulfur",
+    "top": "twentysix:block/polished_sulfur"
+  }
+}

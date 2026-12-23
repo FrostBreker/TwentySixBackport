@@ -3,7 +3,7 @@
   "category": "building",
   "ingredients": [
     {
-      "tag": "minecraft:poplar_logs"
+      "tag": "twentysix:poplar_logs"
     }
   ],
   "result": {

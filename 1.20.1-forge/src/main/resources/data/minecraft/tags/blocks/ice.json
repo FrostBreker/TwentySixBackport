@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "twentysix:packed_ice_bricks",
+    "twentysix:chiseled_packed_ice",
+    "twentysix:brittle_ice"
+  ]
+}

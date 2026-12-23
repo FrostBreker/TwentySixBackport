@@ -1,0 +1,41 @@
+{
+  "type": "twentysix:fallen_tree",
+  "config": {
+    "trunk_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "twentysix:poplar_log",
+        "Properties": {
+          "axis": "y"
+        }
+      }
+    },
+    "log_length": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 4,
+        "max_inclusive": 7
+      }
+    },
+    "stump_decorators": [],
+    "log_decorators": [
+      {
+        "type": "twentysix:attached_to_logs",
+        "probability": 0.1,
+        "block_provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "minecraft:brown_mushroom"
+          }
+        },
+        "directions": [
+          "up"
+        ]
+      },
+      {
+        "type": "twentysix:shelf_mushroom",
+        "probability": 0.8
+      }
+    ]
+  }
+}
