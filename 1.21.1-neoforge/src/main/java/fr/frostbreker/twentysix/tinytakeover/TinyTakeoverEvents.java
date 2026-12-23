@@ -11,7 +11,6 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.ItemTags;
-import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
@@ -31,7 +30,6 @@ import net.minecraft.world.entity.npc.VillagerProfession;
 import net.minecraft.world.entity.npc.VillagerTrades;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.trading.MerchantOffer;
 import net.minecraft.world.level.block.NoteBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -213,12 +211,8 @@ public final class TinyTakeoverEvents {
         master.add(new BasicItemListing(3, new ItemStack(Items.RED_CANDLE), 12, 30, 0.05F));
     }
 
+    /** Read from the field: since 1.21 this listing needs a trader in a level to make an offer. */
     private static boolean sellsNameTag(VillagerTrades.ItemListing listing) {
-        try {
-            MerchantOffer offer = listing.getOffer(null, RandomSource.create(0L));
-            return offer != null && offer.getResult().is(Items.NAME_TAG);
-        } catch (RuntimeException e) {
-            return false;
-        }
+        return listing instanceof VillagerTrades.ItemsForEmeralds items && items.itemStack.is(Items.NAME_TAG);
     }
 }

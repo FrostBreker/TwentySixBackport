@@ -1,5 +1,18 @@
 # TwentySix Backport — Forge 1.12.2
 
+## À venir
+
+### Corrections
+- Les œufs d'apparition du Frostbite et du cube de soufre font apparaître leur mob.
+- Le cube de soufre avale les minerais, la terre cuite, le béton, le béton en poudre et la terre cuite émaillée.
+- Les planches de peuplier donnent le bouton, la plaque de pression, la trappe et le panneau en peuplier, et non ceux en chêne.
+- Les coffres des campements contiennent des cartes : autres campements, mine abandonnée, pyramides et manoir.
+- La porte en peuplier est dans l'onglet créatif.
+- Un petit cube de soufre qui grandit prend tout de suite sa hitbox d'adulte.
+- Les pointes de soufre ne poussent plus au-delà de trois blocs.
+- Les coffres du manoir ne contiennent plus d'étiquette, comme en 26.1.
+- Le rebond sur les lits a la valeur de 26.2.
+
 ## 1.3.0
 
 Première version pour Minecraft 1.12.2. Contenu détaillé : [changelog de la 1.21.1](../1.21.1-neoforge/CHANGELOG.md).

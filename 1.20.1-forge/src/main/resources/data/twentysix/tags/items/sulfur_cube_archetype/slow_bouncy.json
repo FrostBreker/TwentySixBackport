@@ -326,35 +326,137 @@
       "required": false
     },
     {
-      "id": "#minecraft:concrete",
+      "id": "minecraft:white_concrete",
       "required": false
     },
     {
-      "id": "#minecraft:coal_ores",
+      "id": "minecraft:orange_concrete",
       "required": false
     },
     {
-      "id": "#minecraft:lapis_ores",
+      "id": "minecraft:magenta_concrete",
       "required": false
     },
     {
-      "id": "#minecraft:redstone_ores",
+      "id": "minecraft:light_blue_concrete",
       "required": false
     },
     {
-      "id": "#minecraft:diamond_ores",
+      "id": "minecraft:yellow_concrete",
       "required": false
     },
     {
-      "id": "#minecraft:emerald_ores",
+      "id": "minecraft:lime_concrete",
       "required": false
     },
     {
-      "id": "#minecraft:terracotta",
+      "id": "minecraft:pink_concrete",
       "required": false
     },
     {
-      "id": "#minecraft:glazed_terracotta",
+      "id": "minecraft:gray_concrete",
+      "required": false
+    },
+    {
+      "id": "minecraft:light_gray_concrete",
+      "required": false
+    },
+    {
+      "id": "minecraft:cyan_concrete",
+      "required": false
+    },
+    {
+      "id": "minecraft:purple_concrete",
+      "required": false
+    },
+    {
+      "id": "minecraft:blue_concrete",
+      "required": false
+    },
+    {
+      "id": "minecraft:brown_concrete",
+      "required": false
+    },
+    {
+      "id": "minecraft:green_concrete",
+      "required": false
+    },
+    {
+      "id": "minecraft:red_concrete",
+      "required": false
+    },
+    {
+      "id": "minecraft:black_concrete",
+      "required": false
+    },
+    "#minecraft:coal_ores",
+    "#minecraft:lapis_ores",
+    "#minecraft:redstone_ores",
+    "#minecraft:diamond_ores",
+    "#minecraft:emerald_ores",
+    "#minecraft:terracotta",
+    {
+      "id": "minecraft:white_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:orange_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:magenta_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:light_blue_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:yellow_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:lime_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:pink_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:gray_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:light_gray_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:cyan_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:purple_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:blue_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:brown_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:green_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:red_glazed_terracotta",
+      "required": false
+    },
+    {
+      "id": "minecraft:black_glazed_terracotta",
       "required": false
     },
     {

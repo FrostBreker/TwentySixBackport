@@ -163,6 +163,12 @@ def amount(v):
     return {'min': v['min'], 'max': v['max']} if isinstance(v, dict) else v
 
 
+# Treasure map -> structure of 1.12 or variant of camp. Those of the 1.21.1 table that 1.16.5 leaves out are added by loot().
+MAPS = {'buried_mineshaft': 'Mineshaft', 'desert_pyramid': 'desert_pyramid', 'jungle_pyramid': 'jungle_pyramid', 'woodland_mansion': 'Mansion',
+        'birch_forest_camp': 'camp/birch_forest', 'dappled_forest_camp': 'camp/dappled_forest', 'flower_forest_camp': 'camp/flower_forest',
+        'swamp_camp': 'camp/swamp', 'windswept_forest_camp': 'camp/windswept_forest'}
+
+
 def loot():
     for sub in ('chests', 'barrels', 'entities'):
         for n in names(D + 'loot_tables/' + sub):
@@ -171,7 +177,11 @@ def loot():
             for i, p in enumerate(t.get('pools', [])):
                 entries = []
                 for e in p['entries']:
-                    if 'exploration_map' in json.dumps(e):
+                    found = re.search(r'filled_map\.twentysix\.(\w+)_map', json.dumps(e))
+                    if found:
+                        if found[1] in MAPS:
+                            entries.append({'type': 'item', 'name': 'minecraft:map', 'weight': e.get('weight', 1), 'entryName': found[1],
+                                            'functions': [{'function': 'twentysix:treasure_map', 'destination': MAPS[found[1]], 'name': found[0]}]})
                         continue
                     name, data = item(e['name'])
                     functions = []

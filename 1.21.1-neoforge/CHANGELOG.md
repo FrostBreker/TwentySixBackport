@@ -1,5 +1,12 @@
 # TwentySix Backport — NeoForge 1.21.1
 
+## À venir
+
+### Corrections
+- Le bibliothécaire de niveau maître ne vend plus d'étiquette : il vend des bougies, comme en 26.1.
+- Un coussin frappé par la foudre laisse son objet au sol au lieu de le perdre.
+- Le cube de soufre avale le béton, le béton en poudre, la terre cuite émaillée et la mousse.
+
 ## 1.3.1
 
 ### Corrections

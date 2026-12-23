@@ -54,7 +54,7 @@
       "required": false
     },
     {
-      "id": "#minecraft:moss_blocks",
+      "id": "cavesandcliffs:moss_block",
       "required": false
     },
     {

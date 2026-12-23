@@ -1,14 +1,8 @@
 {
   "replace": false,
   "values": [
-    {
-      "id": "#minecraft:stone_ore_replaceables",
-      "required": false
-    },
-    {
-      "id": "#minecraft:deepslate_ore_replaceables",
-      "required": false
-    },
+    "#minecraft:stone_ore_replaceables",
+    "#minecraft:deepslate_ore_replaceables",
     "#twentysix:height_specific_ore_replaceables",
     "#twentysix:ice_cave_ore_replaceables"
   ]

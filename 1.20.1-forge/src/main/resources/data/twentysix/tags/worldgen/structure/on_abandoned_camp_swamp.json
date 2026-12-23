@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "twentysix:abandoned_camp_swamp"
+    {
+      "id": "twentysix:abandoned_camp_swamp",
+      "required": false
+    }
   ]
 }

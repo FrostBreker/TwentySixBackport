@@ -18,7 +18,11 @@
       "required": false
     },
     {
-      "id": "#minecraft:wart_blocks",
+      "id": "minecraft:nether_wart_block",
+      "required": false
+    },
+    {
+      "id": "minecraft:warped_wart_block",
       "required": false
     },
     {

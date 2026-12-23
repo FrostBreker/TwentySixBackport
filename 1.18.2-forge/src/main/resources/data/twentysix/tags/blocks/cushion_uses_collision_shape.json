@@ -1,9 +1,6 @@
 {
   "replace": false,
   "values": [
-    {
-      "id": "#minecraft:cauldrons",
-      "required": false
-    }
+    "#minecraft:cauldrons"
   ]
 }

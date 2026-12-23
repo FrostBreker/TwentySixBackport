@@ -1,5 +1,12 @@
 # TwentySix Backport — Forge 1.16.5
 
+## À venir
+
+### Corrections
+- Un coussin frappé par la foudre laisse son objet au sol au lieu de le perdre.
+- Le cube de soufre avale les planches, les bûches, la laine, les minerais, la terre cuite, le béton, le béton en poudre et la terre cuite émaillée.
+- Le coffre secret des campements peut contenir la carte de la pyramide de la jungle.
+
 ## 1.3.0
 
 Première version pour Minecraft 1.16.5. Contenu détaillé : [changelog de la 1.21.1](../1.21.1-neoforge/CHANGELOG.md).

@@ -78,10 +78,20 @@ public final class AbandonedCamp {
 
     /** The middle of the nearest camp, or null. */
     public static @Nullable BlockPos locate(World level, BlockPos from) {
+        return locate(level, from, null, 100);
+    }
+
+    /** The middle of the nearest camp of this variant; null in a biome that has this variant itself, or without one nearby. */
+    public static @Nullable BlockPos locateOther(World level, BlockPos from, String wanted, int maxCells) {
+        Biome biome = level.getBiomeProvider().getBiome(from, Biomes.PLAINS);
+        return wanted.equals(CAMPS.get(String.valueOf(biome.getRegistryName()))) ? null : locate(level, from, wanted, maxCells);
+    }
+
+    private static @Nullable BlockPos locate(World level, BlockPos from, @Nullable String wanted, int maxCells) {
         int spacing = spacing();
         int cellX = Math.floorDiv(from.getX() >> 4, spacing);
         int cellZ = Math.floorDiv(from.getZ() >> 4, spacing);
-        for (int radius = 0; enabled() && radius < 100; radius++) {
+        for (int radius = 0; enabled() && radius < maxCells; radius++) {
             BlockPos best = null;
             for (int x = cellX - radius; x <= cellX + radius; x++) {
                 for (int z = cellZ - radius; z <= cellZ + radius; z++) {
@@ -90,7 +100,11 @@ public final class AbandonedCamp {
                     }
                     ChunkPos chunk = candidate(level, x, z, spacing);
                     BlockPos pos = new BlockPos(chunk.x * 16 + 16, from.getY(), chunk.z * 16 + 16);
-                    if (variant(level, chunk) != null && (best == null || pos.distanceSq(from) < best.distanceSq(from))) {
+                    if (best != null && pos.distanceSq(from) >= best.distanceSq(from)) {
+                        continue;
+                    }
+                    String variant = variant(level, chunk);
+                    if (variant != null && (wanted == null || wanted.equals(variant))) {
                         best = pos;
                     }
                 }

@@ -21,16 +21,21 @@
       "id": "cavesandcliffs:raw_iron_block",
       "required": false
     },
+    "#minecraft:gold_ores",
     {
-      "id": "#minecraft:gold_ores",
+      "id": "minecraft:iron_ore",
       "required": false
     },
     {
-      "id": "#minecraft:iron_ores",
+      "id": "cavesandcliffs:deepslate_iron_ore",
       "required": false
     },
     {
-      "id": "#minecraft:copper_ores",
+      "id": "cavesandcliffs:copper_ore",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:deepslate_copper_ore",
       "required": false
     },
     {

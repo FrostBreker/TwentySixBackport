@@ -1,5 +1,11 @@
 # TwentySix Backport — Forge 1.20.1
 
+## À venir
+
+### Corrections
+- Un coussin frappé par la foudre laisse son objet au sol au lieu de le perdre.
+- Le cube de soufre avale le béton, le béton en poudre, la terre cuite émaillée et la mousse.
+
 ## 1.3.0
 
 Première version pour Minecraft 1.20.1. Contenu détaillé : [changelog de la 1.21.1](../1.21.1-neoforge/CHANGELOG.md).

@@ -323,6 +323,77 @@
           ]
         }
       ]
+    },
+    {
+      "name": "pool2",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:map",
+          "weight": 1,
+          "entryName": "birch_forest_camp",
+          "functions": [
+            {
+              "function": "twentysix:treasure_map",
+              "destination": "camp/birch_forest",
+              "name": "filled_map.twentysix.birch_forest_camp_map"
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "minecraft:map",
+          "weight": 1,
+          "entryName": "dappled_forest_camp",
+          "functions": [
+            {
+              "function": "twentysix:treasure_map",
+              "destination": "camp/dappled_forest",
+              "name": "filled_map.twentysix.dappled_forest_camp_map"
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "minecraft:map",
+          "weight": 1,
+          "entryName": "flower_forest_camp",
+          "functions": [
+            {
+              "function": "twentysix:treasure_map",
+              "destination": "camp/flower_forest",
+              "name": "filled_map.twentysix.flower_forest_camp_map"
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "minecraft:map",
+          "weight": 1,
+          "entryName": "swamp_camp",
+          "functions": [
+            {
+              "function": "twentysix:treasure_map",
+              "destination": "camp/swamp",
+              "name": "filled_map.twentysix.swamp_camp_map"
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "minecraft:map",
+          "weight": 1,
+          "entryName": "windswept_forest_camp",
+          "functions": [
+            {
+              "function": "twentysix:treasure_map",
+              "destination": "camp/windswept_forest",
+              "name": "filled_map.twentysix.windswept_forest_camp_map"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

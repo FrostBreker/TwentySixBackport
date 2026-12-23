@@ -7,6 +7,7 @@ Reads 1.21.1-neoforge/src/main/resources and rewrites VERSION-forge/src/main/res
 first (nothing there is edited by hand: files that only exist for one version live in tools/overlay/VERSION).
 The ids known by the target version are read from the client-extra jar of the ForgeGradle cache.
 """
+import functools
 import glob
 import gzip
 import json
@@ -46,7 +47,7 @@ if N < (1, 17):
     path = os.path.join(ROOT, '../CavesAndCliffsBackport/1.16.5-forge/src/main/resources/assets/cavesandcliffs/blockstates')
     CAVES_AND_CLIFFS = {f[:-5] for f in os.listdir(path)}
 # Structure of the older explorer maps (one structure, not a tag); the others do not exist yet.
-MAP_STRUCTURES = {'desert_pyramid': 'desert_pyramid', 'jungle_pyramid': 'jungle_pyramid', 'mineshaft': 'mineshaft',
+MAP_STRUCTURES = {'desert_pyramid': 'desert_pyramid', 'jungle_explorer': 'jungle_pyramid', 'jungle_pyramid': 'jungle_pyramid', 'mineshaft': 'mineshaft',
                   'ocean_ruin_warm': 'ocean_ruin', 'woodland_explorer': 'mansion'}
 OLD_BIOMES = {'old_growth_birch_forest': 'tall_birch_forest', 'old_growth_pine_taiga': 'giant_tree_taiga',
               'old_growth_spruce_taiga': 'giant_spruce_taiga', 'sparse_jungle': 'jungle_edge', 'windswept_forest': 'wooded_mountains',
@@ -103,6 +104,20 @@ def known(kind, value):
     return value[10:] in pool or value == 'minecraft:air'
 
 
+def vanilla_entries(kind, name):
+    """The entries of a 1.21.1 vanilla tag that exist in the target version, without references."""
+    out = []
+    for v in json.loads(vanilla_server().read('data/minecraft/tags/%s/%s.json' % (kind, name)))['values']:
+        v = v['id'] if isinstance(v, dict) else v
+        if v.startswith('#'):
+            out += vanilla_entries(kind, v[11:])
+        elif known(kind, v):
+            out.append({'id': v, 'required': False})
+        elif v[10:] in CAVES_AND_CLIFFS:
+            out.append({'id': 'cavesandcliffs:' + v[10:], 'required': False})
+    return out
+
+
 def tag(kind, data):
     values = []
     for v in data['values']:
@@ -123,8 +138,14 @@ def tag(kind, data):
         if ident.startswith('#c:'):
             v = {'id': '#forge:' + ident[3:], 'required': False}
         elif ident.startswith('#minecraft:'):
-            # Vanilla tags may be missing in older versions.
-            v = {'id': ident, 'required': False}
+            path = 'data/minecraft/tags/%s/%s.json' % (kind, ident[11:])
+            if os.path.exists(os.path.join(SRC, path)) or out_path(path) in names:
+                # Always there, so not optional: 1.16.5 drops an optional tag that is loaded later than this one.
+                v = ident
+            else:
+                # The target version does not have this tag: its content is written instead.
+                values += [i for i in vanilla_entries(kind, ident[11:]) if i not in values]
+                continue
         elif kind not in ('block', 'item') and (ident.startswith('minecraft:') or 'abandoned_camp' in ident):
             v = {'id': ident, 'required': False}
         values.append(v)
@@ -409,6 +430,13 @@ def render_layers():
     save(os.path.join(DST, 'assets/twentysix/render_layers.json'), out)
 
 
+@functools.lru_cache(None)
+def vanilla_server():
+    outer = zipfile.ZipFile(VANILLA_TAGS)
+    name = 'META-INF/versions/1.21.1/server-1.21.1.jar'
+    return zipfile.ZipFile(outer.open(name)) if name in outer.namelist() else outer
+
+
 def vanilla_tag(name, server):
     path = 'data/minecraft/tags/block/%s.json' % name
     return json.loads(server.read(path))['values'] if path in server.namelist() else None
@@ -416,9 +444,7 @@ def vanilla_tag(name, server):
 
 def gen_tags():
     """Block tags of the world generation files, resolved to blocks: common/gen/Gen reads them before any datapack."""
-    with zipfile.ZipFile(VANILLA_TAGS) as outer:
-        name = 'META-INF/versions/1.21.1/server-1.21.1.jar'
-        server = zipfile.ZipFile(outer.open(name)) if name in outer.namelist() else zipfile.ZipFile(VANILLA_TAGS)
+    server = vanilla_server()
 
     def resolve(ident):
         ns, name = ident.split(':')

@@ -21,10 +21,13 @@ import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.EnumActionResult;
 import net.minecraft.util.EnumParticleTypes;
+import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.SoundCategory;
 import net.minecraft.util.SoundEvent;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.WorldServer;
+import net.minecraft.world.storage.loot.LootPool;
+import net.minecraftforge.event.LootTableLoadEvent;
 import net.minecraftforge.event.entity.EntityJoinWorldEvent;
 import net.minecraftforge.event.entity.living.BabyEntitySpawnEvent;
 import net.minecraftforge.event.entity.living.LivingEvent;
@@ -36,6 +39,7 @@ import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import java.util.List;
 
 public final class TinyTakeoverEvents {
+    private static final ResourceLocation WOODLAND_MANSION = new ResourceLocation("chests/woodland_mansion");
     private TinyTakeoverEvents() {
     }
 
@@ -152,6 +156,20 @@ public final class TinyTakeoverEvents {
             level.playSound(null, pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5, TTSounds.get(sound), SoundCategory.RECORDS,
                     3.0F, (float) Math.pow(2.0, (note - 12) / 12.0));
             level.spawnParticle(EnumParticleTypes.NOTE, pos.getX() + 0.5, pos.getY() + 1.2, pos.getZ() + 0.5, 0, note / 24.0, 0.0, 0.0, 1.0);
+        }
+    }
+
+    /** 26.1: no name tag in the chests of the woodland mansion. */
+    @SubscribeEvent
+    public static void onLootTableLoad(LootTableLoadEvent event) {
+        if (!WOODLAND_MANSION.equals(event.getName()) || !TinyTakeoverModule.nameTagChanges()) {
+            return;
+        }
+        for (String name : new String[]{"main", "pool0", "pool1", "pool2", "pool3"}) {
+            LootPool pool = event.getTable().getPool(name);
+            if (pool != null) {
+                pool.removeEntry("minecraft:name_tag");
+            }
         }
     }
 }

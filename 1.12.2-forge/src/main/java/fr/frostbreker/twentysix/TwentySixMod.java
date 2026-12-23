@@ -39,6 +39,7 @@ public class TwentySixMod {
     public void preInit(FMLPreInitializationEvent event) {
         TwentySixConfig.SPEC.load(event.getSuggestedConfigurationFile());
         ModNetwork.register();
+        fr.frostbreker.twentysix.common.item.TreasureMapFunction.register();
         MinecraftForge.EVENT_BUS.register(VanillaMaps.class);
         MinecraftForge.EVENT_BUS.register(KnownMovement.class);
         MinecraftForge.EVENT_BUS.register(Frost.class);

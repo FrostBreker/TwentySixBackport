@@ -10,8 +10,6 @@ import net.minecraft.network.syncher.EntityDataAccessor;
 import net.minecraft.network.syncher.EntityDataSerializers;
 import net.minecraft.network.syncher.SynchedEntityData;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.server.MinecraftServer;
-import net.minecraft.server.TickTask;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.tags.BlockTags;
@@ -179,12 +177,10 @@ public class Cushion extends BlockAttachedEntity {
         if (causedBy instanceof Player player && player.getAbilities().instabuild) {
             return;
         }
-        ItemEntity item = this.spawnAtLocation(this.getCushionItemStack());
-        // 26.x setInvulnerableTime(20): the dropped item survives the fire of the lightning.
-        MinecraftServer server = level.getServer();
-        if (item != null && causedBy instanceof LightningBolt) {
-            item.setInvulnerable(true);
-            server.tell(new TickTask(server.getTickCount() + LIGHTNING_DROP_INVULNERABLE_TICKS, () -> item.setInvulnerable(false)));
+        if (causedBy instanceof LightningBolt) {
+            level.addFreshEntity(new LightningDrop(level, this.getX(), this.getY(), this.getZ(), this.getCushionItemStack()));
+        } else {
+            this.spawnAtLocation(this.getCushionItemStack());
         }
     }
 
@@ -280,5 +276,25 @@ public class Cushion extends BlockAttachedEntity {
             super.readAdditionalSaveData(tag);
         }
         this.setColor(DyeColor.byName(tag.getString("color"), DEFAULT_COLOR));
+    }
+
+    /** 26.x setInvulnerableTime(20): the item of a struck cushion survives the lightning, which hits for several ticks. */
+    private static final class LightningDrop extends ItemEntity {
+        private LightningDrop(Level level, double x, double y, double z, ItemStack stack) {
+            super(level, x, y, z, stack);
+            this.setDefaultPickUpDelay();
+        }
+
+        @Override
+        public boolean isInvulnerableTo(DamageSource source) {
+            return this.tickCount < LIGHTNING_DROP_INVULNERABLE_TICKS || super.isInvulnerableTo(source);
+        }
+
+        @Override
+        public void thunderHit(ServerLevel level, LightningBolt lightning) {
+            if (this.tickCount >= LIGHTNING_DROP_INVULNERABLE_TICKS) {
+                super.thunderHit(level, lightning);
+            }
+        }
     }
 }

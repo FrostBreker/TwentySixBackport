@@ -13,7 +13,8 @@ import java.util.WeakHashMap;
 
 /** Beds bounce higher: 0.75 of the falling speed instead of 0.66. */
 public final class BedBounce {
-    private static final double FACTOR = 0.75D / 0.66D;
+    /** The bounce of 26.x minus the vanilla one, after the air drag of the tick of the landing. */
+    private static final double ADDED = (0.75D - 0.66D) * 0.98D;
     private static final Map<EntityLivingBase, Double> SERVER = new WeakHashMap<>();
     private static final Map<EntityLivingBase, Double> CLIENT = new WeakHashMap<>();
 
@@ -33,7 +34,7 @@ public final class BedBounce {
         if (before != null && entity.motionY > 0.0D && TwentySixConfig.get(TwentySixConfig.CC_ENABLE_BED_BOUNCE_CHANGE, true)) {
             Block block = entity.world.getBlockState(new BlockPos(entity.posX, entity.posY - 0.2D, entity.posZ)).getBlock();
             if (block == Blocks.BED) {
-                entity.motionY *= FACTOR;
+                entity.motionY -= before * ADDED;
             }
         }
     }

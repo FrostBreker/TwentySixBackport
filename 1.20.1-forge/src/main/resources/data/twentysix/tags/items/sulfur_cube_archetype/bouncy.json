@@ -1,21 +1,12 @@
 {
   "replace": false,
   "values": [
-    {
-      "id": "#minecraft:planks",
-      "required": false
-    },
+    "#minecraft:planks",
     {
       "id": "minecraft:bamboo_mosaic",
       "required": false
     },
-    {
-      "id": "#minecraft:logs",
-      "required": false
-    },
-    {
-      "id": "#minecraft:bamboo_blocks",
-      "required": false
-    }
+    "#minecraft:logs",
+    "#minecraft:bamboo_blocks"
   ]
 }

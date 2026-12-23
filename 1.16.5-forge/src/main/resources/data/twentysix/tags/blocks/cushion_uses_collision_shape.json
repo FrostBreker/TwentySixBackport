@@ -2,7 +2,15 @@
   "replace": false,
   "values": [
     {
-      "id": "#minecraft:cauldrons",
+      "id": "minecraft:cauldron",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:lava_cauldron",
+      "required": false
+    },
+    {
+      "id": "cavesandcliffs:powder_snow_cauldron",
       "required": false
     }
   ]

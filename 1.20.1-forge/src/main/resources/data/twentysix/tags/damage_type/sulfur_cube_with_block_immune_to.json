@@ -90,9 +90,6 @@
       "id": "minecraft:wind_charge",
       "required": false
     },
-    {
-      "id": "#minecraft:is_explosion",
-      "required": false
-    }
+    "#minecraft:is_explosion"
   ]
 }

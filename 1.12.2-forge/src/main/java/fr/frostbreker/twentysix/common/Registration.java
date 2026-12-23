@@ -60,5 +60,6 @@ public final class Registration {
     public static void onRecipes(RegistryEvent.Register<IRecipe> event) {
         // The recipes of the mod use the ore names.
         OreNames.register();
+        fr.frostbreker.twentysix.common.item.VanillaWoodRecipe.replace(event.getRegistry());
     }
 }

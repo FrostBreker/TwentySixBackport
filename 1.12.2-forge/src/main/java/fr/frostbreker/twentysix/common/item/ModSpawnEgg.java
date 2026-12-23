@@ -5,10 +5,10 @@ import net.minecraft.block.BlockDispenser;
 import net.minecraft.dispenser.BehaviorDefaultDispenseItem;
 import net.minecraft.dispenser.IBlockSource;
 import net.minecraft.entity.Entity;
-import net.minecraft.entity.EntityLivingBase;
+import net.minecraft.entity.EntityList;
+import net.minecraft.entity.EntityLiving;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.item.Item;
-import net.minecraft.item.ItemMonsterPlacer;
 import net.minecraft.item.ItemStack;
 import net.minecraft.tileentity.TileEntityMobSpawner;
 import net.minecraft.util.ActionResult;
@@ -17,8 +17,10 @@ import net.minecraft.util.EnumFacing;
 import net.minecraft.util.EnumHand;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.BlockPos;
+import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.RayTraceResult;
 import net.minecraft.world.World;
+import net.minecraftforge.event.ForgeEventFactory;
 
 import javax.annotation.Nullable;
 
@@ -44,10 +46,21 @@ public class ModSpawnEgg extends Item {
     }
 
     private @Nullable Entity spawn(World level, double x, double y, double z, ItemStack stack) {
-        Entity entity = ItemMonsterPlacer.spawnCreature(level, this.mob, x, y, z);
-        if (entity instanceof EntityLivingBase && stack.hasDisplayName()) {
+        // Not ItemMonsterPlacer.spawnCreature: it refuses the mobs without a vanilla egg.
+        if (!(EntityList.createEntityByIDFromName(this.mob, level) instanceof EntityLiving entity)) {
+            return null;
+        }
+        entity.setLocationAndAngles(x, y, z, MathHelper.wrapDegrees(level.rand.nextFloat() * 360.0F), 0.0F);
+        entity.rotationYawHead = entity.rotationYaw;
+        entity.renderYawOffset = entity.rotationYaw;
+        if (!ForgeEventFactory.doSpecialSpawn(entity, level, (float) x, (float) y, (float) z, null)) {
+            entity.onInitialSpawn(level.getDifficultyForLocation(new BlockPos(entity)), null);
+        }
+        if (stack.hasDisplayName()) {
             entity.setCustomNameTag(stack.getDisplayName());
         }
+        level.spawnEntity(entity);
+        entity.playLivingSound();
         return entity;
     }
 

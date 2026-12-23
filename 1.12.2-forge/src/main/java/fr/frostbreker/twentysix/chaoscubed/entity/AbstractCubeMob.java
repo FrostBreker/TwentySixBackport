@@ -82,6 +82,8 @@ public abstract class AbstractCubeMob extends EntityAgeable {
 
     private void refreshDimensions() {
         this.setSize(BASE_SIZE * this.getSize(), BASE_SIZE * this.getSize());
+        // EntityAgeable only keeps the new size until the next change of scale.
+        this.setScale(1.0F);
         this.setPosition(this.posX, this.posY, this.posZ);
     }
 

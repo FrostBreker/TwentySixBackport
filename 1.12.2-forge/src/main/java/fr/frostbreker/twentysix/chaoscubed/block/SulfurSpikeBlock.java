@@ -8,6 +8,8 @@ import net.minecraft.util.SoundEvent;
 
 /** Pointed sulfur, with the shapes of pointed dripstone. */
 public class SulfurSpikeBlock extends SpeleothemBlock {
+    private static final int MAX_GROWING_LENGTH = 2;
+
     public SulfurSpikeBlock(IBlockState blockToGrowOn, Props props) {
         super(blockToGrowOn, props);
     }
@@ -15,5 +17,10 @@ public class SulfurSpikeBlock extends SpeleothemBlock {
     @Override
     protected SoundEvent getStalactiteLandingSound() {
         return CCSounds.BLOCK_SULFUR_SPIKE_LAND.get();
+    }
+
+    @Override
+    protected int getMaxGrowthLength() {
+        return MAX_GROWING_LENGTH;
     }
 }

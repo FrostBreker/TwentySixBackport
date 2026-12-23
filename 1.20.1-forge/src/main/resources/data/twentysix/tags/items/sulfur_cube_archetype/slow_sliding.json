@@ -17,10 +17,7 @@
       "id": "minecraft:mycelium",
       "required": false
     },
-    {
-      "id": "#minecraft:wart_blocks",
-      "required": false
-    },
+    "#minecraft:wart_blocks",
     {
       "id": "minecraft:shroomlight",
       "required": false

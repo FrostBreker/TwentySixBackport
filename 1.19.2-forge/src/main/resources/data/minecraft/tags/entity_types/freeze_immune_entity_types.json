@@ -1,9 +1,6 @@
 {
   "replace": false,
   "values": [
-    {
-      "id": "#minecraft:undead",
-      "required": false
-    }
+    "#minecraft:undead"
   ]
 }

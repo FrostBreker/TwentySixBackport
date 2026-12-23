@@ -22,6 +22,7 @@ import net.minecraft.item.EnumDyeColor;
 import net.minecraft.item.Item;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.fml.common.registry.GameRegistry;
+import net.minecraftforge.fml.common.registry.ForgeRegistries;
 
 /**
  * Wilderness Bound (Minecraft Java 26.3) module.
@@ -84,7 +85,8 @@ public final class WildernessBoundModule {
                 WBBlocks.POPLAR_SLAB, WBBlocks.POPLAR_FENCE, WBBlocks.POPLAR_FENCE_GATE, WBBlocks.POPLAR_DOOR, WBBlocks.POPLAR_TRAPDOOR,
                 WBBlocks.POPLAR_PRESSURE_PLATE, WBBlocks.POPLAR_BUTTON, WBBlocks.RED_POPLAR_LEAVES, WBBlocks.ORANGE_POPLAR_LEAVES,
                 WBBlocks.YELLOW_POPLAR_LEAVES, WBBlocks.POPLAR_SAPLING, WBBlocks.RED_SHRUB, WBBlocks.SHELF_MUSHROOM)) {
-            add(output, Item.getItemFromBlock(block.get()));
+            // Not Item.getItemFromBlock: the game does not link a door to its item.
+            add(output, ForgeRegistries.ITEMS.getValue(block.get().getRegistryName()));
             if (block == WBBlocks.POPLAR_BUTTON) {
                 add(output, WBItems.POPLAR_SIGN.get());
             }
