@@ -7,8 +7,8 @@
     }
   ],
   "result": {
-    "item": "minecraft:yellow_dye",
-    "data": 0,
+    "item": "minecraft:dye",
+    "data": 11,
     "count": 1
   },
   "group": "twentysix:yellow_dye",
