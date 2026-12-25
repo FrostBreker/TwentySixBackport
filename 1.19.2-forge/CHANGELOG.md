@@ -1,5 +1,11 @@
 # TwentySix Backport — Forge 1.19.2
 
+## 1.4.0
+
+### Ajouts
+- Panneau suspendu en peuplier, sous les blocs et au mur.
+- Chaque recette se débloque dans le livre de recettes avec ses ingrédients.
+
 ## 1.3.1
 
 ### Corrections
@@ -14,5 +20,5 @@ Première version pour Minecraft 1.19.2. Contenu détaillé : [changelog de la 1
 - Les quatre mises à jour 26.1 à 26.4, sur Forge 43 et FrostBackportLib 1.0.2.
 
 ### Différences avec la version 1.21.1
-- Pas de panneau suspendu en peuplier (l'objet n'existe pas en 1.19.2) ni de campement de la cerisaie.
+- Pas de campement de la cerisaie.
 - Les objets sont dans l'onglet créatif du mod seulement.

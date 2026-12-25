@@ -1,5 +1,10 @@
 # TwentySix Backport — NeoForge 1.21.1
 
+## 1.4.0
+
+### Ajouts
+- Chaque recette se débloque dans le livre de recettes avec ses ingrédients.
+
 ## 1.3.2
 
 ### Corrections

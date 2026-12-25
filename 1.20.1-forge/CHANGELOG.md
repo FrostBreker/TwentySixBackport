@@ -1,5 +1,10 @@
 # TwentySix Backport — Forge 1.20.1
 
+## 1.4.0
+
+### Ajouts
+- Chaque recette se débloque dans le livre de recettes avec ses ingrédients.
+
 ## 1.3.1
 
 ### Corrections

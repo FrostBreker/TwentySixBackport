@@ -1,5 +1,14 @@
 # TwentySix Backport — Forge 1.16.5
 
+## 1.4.0
+
+### Ajouts
+- Panneau suspendu en peuplier, sous les blocs et au mur.
+- Chaque recette se débloque dans le livre de recettes avec ses ingrédients.
+
+### Corrections
+- Les bateaux de peuplier et les boules de glace sont visibles.
+
 ## 1.3.1
 
 ### Corrections

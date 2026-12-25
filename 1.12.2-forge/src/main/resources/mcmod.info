@@ -3,7 +3,7 @@
     "modid": "twentysix",
     "name": "TwentySix Backport",
     "description": "Backports the Minecraft 26.1 to 26.4 game drops: Tiny Takeover, Chaos Cubed, Wilderness Bound, Deep Freeze.",
-    "version": "1.3.1-1.12.2",
+    "version": "1.4.0-1.12.2",
     "mcversion": "1.12.2",
     "authorList": ["FrostBreker"],
     "logoFile": "logo.png",
