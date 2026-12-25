@@ -4,10 +4,10 @@ import fr.frostbreker.twentysix.wildernessbound.init.WBBlocks;
 import fr.frostbreker.twentysix.wildernessbound.init.WBEntities;
 import fr.frostbreker.twentysix.wildernessbound.init.WBParticles;
 import net.minecraft.client.renderer.Atlases;
-import net.minecraftforge.fml.client.registry.RenderingRegistry;
-import net.minecraftforge.eventbus.api.IEventBus;
-import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.client.event.ParticleFactoryRegisterEvent;
+import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.fml.client.registry.RenderingRegistry;
+import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 
 /**
  * Client registrations of Wilderness Bound.
@@ -22,6 +22,7 @@ public final class WildernessBoundClient {
             RenderingRegistry.registerEntityRenderingHandler(WBEntities.CUSHION.get(), CushionRenderer::new);
             RenderingRegistry.registerEntityRenderingHandler(WBEntities.POPLAR_BOAT.get(), manager -> new PoplarBoatRenderer(manager, false));
             RenderingRegistry.registerEntityRenderingHandler(WBEntities.POPLAR_CHEST_BOAT.get(), manager -> new PoplarBoatRenderer(manager, true));
+            net.minecraftforge.fml.client.registry.ClientRegistry.bindTileEntityRenderer(WBBlocks.HANGING_SIGN_ENTITY.get(), HangingSignRenderer::new);
         });
         modEventBus.addListener((FMLClientSetupEvent event) -> event.enqueueWork(() -> Atlases.addWoodType(WBBlocks.POPLAR_WOOD_TYPE)));
     }

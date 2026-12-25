@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "twentysix:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:white_concrete_slab"
+    ]
+  },
+  "criteria": {
+    "has_concrete_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "minecraft:concrete",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:white_concrete_slab"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_concrete_0",
+      "has_the_recipe"
+    ]
+  ]
+}

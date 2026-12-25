@@ -3,7 +3,7 @@
   "textures": {
     "large": "twentysix:block/shelf_mushroom_stage1",
     "mat1": "twentysix:block/shelf_mushroom_particle",
-    "particle": "#mat1"
+    "particle": "twentysix:block/shelf_mushroom_particle"
   },
   "elements": [
     {

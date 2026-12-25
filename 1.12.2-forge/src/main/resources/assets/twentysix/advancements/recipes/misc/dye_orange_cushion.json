@@ -1,0 +1,207 @@
+{
+  "conditions": [
+    {
+      "type": "twentysix:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:dye_orange_cushion"
+    ]
+  },
+  "criteria": {
+    "has_white_cushion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:white_cushion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_magenta_cushion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:magenta_cushion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_light_blue_cushion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:light_blue_cushion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_yellow_cushion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:yellow_cushion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_lime_cushion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:lime_cushion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_pink_cushion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:pink_cushion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_gray_cushion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:gray_cushion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_light_gray_cushion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:light_gray_cushion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_cyan_cushion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:cyan_cushion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_purple_cushion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:purple_cushion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_blue_cushion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:blue_cushion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_brown_cushion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:brown_cushion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_green_cushion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:green_cushion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_red_cushion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:red_cushion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_black_cushion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:black_cushion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:dye_orange_cushion"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_white_cushion_0",
+      "has_magenta_cushion_0",
+      "has_light_blue_cushion_0",
+      "has_yellow_cushion_0",
+      "has_lime_cushion_0",
+      "has_pink_cushion_0",
+      "has_gray_cushion_0",
+      "has_light_gray_cushion_0",
+      "has_cyan_cushion_0",
+      "has_purple_cushion_0",
+      "has_blue_cushion_0",
+      "has_brown_cushion_0",
+      "has_green_cushion_0",
+      "has_red_cushion_0",
+      "has_black_cushion_0",
+      "has_the_recipe"
+    ]
+  ]
+}

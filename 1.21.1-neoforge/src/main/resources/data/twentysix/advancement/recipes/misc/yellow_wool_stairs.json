@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:yellow_wool_stairs"
+    ]
+  },
+  "criteria": {
+    "has_yellow_wool": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:yellow_wool"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:yellow_wool_stairs"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_yellow_wool",
+      "has_the_recipe"
+    ]
+  ]
+}

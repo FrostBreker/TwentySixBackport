@@ -13,6 +13,8 @@
     "twentysix:poplar_button",
     "twentysix:poplar_sign",
     "twentysix:poplar_wall_sign",
-    "twentysix:shelf_mushroom"
+    "twentysix:shelf_mushroom",
+    "twentysix:poplar_hanging_sign",
+    "twentysix:poplar_wall_hanging_sign"
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "twentysix:feature_enabled",
+      "feature": "twentysix:deep_freeze"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:calcite_slab"
+    ]
+  },
+  "criteria": {
+    "has_twentysixcalcite": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "type": "forge:ore_dict",
+            "ore": "twentysixCalcite"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:calcite_slab"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_twentysixcalcite",
+      "has_the_recipe"
+    ]
+  ]
+}

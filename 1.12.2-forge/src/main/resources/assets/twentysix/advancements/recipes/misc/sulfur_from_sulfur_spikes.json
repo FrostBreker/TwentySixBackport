@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "twentysix:feature_enabled",
+      "feature": "twentysix:chaos_cubed"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:sulfur_from_sulfur_spikes"
+    ]
+  },
+  "criteria": {
+    "has_sulfur_spike_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:sulfur_spike",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:sulfur_from_sulfur_spikes"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_sulfur_spike_0",
+      "has_the_recipe"
+    ]
+  ]
+}

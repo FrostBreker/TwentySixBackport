@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "twentysix:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:straw_bed"
+    ]
+  },
+  "criteria": {
+    "has_hay_block_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "minecraft:hay_block",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:straw_bed"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_hay_block_0",
+      "has_the_recipe"
+    ]
+  ]
+}

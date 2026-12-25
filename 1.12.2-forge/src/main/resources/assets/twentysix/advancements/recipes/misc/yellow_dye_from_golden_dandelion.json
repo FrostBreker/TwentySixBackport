@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "twentysix:feature_enabled",
+      "feature": "twentysix:tiny_takeover_golden_dandelion"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:yellow_dye_from_golden_dandelion"
+    ]
+  },
+  "criteria": {
+    "has_golden_dandelion_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:golden_dandelion",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:yellow_dye_from_golden_dandelion"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_golden_dandelion_0",
+      "has_the_recipe"
+    ]
+  ]
+}

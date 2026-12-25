@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:lime_cushion"
+    ]
+  },
+  "criteria": {
+    "has_lime_wool_slab": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "twentysix:lime_wool_slab"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:lime_cushion"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_lime_wool_slab",
+      "has_the_recipe"
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:wilderness_bound"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:black_wool_stairs"
+          ]
+        },
+        "criteria": {
+          "has_black_wool": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "minecraft:black_wool"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:black_wool_stairs"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_black_wool",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

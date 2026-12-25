@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:chaos_cubed"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:sulfur_brick_wall_from_sulfur_stonecutting"
+    ]
+  },
+  "criteria": {
+    "has_sulfur": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "twentysix:sulfur"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:sulfur_brick_wall_from_sulfur_stonecutting"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_sulfur",
+      "has_the_recipe"
+    ]
+  ]
+}

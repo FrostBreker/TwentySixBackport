@@ -4,6 +4,10 @@
     "minecraft:iron_nugget",
     "minecraft:gold_nugget",
     {
+      "id": "onetwentyone:copper_nugget",
+      "required": false
+    },
+    {
       "id": "#forge:nuggets/copper",
       "required": false
     }

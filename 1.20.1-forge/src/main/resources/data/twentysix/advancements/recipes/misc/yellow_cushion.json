@@ -1,0 +1,46 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:wilderness_bound"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:yellow_cushion"
+          ]
+        },
+        "criteria": {
+          "has_yellow_wool_slab": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:yellow_wool_slab"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:yellow_cushion"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_yellow_wool_slab",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:chaos_cubed"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:cinnabar_bricks"
+    ]
+  },
+  "criteria": {
+    "has_polished_cinnabar": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "twentysix:polished_cinnabar"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:cinnabar_bricks"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_polished_cinnabar",
+      "has_the_recipe"
+    ]
+  ]
+}

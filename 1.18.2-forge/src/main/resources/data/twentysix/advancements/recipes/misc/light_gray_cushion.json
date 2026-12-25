@@ -1,0 +1,46 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:wilderness_bound"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:light_gray_cushion"
+          ]
+        },
+        "criteria": {
+          "has_light_gray_wool_slab": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:light_gray_wool_slab"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:light_gray_cushion"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_light_gray_wool_slab",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

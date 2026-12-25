@@ -1,0 +1,228 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:wilderness_bound"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:dye_pink_cushion"
+          ]
+        },
+        "criteria": {
+          "has_white_cushion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:white_cushion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_orange_cushion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:orange_cushion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_magenta_cushion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:magenta_cushion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_light_blue_cushion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:light_blue_cushion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_yellow_cushion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:yellow_cushion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_lime_cushion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:lime_cushion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_gray_cushion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:gray_cushion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_light_gray_cushion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:light_gray_cushion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_cyan_cushion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:cyan_cushion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_purple_cushion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:purple_cushion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_blue_cushion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:blue_cushion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_brown_cushion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:brown_cushion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_green_cushion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:green_cushion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_red_cushion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:red_cushion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_black_cushion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:black_cushion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:dye_pink_cushion"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_white_cushion",
+            "has_orange_cushion",
+            "has_magenta_cushion",
+            "has_light_blue_cushion",
+            "has_yellow_cushion",
+            "has_lime_cushion",
+            "has_gray_cushion",
+            "has_light_gray_cushion",
+            "has_cyan_cushion",
+            "has_purple_cushion",
+            "has_blue_cushion",
+            "has_brown_cushion",
+            "has_green_cushion",
+            "has_red_cushion",
+            "has_black_cushion",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:wilderness_bound_stews"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:mushroom_stew_from_two_brown"
+          ]
+        },
+        "criteria": {
+          "has_brown_mushroom": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "item": "minecraft:brown_mushroom"
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:mushroom_stew_from_two_brown"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_brown_mushroom",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

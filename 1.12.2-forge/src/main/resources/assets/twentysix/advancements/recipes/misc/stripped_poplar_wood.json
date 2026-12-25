@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "twentysix:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:stripped_poplar_wood"
+    ]
+  },
+  "criteria": {
+    "has_stripped_poplar_log_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:stripped_poplar_log",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:stripped_poplar_wood"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_stripped_poplar_log_0",
+      "has_the_recipe"
+    ]
+  ]
+}

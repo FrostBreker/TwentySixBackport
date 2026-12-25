@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:gray_cushion"
+    ]
+  },
+  "criteria": {
+    "has_gray_wool_slab": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "twentysix:gray_wool_slab"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:gray_cushion"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_gray_wool_slab",
+      "has_the_recipe"
+    ]
+  ]
+}

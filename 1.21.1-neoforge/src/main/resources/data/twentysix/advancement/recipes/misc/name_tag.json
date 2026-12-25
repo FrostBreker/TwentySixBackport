@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:tiny_takeover_name_tag"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:name_tag"
+    ]
+  },
+  "criteria": {
+    "has_metal_nuggets": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#twentysix:metal_nuggets"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:name_tag"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_metal_nuggets",
+      "has_the_recipe"
+    ]
+  ]
+}

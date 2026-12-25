@@ -16,6 +16,7 @@ import fr.frostbreker.twentysix.common.compat.DeferredBlock;
 import fr.frostbreker.twentysix.common.compat.DeferredRegister;
 import fr.frostbreker.twentysix.common.compat.ParticleType;
 import fr.frostbreker.twentysix.common.compat.Props;
+import fr.frostbreker.twentysix.wildernessbound.block.PoplarHangingSignBlock;
 import fr.frostbreker.twentysix.wildernessbound.block.PoplarLeavesBlock;
 import fr.frostbreker.twentysix.wildernessbound.block.PoplarSaplingBlock;
 import fr.frostbreker.twentysix.wildernessbound.block.PoplarSignBlock;
@@ -75,6 +76,8 @@ public final class WBBlocks {
     public static final DeferredBlock<ModButton> POPLAR_BUTTON = BLOCKS.register("poplar_button", () -> new ModButton());
     public static final DeferredBlock<PoplarSignBlock.Standing> POPLAR_SIGN = BLOCKS.register("poplar_sign", () -> new PoplarSignBlock.Standing());
     public static final DeferredBlock<PoplarSignBlock.Wall> POPLAR_WALL_SIGN = BLOCKS.register("poplar_wall_sign", () -> new PoplarSignBlock.Wall());
+    public static final DeferredBlock<PoplarHangingSignBlock.Ceiling> POPLAR_HANGING_SIGN = BLOCKS.register("poplar_hanging_sign", () -> new PoplarHangingSignBlock.Ceiling());
+    public static final DeferredBlock<PoplarHangingSignBlock.Wall> POPLAR_WALL_HANGING_SIGN = BLOCKS.register("poplar_wall_hanging_sign", () -> new PoplarHangingSignBlock.Wall());
     public static final DeferredBlock<PoplarLeavesBlock> RED_POPLAR_LEAVES = leaves("red_poplar_leaves", MapColor.RED,
             WBParticles.RED_POPLAR_LEAVES);
     public static final DeferredBlock<PoplarLeavesBlock> ORANGE_POPLAR_LEAVES = leaves("orange_poplar_leaves", MapColor.ADOBE,

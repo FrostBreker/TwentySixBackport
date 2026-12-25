@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "twentysix:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:cyan_cushion"
+    ]
+  },
+  "criteria": {
+    "has_cyan_wool_slab_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:cyan_wool_slab",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:cyan_cushion"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_cyan_wool_slab_0",
+      "has_the_recipe"
+    ]
+  ]
+}

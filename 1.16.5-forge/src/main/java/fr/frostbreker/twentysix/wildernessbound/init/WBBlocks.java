@@ -1,39 +1,44 @@
 package fr.frostbreker.twentysix.wildernessbound.init;
 
-import fr.frostbreker.twentysix.common.compat.Props;
 import fr.frostbreker.twentysix.TwentySixMod;
+import fr.frostbreker.twentysix.common.compat.DeferredBlock;
+import fr.frostbreker.twentysix.common.compat.DeferredHolder;
+import fr.frostbreker.twentysix.common.compat.DeferredRegister;
+import fr.frostbreker.twentysix.common.compat.Props;
 import fr.frostbreker.twentysix.wildernessbound.block.PoplarLeavesBlock;
 import fr.frostbreker.twentysix.wildernessbound.block.PoplarSaplingBlock;
 import fr.frostbreker.twentysix.wildernessbound.block.RedShrubBlock;
 import fr.frostbreker.twentysix.wildernessbound.block.ShelfMushroomBlock;
 import fr.frostbreker.twentysix.wildernessbound.block.StrawBedBlock;
-import net.minecraft.util.Direction;
-import net.minecraft.util.registry.Registry;
-import net.minecraft.block.Blocks;
+import fr.frostbreker.twentysix.wildernessbound.sign.CeilingHangingSignBlock;
+import fr.frostbreker.twentysix.wildernessbound.sign.HangingSignBlockEntity;
+import fr.frostbreker.twentysix.wildernessbound.sign.WallHangingSignBlock;
+import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.AbstractButtonBlock;
+import net.minecraft.block.Block;
+import net.minecraft.block.Blocks;
 import net.minecraft.block.DoorBlock;
 import net.minecraft.block.FenceBlock;
 import net.minecraft.block.FenceGateBlock;
 import net.minecraft.block.FlowerPotBlock;
 import net.minecraft.block.PressurePlateBlock;
 import net.minecraft.block.RotatedPillarBlock;
+import net.minecraft.block.SlabBlock;
 import net.minecraft.block.SoundType;
+import net.minecraft.block.StairsBlock;
 import net.minecraft.block.StandingSignBlock;
 import net.minecraft.block.TrapDoorBlock;
 import net.minecraft.block.WallSignBlock;
-import net.minecraft.state.properties.NoteBlockInstrument;
 import net.minecraft.block.WoodType;
 import net.minecraft.block.material.MaterialColor;
 import net.minecraft.block.material.PushReaction;
-import net.minecraft.util.ResourceLocation;
 import net.minecraft.item.DyeColor;
-import net.minecraft.block.Block;
-import net.minecraft.block.SlabBlock;
-import net.minecraft.block.StairsBlock;
-import net.minecraft.block.AbstractBlock;
+import net.minecraft.state.properties.NoteBlockInstrument;
+import net.minecraft.tileentity.TileEntityType;
+import net.minecraft.util.Direction;
+import net.minecraft.util.ResourceLocation;
+import net.minecraft.util.registry.Registry;
 import net.minecraftforge.eventbus.api.IEventBus;
-import fr.frostbreker.twentysix.common.compat.DeferredBlock;
-import fr.frostbreker.twentysix.common.compat.DeferredRegister;
 
 import java.util.EnumMap;
 import java.util.Map;
@@ -106,6 +111,10 @@ public final class WBBlocks {
             sign(), POPLAR_WOOD_TYPE));
     public static final DeferredBlock<WallSignBlock> POPLAR_WALL_SIGN = BLOCKS.register("poplar_wall_sign", () -> new WallSignBlock(
             sign().lootFrom(POPLAR_SIGN), POPLAR_WOOD_TYPE));
+    public static final DeferredBlock<CeilingHangingSignBlock> POPLAR_HANGING_SIGN = BLOCKS.register("poplar_hanging_sign",
+            () -> new CeilingHangingSignBlock(sign(), POPLAR_WOOD_TYPE));
+    public static final DeferredBlock<WallHangingSignBlock> POPLAR_WALL_HANGING_SIGN = BLOCKS.register("poplar_wall_hanging_sign",
+            () -> new WallHangingSignBlock(sign().lootFrom(POPLAR_HANGING_SIGN), POPLAR_WOOD_TYPE));
     public static final DeferredBlock<PoplarLeavesBlock> RED_POPLAR_LEAVES = leaves("red_poplar_leaves", MaterialColor.COLOR_RED,
             WBParticles.RED_POPLAR_LEAVES);
     public static final DeferredBlock<PoplarLeavesBlock> ORANGE_POPLAR_LEAVES = leaves("orange_poplar_leaves", MaterialColor.COLOR_ORANGE,
@@ -125,6 +134,11 @@ public final class WBBlocks {
     public static final DeferredBlock<StrawBedBlock> STRAW_BED = BLOCKS.register("straw_bed", () -> new StrawBedBlock(
             Props.of().mapColor(MaterialColor.COLOR_YELLOW).sound(WBSoundTypes.STRAW_BED).strength(0.2F)
                     .noOcclusion().ignitedByLava().pushReaction(PushReaction.DESTROY)));
+
+    public static final DeferredRegister<TileEntityType<?>> BLOCK_ENTITIES = DeferredRegister.create(net.minecraftforge.registries.ForgeRegistries.TILE_ENTITIES, TwentySixMod.MOD_ID);
+    @SuppressWarnings("DataFlowIssue")
+    public static final DeferredHolder<TileEntityType<?>, TileEntityType<HangingSignBlockEntity>> HANGING_SIGN_ENTITY = BLOCK_ENTITIES.register("hanging_sign",
+            () -> TileEntityType.Builder.of(HangingSignBlockEntity::new, POPLAR_HANGING_SIGN.get(), POPLAR_WALL_HANGING_SIGN.get()).build(null));
 
     private WBBlocks() {
     }

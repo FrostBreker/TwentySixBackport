@@ -1,0 +1,44 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:wilderness_bound"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:orange_cushion"
+          ]
+        },
+        "criteria": {
+          "has_orange_wool_slab": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "item": "twentysix:orange_wool_slab"
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:orange_cushion"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_orange_wool_slab",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

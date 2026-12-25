@@ -1,0 +1,46 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:chaos_cubed"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:sulfur_brick_wall_from_polished_sulfur_stonecutting"
+          ]
+        },
+        "criteria": {
+          "has_polished_sulfur": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:polished_sulfur"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:sulfur_brick_wall_from_polished_sulfur_stonecutting"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_polished_sulfur",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

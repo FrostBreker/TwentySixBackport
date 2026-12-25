@@ -8,6 +8,7 @@ import fr.frostbreker.twentysix.common.compat.DeferredRegister;
 import fr.frostbreker.twentysix.common.compat.J8;
 import fr.frostbreker.twentysix.wildernessbound.item.CushionItem;
 import fr.frostbreker.twentysix.wildernessbound.item.PoplarBoatItem;
+import fr.frostbreker.twentysix.wildernessbound.item.PoplarHangingSignItem;
 import fr.frostbreker.twentysix.wildernessbound.item.PoplarSignItem;
 import fr.frostbreker.twentysix.wildernessbound.item.StrawBedItem;
 import net.minecraft.block.Block;
@@ -21,7 +22,8 @@ import java.util.Set;
 
 /** Items of Wilderness Bound. */
 public final class WBItems {
-    private static final Set<String> NO_SIMPLE_ITEM = J8.setOf("potted_poplar_sapling", "poplar_sign", "poplar_wall_sign", "straw_bed");
+    private static final Set<String> NO_SIMPLE_ITEM = J8.setOf("potted_poplar_sapling", "poplar_sign", "poplar_wall_sign",
+            "poplar_hanging_sign", "poplar_wall_hanging_sign", "straw_bed");
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(TwentySixMod.MOD_ID);
     /** The item of every block, in the order of registration. */
     public static final Map<DeferredBlock<?>, DeferredItem<Item>> BLOCK_ITEMS = new LinkedHashMap<>();
@@ -36,6 +38,7 @@ public final class WBItems {
     }
 
     public static final DeferredItem<PoplarSignItem> POPLAR_SIGN = ITEMS.register("poplar_sign", PoplarSignItem::new);
+    public static final DeferredItem<PoplarHangingSignItem> POPLAR_HANGING_SIGN = ITEMS.register("poplar_hanging_sign", PoplarHangingSignItem::new);
     public static final DeferredItem<PoplarBoatItem> POPLAR_BOAT = ITEMS.register("poplar_boat", () -> new PoplarBoatItem(false));
     public static final DeferredItem<PoplarBoatItem> POPLAR_CHEST_BOAT = ITEMS.register("poplar_chest_boat", () -> new PoplarBoatItem(true));
     public static final DeferredItem<StrawBedItem> STRAW_BED = ITEMS.register("straw_bed", StrawBedItem::new);

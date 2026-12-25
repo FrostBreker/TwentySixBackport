@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:deep_freeze"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:packed_ice_brick_slab_from_packed_ice_stonecutting"
+    ]
+  },
+  "criteria": {
+    "has_packed_ice": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:packed_ice"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:packed_ice_brick_slab_from_packed_ice_stonecutting"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_packed_ice",
+      "has_the_recipe"
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "twentysix:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:poplar_planks"
+    ]
+  },
+  "criteria": {
+    "has_twentysixpoplarlog": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "type": "forge:ore_dict",
+            "ore": "twentysixPoplarLog"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:poplar_planks"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_twentysixpoplarlog",
+      "has_the_recipe"
+    ]
+  ]
+}

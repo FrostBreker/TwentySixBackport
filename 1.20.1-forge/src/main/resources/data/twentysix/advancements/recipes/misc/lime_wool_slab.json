@@ -1,0 +1,46 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:wilderness_bound"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:lime_wool_slab"
+          ]
+        },
+        "criteria": {
+          "has_lime_wool": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "minecraft:lime_wool"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:lime_wool_slab"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_lime_wool",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:tiny_takeover_stonecutter"
+        },
+        {
+          "type": "forge:item_exists",
+          "item": "cavesandcliffs:deepslate"
+        },
+        {
+          "type": "forge:item_exists",
+          "item": "cavesandcliffs:deepslate_tiles"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:deepslate_tiles_from_deepslate_stonecutting"
+          ]
+        },
+        "criteria": {
+          "has_deepslate": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "item": "cavesandcliffs:deepslate"
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:deepslate_tiles_from_deepslate_stonecutting"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_deepslate",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "conditions": [
+    {
+      "type": "twentysix:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "minecraft:item_exists",
+        "item": "netherite:chain"
+      }
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:poplar_hanging_sign_from_iron"
+    ]
+  },
+  "criteria": {
+    "has_stripped_poplar_log_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:stripped_poplar_log",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:poplar_hanging_sign_from_iron"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_stripped_poplar_log_0",
+      "has_the_recipe"
+    ]
+  ]
+}

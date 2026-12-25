@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "twentysix:feature_enabled",
+      "feature": "twentysix:chaos_cubed"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:cinnabar_stairs"
+    ]
+  },
+  "criteria": {
+    "has_cinnabar_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:cinnabar",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:cinnabar_stairs"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_cinnabar_0",
+      "has_the_recipe"
+    ]
+  ]
+}

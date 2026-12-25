@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:light_blue_cushion"
+    ]
+  },
+  "criteria": {
+    "has_light_blue_wool_slab": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "twentysix:light_blue_wool_slab"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:light_blue_cushion"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_light_blue_wool_slab",
+      "has_the_recipe"
+    ]
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:tiny_takeover_golden_dandelion"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:suspicious_stew_from_golden_dandelion"
+          ]
+        },
+        "criteria": {
+          "has_mushrooms": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "tag": "twentysix:mushrooms"
+                }
+              ]
+            }
+          },
+          "has_golden_dandelion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:golden_dandelion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:suspicious_stew_from_golden_dandelion"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_mushrooms",
+            "has_golden_dandelion",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

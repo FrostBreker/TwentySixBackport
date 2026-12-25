@@ -1,0 +1,46 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:wilderness_bound"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:magenta_concrete_stairs_from_magenta_concrete_stonecutting"
+          ]
+        },
+        "criteria": {
+          "has_magenta_concrete": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "minecraft:magenta_concrete"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:magenta_concrete_stairs_from_magenta_concrete_stonecutting"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_magenta_concrete",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

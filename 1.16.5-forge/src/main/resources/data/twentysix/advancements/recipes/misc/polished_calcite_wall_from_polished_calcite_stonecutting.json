@@ -1,0 +1,44 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:deep_freeze"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:polished_calcite_wall_from_polished_calcite_stonecutting"
+          ]
+        },
+        "criteria": {
+          "has_polished_calcite": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "item": "twentysix:polished_calcite"
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:polished_calcite_wall_from_polished_calcite_stonecutting"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_polished_calcite",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

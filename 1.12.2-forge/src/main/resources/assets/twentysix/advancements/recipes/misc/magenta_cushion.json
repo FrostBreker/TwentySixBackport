@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "twentysix:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:magenta_cushion"
+    ]
+  },
+  "criteria": {
+    "has_magenta_wool_slab_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:magenta_wool_slab",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:magenta_cushion"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_magenta_wool_slab_0",
+      "has_the_recipe"
+    ]
+  ]
+}

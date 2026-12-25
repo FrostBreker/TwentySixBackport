@@ -7,6 +7,7 @@ import fr.frostbreker.twentysix.common.block.PottedPlantBlock;
 import fr.frostbreker.twentysix.common.compat.DeferredHolder;
 import fr.frostbreker.twentysix.common.compat.J8;
 import fr.frostbreker.twentysix.common.compat.TabOutput;
+import fr.frostbreker.twentysix.wildernessbound.block.PoplarHangingSignBlock;
 import fr.frostbreker.twentysix.wildernessbound.block.PoplarSignBlock;
 import fr.frostbreker.twentysix.wildernessbound.init.WBBlocks;
 import fr.frostbreker.twentysix.wildernessbound.init.WBEntities;
@@ -21,8 +22,8 @@ import net.minecraft.init.Blocks;
 import net.minecraft.item.EnumDyeColor;
 import net.minecraft.item.Item;
 import net.minecraftforge.common.MinecraftForge;
-import net.minecraftforge.fml.common.registry.GameRegistry;
 import net.minecraftforge.fml.common.registry.ForgeRegistries;
+import net.minecraftforge.fml.common.registry.GameRegistry;
 
 /**
  * Wilderness Bound (Minecraft Java 26.3) module.
@@ -58,6 +59,7 @@ public final class WildernessBoundModule {
         PoplarBoatItem.registerDispenseBehaviors();
         MinecraftForge.EVENT_BUS.register(PottedPlantBlock.class);
         GameRegistry.registerTileEntity(PoplarSignBlock.SignTile.class, TwentySixMod.id("poplar_sign"));
+        GameRegistry.registerTileEntity(PoplarHangingSignBlock.Tile.class, TwentySixMod.id("poplar_hanging_sign"));
         BlockFire fire = Blocks.FIRE;
         for (var b : J8.listOf(WBBlocks.POPLAR_PLANKS, WBBlocks.POPLAR_SLAB, WBBlocks.POPLAR_STAIRS, WBBlocks.POPLAR_FENCE,
                 WBBlocks.POPLAR_FENCE_GATE)) {
@@ -89,6 +91,7 @@ public final class WildernessBoundModule {
             add(output, ForgeRegistries.ITEMS.getValue(block.get().getRegistryName()));
             if (block == WBBlocks.POPLAR_BUTTON) {
                 add(output, WBItems.POPLAR_SIGN.get());
+                add(output, WBItems.POPLAR_HANGING_SIGN.get());
             }
         }
         add(output, WBItems.STRAW_BED.get());

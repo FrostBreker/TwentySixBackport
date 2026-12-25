@@ -1,0 +1,46 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:chaos_cubed"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:cinnabar_brick_stairs_from_cinnabar_stonecutting"
+          ]
+        },
+        "criteria": {
+          "has_cinnabar": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:cinnabar"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:cinnabar_brick_stairs_from_cinnabar_stonecutting"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_cinnabar",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

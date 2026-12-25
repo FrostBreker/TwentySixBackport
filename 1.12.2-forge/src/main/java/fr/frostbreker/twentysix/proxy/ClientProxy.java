@@ -1,11 +1,11 @@
 package fr.frostbreker.twentysix.proxy;
 
-import fr.frostbreker.twentysix.client.renderer.FallingSpeleothemRenderer;
 import fr.frostbreker.twentysix.chaoscubed.entity.SulfurCube;
 import fr.frostbreker.twentysix.client.BlockModels;
 import fr.frostbreker.twentysix.client.ClientEvents;
 import fr.frostbreker.twentysix.client.particle.ParticleSprites;
 import fr.frostbreker.twentysix.client.renderer.CushionRenderer;
+import fr.frostbreker.twentysix.client.renderer.FallingSpeleothemRenderer;
 import fr.frostbreker.twentysix.client.renderer.FrostbiteRenderer;
 import fr.frostbreker.twentysix.client.renderer.PoplarBoatRenderer;
 import fr.frostbreker.twentysix.client.renderer.PoplarSignRenderer;
@@ -20,15 +20,17 @@ import fr.frostbreker.twentysix.deepfreeze.init.ModItems;
 import fr.frostbreker.twentysix.deepfreeze.jukebox.JukeboxPlaylist;
 import fr.frostbreker.twentysix.tinytakeover.AgeLock;
 import fr.frostbreker.twentysix.tinytakeover.client.baby.BabyRenderer;
+import fr.frostbreker.twentysix.wildernessbound.block.PoplarHangingSignBlock;
 import fr.frostbreker.twentysix.wildernessbound.block.PoplarSignBlock;
 import fr.frostbreker.twentysix.wildernessbound.entity.Cushion;
 import fr.frostbreker.twentysix.wildernessbound.entity.PoplarBoat;
 import fr.frostbreker.twentysix.wildernessbound.entity.PoplarChestBoat;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.particle.Particle;
-import net.minecraft.client.renderer.entity.RenderFallingBlock;
 import net.minecraft.client.renderer.entity.RenderSnowball;
+import net.minecraft.client.renderer.tileentity.TileEntitySpecialRenderer;
 import net.minecraft.entity.Entity;
+import net.minecraft.tileentity.TileEntitySign;
 import net.minecraft.world.World;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.fml.client.registry.ClientRegistry;
@@ -59,7 +61,14 @@ public class ClientProxy extends CommonProxy {
 
     @Override
     public void init() {
-        ClientRegistry.bindTileEntitySpecialRenderer(PoplarSignBlock.SignTile.class, new PoplarSignRenderer());
+        PoplarSignRenderer signs = new PoplarSignRenderer();
+        bindSigns(PoplarSignBlock.SignTile.class, signs);
+        bindSigns(PoplarHangingSignBlock.Tile.class, signs);
+    }
+
+    @SuppressWarnings("unchecked")
+    private static <T extends TileEntitySign> void bindSigns(Class<T> type, TileEntitySpecialRenderer<TileEntitySign> renderer) {
+        ClientRegistry.bindTileEntitySpecialRenderer(type, (TileEntitySpecialRenderer<T>) (TileEntitySpecialRenderer<?>) renderer);
     }
 
     @Override

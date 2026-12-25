@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "twentysix:feature_enabled",
+      "feature": "twentysix:tiny_takeover_name_tag"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:name_tag"
+    ]
+  },
+  "criteria": {
+    "has_twentysixmetalnugget": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "type": "forge:ore_dict",
+            "ore": "twentysixMetalNugget"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:name_tag"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_twentysixmetalnugget",
+      "has_the_recipe"
+    ]
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:tiny_takeover_golden_dandelion"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:golden_dandelion"
+          ]
+        },
+        "criteria": {
+          "has_gold_nugget": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "minecraft:gold_nugget"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_dandelion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "minecraft:dandelion"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:golden_dandelion"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_gold_nugget",
+            "has_dandelion",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

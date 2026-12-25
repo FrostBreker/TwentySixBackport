@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "twentysix:feature_enabled",
+      "feature": "twentysix:deep_freeze"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "twentysix:packed_ice_brick_slab"
+    ]
+  },
+  "criteria": {
+    "has_packed_ice_bricks_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "twentysix:packed_ice_bricks",
+            "data": 0
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "twentysix:packed_ice_brick_slab"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_packed_ice_bricks_0",
+      "has_the_recipe"
+    ]
+  ]
+}

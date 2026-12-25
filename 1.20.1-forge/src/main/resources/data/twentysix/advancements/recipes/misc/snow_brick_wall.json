@@ -1,0 +1,46 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:deep_freeze"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:snow_brick_wall"
+          ]
+        },
+        "criteria": {
+          "has_snow_bricks": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:snow_bricks"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:snow_brick_wall"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_snow_bricks",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

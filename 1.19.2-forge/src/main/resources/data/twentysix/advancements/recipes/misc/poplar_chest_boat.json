@@ -1,0 +1,46 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "frostbackport:feature_enabled",
+          "feature": "twentysix:wilderness_bound"
+        }
+      ],
+      "advancement": {
+        "parent": "minecraft:recipes/root",
+        "rewards": {
+          "recipes": [
+            "twentysix:poplar_chest_boat"
+          ]
+        },
+        "criteria": {
+          "has_poplar_boat": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "twentysix:poplar_boat"
+                  ]
+                }
+              ]
+            }
+          },
+          "has_the_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+              "recipe": "twentysix:poplar_chest_boat"
+            }
+          }
+        },
+        "requirements": [
+          [
+            "has_poplar_boat",
+            "has_the_recipe"
+          ]
+        ]
+      }
+    }
+  ]
+}

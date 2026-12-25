@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "twentysix:hanging_sign",
+  "pattern": [
+    "X X",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "twentysix:stripped_poplar_log",
+      "data": 0
+    },
+    "X": {
+      "item": "netherite:chain"
+    }
+  },
+  "result": {
+    "item": "twentysix:poplar_hanging_sign",
+    "count": 6
+  },
+  "conditions": [
+    {
+      "type": "frostbackport:feature_enabled",
+      "feature": "twentysix:wilderness_bound"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "netherite:chain"
+    }
+  ]
+}

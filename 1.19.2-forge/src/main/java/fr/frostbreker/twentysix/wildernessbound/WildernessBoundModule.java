@@ -1,31 +1,29 @@
 package fr.frostbreker.twentysix.wildernessbound;
 
-import fr.frostbreker.twentysix.common.compat.TabOutput;
-import net.minecraft.world.level.block.Block;
 import fr.frostbreker.frostbackport.api.BackportCapabilities;
 import fr.frostbreker.twentysix.common.TwentySixConfig;
-import fr.frostbreker.twentysix.wildernessbound.init.WBBlocks;
+import fr.frostbreker.twentysix.common.compat.TabOutput;
 import fr.frostbreker.twentysix.wildernessbound.client.WildernessBoundClient;
+import fr.frostbreker.twentysix.wildernessbound.init.WBBlocks;
+import fr.frostbreker.twentysix.wildernessbound.init.WBEntities;
 import fr.frostbreker.twentysix.wildernessbound.init.WBItems;
 import fr.frostbreker.twentysix.wildernessbound.init.WBParticles;
 import fr.frostbreker.twentysix.wildernessbound.init.WBSounds;
 import fr.frostbreker.twentysix.wildernessbound.init.WBStats;
-import fr.frostbreker.twentysix.wildernessbound.init.WBEntities;
+import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.ItemLike;
-import java.util.ArrayList;
-import net.minecraftforge.common.MinecraftForge;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.FireBlock;
 import net.minecraft.world.level.block.FlowerPotBlock;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.fml.loading.FMLEnvironment;
-import net.minecraft.world.item.DyeColor;
-import net.minecraft.world.item.Items;
-import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.FireBlock;
+import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
-import fr.frostbreker.twentysix.common.compat.DeferredBlock;
+import net.minecraftforge.fml.loading.FMLEnvironment;
 
+import java.util.ArrayList;
 import java.util.List;
 
 /**
@@ -52,6 +50,7 @@ public final class WildernessBoundModule {
         MinecraftForge.EVENT_BUS.register(WildernessBoundEvents.class);
         WBParticles.register(modEventBus);
         WBBlocks.register(modEventBus);
+        WBBlocks.BLOCK_ENTITIES.register(modEventBus);
         WBItems.register(modEventBus);
         if (FMLEnvironment.dist == Dist.CLIENT) {
             WildernessBoundClient.init(modEventBus);
@@ -103,7 +102,7 @@ public final class WildernessBoundModule {
         List<ItemLike> items = new ArrayList<>(List.of(WBBlocks.POPLAR_LOG, WBBlocks.POPLAR_WOOD, WBBlocks.STRIPPED_POPLAR_LOG,
                 WBBlocks.STRIPPED_POPLAR_WOOD, WBBlocks.POPLAR_PLANKS, WBBlocks.POPLAR_STAIRS, WBBlocks.POPLAR_SLAB,
                 WBBlocks.POPLAR_FENCE, WBBlocks.POPLAR_FENCE_GATE, WBBlocks.POPLAR_DOOR, WBBlocks.POPLAR_TRAPDOOR,
-                WBBlocks.POPLAR_PRESSURE_PLATE, WBBlocks.POPLAR_BUTTON, WBItems.POPLAR_SIGN,
+                WBBlocks.POPLAR_PRESSURE_PLATE, WBBlocks.POPLAR_BUTTON, WBItems.POPLAR_SIGN, WBItems.POPLAR_HANGING_SIGN,
                 WBBlocks.RED_POPLAR_LEAVES, WBBlocks.ORANGE_POPLAR_LEAVES, WBBlocks.YELLOW_POPLAR_LEAVES, WBBlocks.POPLAR_SAPLING,
                 WBBlocks.RED_SHRUB, WBBlocks.SHELF_MUSHROOM, WBItems.STRAW_BED));
         items.addAll(WBItems.CUSHIONS.values());
